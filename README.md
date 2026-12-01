@@ -200,6 +200,8 @@ You should see: Claude pulls PMM OS in from GitHub, and PMM OS shows in the plug
 
 You should see: PMM OS is added to your Claude. You do not create a Project or upload files.
 
+**Keep it up to date:** on the **hernancrist/PMM-OS** marketplace, turn on **Sync automatically**. Then new versions arrive by themselves. Without it, choose **Check for updates** there now and then. To see your version, ask Claude *"Which PMM OS version do you have?"*
+
 #### Step 6. Start PMM OS
 
 **Open a new chat, type "Start PMM OS" and send it.**
@@ -1366,9 +1368,10 @@ Turn on that connector in Claude (**Connectors**), then reply `connectors` to ch
 
 | Platform | How |
 |----------|-----|
-| Claude plugin | Plugins → PMM OS → **Sync** |
+| Claude plugin | Turn on **Sync automatically** on the hernancrist/PMM-OS marketplace (Customize → Plugins), or choose **Check for updates** there |
 | Claude Project | Download again; replace the Instructions and the knowledge files |
-| ChatGPT | Download again; replace the Instructions and the pack files |
+| ChatGPT plugin | Download the new `pmm-os-chatgpt-plugin.zip`, remove PMM OS in Plugins, and upload the new file |
+| ChatGPT Project | Download again; replace the Instructions and the pack files |
 | Claude Code | `/plugin marketplace update pmm-os` |
 | Cursor | Download again; replace the copied folders |
 

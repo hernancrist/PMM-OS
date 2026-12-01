@@ -70,10 +70,11 @@ If it does not, the instructions were not loaded. Re-check the Instructions step
 
 | Platform | How |
 |----------|-----|
-| Claude plugin | Plugins → PMM OS → **Sync** |
+| Claude plugin | Turn on **Sync automatically** on the hernancrist/PMM-OS marketplace (Customize → Plugins), or choose **Check for updates** there |
 | Claude Project | Download again; replace the Instructions and the knowledge files |
-| ChatGPT | Download again; replace the Instructions and the pack files |
-| Claude Code | `/plugin marketplace update pmm-os` |
+| ChatGPT plugin | Download the new `chatgpt/pmm-os-chatgpt-plugin.zip`, remove PMM OS in Plugins, and upload the new file |
+| ChatGPT Project | Download again; replace the Instructions and the pack files |
+| Claude Code | Turn on auto-update: `/plugin` → **Marketplaces** → pmm-os → auto-update. Or now: `claude plugin update pmm-os@pmm-os` |
 | Cursor | Download again; replace the copied folders |
 
 Your initiatives are never changed by an update.

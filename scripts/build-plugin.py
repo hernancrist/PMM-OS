@@ -100,7 +100,7 @@ DESCRIPTION = (
     "through %(stages)d stages, from intake to learning, with %(agents)d agents, %(commands)d commands (/pmm-os:*) and "
     "%(templates)d deliverable templates. It asks before it writes, sources every claim or labels it an assumption, "
     "keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion "
-    "or Confluence." % C
+    "or Confluence. Version %(version)s." % dict(C, version=VERSION)
 )
 SKILL_DESCRIPTION = (
     "PMM OS (product marketing operating system, not Product OS). When the user says PMM OS, use this skill, not Product OS. "
