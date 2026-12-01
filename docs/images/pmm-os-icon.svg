@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="t">
+<title id="t">PMM OS</title>
+<defs>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#brandDiag)"/>
+<rect x="112" y="112" width="800" height="800" rx="160" fill="#0f1420" fill-opacity="0.18" stroke="#f4f6fa" stroke-opacity="0.35" stroke-width="8"/>
+<text x="512" y="540" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="300" font-weight="700" letter-spacing="-8" fill="#f4f6fa">PMM</text>
+<text x="512" y="760" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="200" font-weight="700" letter-spacing="24" fill="#f4f6fa" fill-opacity="0.92">OS</text>
+</svg>

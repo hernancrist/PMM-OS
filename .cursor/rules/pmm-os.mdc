@@ -1,0 +1,90 @@
+---
+description: "PMM OS rules for AI-assisted product marketing: guided questions, clear output, evidence, approval gates"
+alwaysApply: true
+---
+
+# PMM OS Project Rules
+
+> PMM OS is the AI-powered operating system for product marketing. AI accelerates the work. Product marketers own the strategy.
+
+## Philosophy
+
+The PMM makes every decision, owns every factual claim, approves every deliverable and decides what is published. Agents research, draft and check. Nothing is invented.
+
+## Canonical Content Location
+
+- **Agents:** `.claude/agents/*.md` (48 agents; Cursor adapters in `.cursor/agents/`)
+- **Skills:** `.claude/skills/*.md` (playbooks read by path)
+- **Commands:** `.claude/commands/*.md` (in Cursor, ask for the same thing in plain words)
+- **Templates:** `templates/<stage-folder>/<deliverable>.md` (46)
+- **Format:** `docs/reference/document-format.md`
+
+Also read `CLAUDE.md` for the stages, rules and quality bar.
+
+## Output Style (always on)
+
+Follow `.claude/skills/clear-output.md`:
+1. Lead with the next action
+2. Number multi-step tasks
+3. End with one concrete next step
+4. No preamble, no recap, no closers
+5. Cap lists to 5 items
+6. Restate where the PMM is every turn
+7. Current state only: no version history in deliverables (`.claude/skills/doc-hygiene.md`)
+8. Every deliverable opens with the standard header and TL;DR
+
+## Guided Questions (always on)
+
+Follow `.claude/skills/guided-questions.md`: ask before writing, one question at a time ("Question 2 of 4"), numbered options with the recommended one marked, at most 5 before a draft and a second round after, never ask what a source or `progress.yaml` answers, no decision made by the agent alone.
+
+## Evidence and Approval (always on)
+
+1. Never fake data. Every claim has a source or an assumption label (`.claude/skills/evidence-and-claims.md`)
+2. Governance Check runs before approval and publishing (`.claude/skills/governance-review.md`)
+3. Nothing publishes without the PMM's explicit yes on the exact plan (`.claude/skills/publishing.md`)
+
+## Guided Workflow
+
+Start (six questions and a playback), then the 10 stages (`.claude/skills/guided-workflow.md`):
+
+0. **Start** → `.claude/agents/pmm-orchestrator.md`
+1. **01 Intake & Alignment** → `pmm-orchestrator`, `stakeholder-alignment-lead`, `product-context-analyst`
+2. **02 Market Intelligence** → `market-research-analyst`, `competitive-intelligence-analyst`, `discovery-researcher`, `customer-insights-agent`
+3. **03 Audience & ICP** → `icp-strategist`, `persona-researcher`, `buyer-journey-designer`
+4. **04 Positioning & Messaging** → `positioning-strategist`, `messaging-architect` (+ `competitive-intelligence-analyst`, `customer-insights-agent`)
+5. **05 Pricing & Packaging** → `pricing-strategist`, `packaging-analyst`, `value-modeling-agent`
+6. **06 GTM Strategy** → `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`
+7. **07 Sales Enablement** → `sales-enablement-agent`, `battlecard-writer`, `pitch-narrative-designer`
+8. **08 Launch & Activation** → `launch-manager`, `readiness-assessor`, `communications-lead` (+ `social-media-marketing-manager`, `campaign-manager`)
+9. **09 Measure & Optimize** → `performance-analyst`, `experimentation-lead`, `adoption-insights-agent`, `campaign-tracker`
+10. **10 Learn & Refresh** → `retrospective-facilitator`, `win-loss-analyst`, `knowledge-curator`
+
+Across stages (system agents):
+- Run the OS: `board-keeper`, `workstream-coordinator`, `doc-librarian`, `connector-setup-guide`
+- Tracking: `decision-logger`, `risk-manager`, `dependency-tracker`, `stakeholder-update-writer`
+- Producers: `presentation-designer`, `dashboard-builder`, `content-asset-writer`, `brand-voice-editor`
+- Review: `independent-reviewer` (fresh-eyes critique), `governance-check` (approval gates and the final check), `pmm-publisher` (publishing after approval)
+
+Parallel: 02 + 03 once 01 is done; 07 + 08 preparation once 06 is done (`.claude/skills/multi-chat.md`).
+
+## How to Use Agents in Cursor
+
+Read the agent file and follow it:
+
+```
+Read .claude/agents/pmm-orchestrator.md and start PMM OS
+```
+
+```
+Read .claude/agents/battlecard-writer.md and draft the Competitive Battlecards for [initiative]
+```
+
+For multi-agent work, run each agent in turn by reading its file.
+
+## Progress
+
+Track progress in `initiatives/<initiative>/progress.yaml`; deliverables go in `initiatives/<initiative>/<stage-folder>/<deliverable>.md`. Missing information never blocks: record an open item (what is missing, owner, revisit stage) and keep going. Short replies work: `board`, `task <n>`, `docs`, `next`, `later`, `approve`, `connectors`, `settings`.
+
+## Session Handover
+
+Before ending a session, follow `.claude/skills/session-handover.md` and write `initiatives/<initiative>/HANDOVER.md`.

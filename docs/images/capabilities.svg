@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="608" viewBox="0 0 1280 608" role="img" aria-labelledby="t d">
+<title id="t">PMM OS capabilities</title>
+<desc id="d">Market &amp; Competitive Intelligence: Transform market signals and competitive research into structured insights, differentiated positioning, and strategic recommendations. Positioning &amp; Messaging Architecture: Build consistent value propositions, messaging frameworks, narratives, and differentiated product stories. GTM Planning &amp; Orchestration: Coordinate audience strategy, launch plans, channel activities, stakeholders, and success criteria. Sales Enablement Intelligence: Develop battlecards, sales narratives, pitch materials, objection handling, and customer-facing content. AI-Powered Workflow Automation: Accelerate structured drafting, reviews, gap assessments, and repeatable PMM activities through AI agents. Performance &amp; Optimization: Connect GTM objectives to measurable outcomes, analyze results, and translate feedback into strategic improvements.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4f6ff0" stop-opacity="0.45"/><stop offset="1" stop-color="#4f6ff0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#9b7af0" stop-opacity="0.40"/><stop offset="1" stop-color="#9b7af0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  
+</defs>
+<rect width="1280" height="608" rx="20" fill="#0f1420"/>
+<rect width="1280" height="608" rx="20" fill="url(#grid)"/>
+<ellipse cx="1120" cy="40" rx="380" ry="220" fill="url(#glowViolet)"/>
+<text x="48" y="58" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#a3abbf">CAPABILITIES</text>
+<text x="48" y="92" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f4f6fa">Built for the work <tspan fill="url(#brand)">Product Marketers actually do.</tspan></text>
+<rect x="48.0" y="128" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="48.0" y="128" width="381.3" height="4" rx="2" fill="#4f6ff0"/>
+<text x="70.0" y="164" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#4f6ff0">CAPABILITY</text>
+<text x="70.0" y="192" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Market &amp; Competitive Intelligence</text>
+<text x="70.0" y="220" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Transform market signals and competitive research</text>
+<text x="70.0" y="239" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">into structured insights, differentiated</text>
+<text x="70.0" y="258" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">positioning, and strategic recommendations.</text>
+<rect x="449.3" y="128" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="449.3" y="128" width="381.3" height="4" rx="2" fill="#9b7af0"/>
+<text x="471.3" y="164" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#9b7af0">CAPABILITY</text>
+<text x="471.3" y="192" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Positioning &amp; Messaging</text>
+<text x="471.3" y="216" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Architecture</text>
+<text x="471.3" y="244" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Build consistent value propositions, messaging</text>
+<text x="471.3" y="263" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">frameworks, narratives, and differentiated product</text>
+<text x="471.3" y="282" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">stories.</text>
+<rect x="850.7" y="128" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="850.7" y="128" width="381.3" height="4" rx="2" fill="#e27bc0"/>
+<text x="872.7" y="164" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#e27bc0">CAPABILITY</text>
+<text x="872.7" y="192" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">GTM Planning &amp; Orchestration</text>
+<text x="872.7" y="220" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Coordinate audience strategy, launch plans,</text>
+<text x="872.7" y="239" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">channel activities, stakeholders, and success</text>
+<text x="872.7" y="258" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">criteria.</text>
+<rect x="48.0" y="338" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="48.0" y="338" width="381.3" height="4" rx="2" fill="#4f6ff0"/>
+<text x="70.0" y="374" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#4f6ff0">CAPABILITY</text>
+<text x="70.0" y="402" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Sales Enablement Intelligence</text>
+<text x="70.0" y="430" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Develop battlecards, sales narratives, pitch</text>
+<text x="70.0" y="449" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">materials, objection handling, and customer-facing</text>
+<text x="70.0" y="468" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">content.</text>
+<rect x="449.3" y="338" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="449.3" y="338" width="381.3" height="4" rx="2" fill="#9b7af0"/>
+<text x="471.3" y="374" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#9b7af0">CAPABILITY</text>
+<text x="471.3" y="402" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">AI-Powered Workflow Automation</text>
+<text x="471.3" y="430" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Accelerate structured drafting, reviews, gap</text>
+<text x="471.3" y="449" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">assessments, and repeatable PMM activities through</text>
+<text x="471.3" y="468" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">AI agents.</text>
+<rect x="850.7" y="338" width="381.3" height="190" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="850.7" y="338" width="381.3" height="4" rx="2" fill="#3cc6b0"/>
+<text x="872.7" y="374" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#3cc6b0">CAPABILITY</text>
+<text x="872.7" y="402" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Performance &amp; Optimization</text>
+<text x="872.7" y="430" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Connect GTM objectives to measurable outcomes,</text>
+<text x="872.7" y="449" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">analyze results, and translate feedback into</text>
+<text x="872.7" y="468" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">strategic improvements.</text>
+<text x="640.0" y="582" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f4f6fa">AI accelerates the work. Product marketers own the strategy.</text>
+<rect x="0.5" y="0.5" width="1279" height="607" rx="19.5" fill="none" stroke="#2a3350"/>
+</svg>

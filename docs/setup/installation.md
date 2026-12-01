@@ -1,0 +1,73 @@
+# Installation
+
+> **TL;DR:** Pick where you work. Claude: add the PMM OS plugin, or set up a Claude Project. ChatGPT: set up a Project with the instructions and file pack. Claude Code: add the `pmm-os` plugin. Cursor: download PMM OS into your project folder. Each path takes about 10 minutes, and none needs coding.
+
+PMM OS is free and public. You download it; you do not need an account with us.
+
+**Repository address:** https://github.com/hernancrist/PMM-OS (public and free; you download or clone it, nobody outside the project can change it).
+
+## Claude (web, desktop, mobile)
+
+### Option 1: The plugin (fastest)
+
+1. In Claude, open **Plugins** (left sidebar, or under Settings or Customize, depending on your app)
+2. Choose **Add**, then **Add marketplace**, then **Add from a repository**
+3. Paste `https://github.com/hernancrist/PMM-OS` and choose **Sync**. If **PMM OS** shows an **Add** button, click it
+4. Start a chat and say: *"Start PMM OS."*
+
+### Option 2: A Claude Project
+
+1. **Download PMM OS:** on the [repository page](https://github.com/hernancrist/PMM-OS) choose **Code → Download ZIP**, then unzip it
+2. **Show hidden folders:** on a Mac press **Cmd+Shift+.** in Finder; on Windows turn on **View → Show → Hidden items**. The agent files are in a folder named `.claude`
+3. **Create a Project** in Claude (for example "PMM OS")
+4. **Instructions:** open `claude-ai/project-instructions.md`, copy everything below its line, and paste it into the project's **Instructions**
+5. **Knowledge:** upload the starter files listed in [claude-ai/README.md](../../claude-ai/README.md)
+6. Start a chat in the project and say: *"Start PMM OS."*
+
+To publish to Google Drive, Notion or Confluence, turn on that connector: [connectors.md](connectors.md).
+
+## ChatGPT
+
+1. **Download PMM OS** (as above) and open the `chatgpt` folder
+2. **Create a Project** in ChatGPT (for example "PMM OS")
+3. **Instructions:** copy everything below the line in `chatgpt/project-instructions.md` into the project's **Instructions**
+4. **Files:** upload the files in `chatgpt/pack/`
+5. Start a chat and say: *"Start PMM OS."*
+
+Details and plan limits: [chatgpt/README.md](../../chatgpt/README.md).
+
+## Claude Code
+
+1. Open Claude Code in the folder where you want your initiatives to live
+2. Add the marketplace: `/plugin marketplace add hernancrist/PMM-OS`
+3. Install the plugin: `/plugin install pmm-os@pmm-os`
+4. Start: `/pmm-os:guide`
+
+Your deliverables are saved in `initiatives/<initiative>/` in that folder. Commands: [commands.md](../reference/commands.md).
+
+## Cursor
+
+1. **Download PMM OS** (as above)
+2. **Copy into your project folder:** the `.claude`, `.cursor`, `templates` and `docs` folders
+3. Open the folder in Cursor. The rule in `.cursor/rules/pmm-os.mdc` loads PMM OS automatically
+4. In the chat, say: *"Read `.claude/agents/pmm-orchestrator.md` and start PMM OS."*
+
+## Check It Works
+
+On any platform, the first reply after "Start PMM OS" should:
+1. Ask Start question 1 of 6, with numbered or tappable choices
+2. Show the connectors in one line
+
+If it does not, the instructions were not loaded. Re-check the Instructions step for your platform.
+
+## Updating
+
+| Platform | How |
+|----------|-----|
+| Claude plugin | Plugins → PMM OS → **Sync** |
+| Claude Project | Download again; replace the Instructions and the knowledge files |
+| ChatGPT | Download again; replace the Instructions and the pack files |
+| Claude Code | `/plugin marketplace update pmm-os` |
+| Cursor | Download again; replace the copied folders |
+
+Your initiatives are never changed by an update.

@@ -1,0 +1,19 @@
+{
+  "name": "pmm-os",
+  "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 48 agents, 36 commands (/pmm-os:*) and 46 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence.",
+  "owner": {
+    "name": "Hernán Cristaldi",
+    "url": "https://github.com/hernancrist"
+  },
+  "plugins": [
+    {
+      "name": "pmm-os",
+      "source": "./marketplace/pmm-os",
+      "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 48 agents, 36 commands (/pmm-os:*) and 46 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,64 @@
+---
+description: "Stage 10 Learn & Refresh: market feedback, lessons learned, continuous improvement."
+argument-hint: "[--initiative <slug>] [--deliverable <slug>]"
+---
+# /pmm-os:learn
+
+Run Stage 10 Learn & Refresh: market feedback, lessons learned, continuous improvement.
+
+**Output Style:** Follow `.claude/skills/clear-output.md`. **Guided Questions:** Follow `.claude/skills/guided-questions.md`. **Format:** `docs/reference/document-format.md`.
+
+## Usage
+
+```
+/pmm-os:learn
+/pmm-os:learn --initiative <slug>
+/pmm-os:learn --deliverable launch-retrospective
+```
+
+In a chat, "start learn & refresh" or "do stage 10" is the same request.
+
+## Arguments
+
+| Argument | Required | Description |
+|----------|----------|-------------|
+| `--initiative` | No | Initiative slug (defaults to the current one) |
+| `--deliverable` | No | Do one deliverable only: `launch-retrospective`, `win-loss-synthesis`, `messaging-refresh-recommendations` |
+
+## Deliverables
+
+| Deliverable | Template | Saved as |
+|-------------|----------|----------|
+| Launch Retrospective | `templates/10-learn-refresh/launch-retrospective.md` | `initiatives/<slug>/10-learn-refresh/launch-retrospective.md` |
+| Win/Loss Synthesis | `templates/10-learn-refresh/win-loss-synthesis.md` | `initiatives/<slug>/10-learn-refresh/win-loss-synthesis.md` |
+| Messaging Refresh Recommendations | `templates/10-learn-refresh/messaging-refresh-recommendations.md` | `initiatives/<slug>/10-learn-refresh/messaging-refresh-recommendations.md` |
+
+**Output:** Updated knowledge that strengthens the next cycle of intelligence and strategy.
+
+**Reads:** approved deliverables from 08, 09. **Informs:** 01 (next cycle of context).
+
+## What It Does
+
+1. Reads `progress.yaml` and the approved deliverables this stage builds on; offers any open items due at this stage
+2. Says which deliverables it will make, in order, and about how long each takes
+3. For each deliverable, the agent asks its guided questions (at most 5), drafts it, then asks a second round
+4. Marks every gap as a named TBD and records it in `open_items`; sources every claim or labels it an assumption
+5. Shows the draft for review; on the PMM's approval, runs Governance Check, then offers `/pmm-os:publish`
+
+When this stage is done, the PMM Orchestrator offers to start the next cycle at 01 with these learnings as context.
+
+## Agents
+
+- `.claude/agents/retrospective-facilitator.md` (Retrospective Facilitator): Launch Retrospective
+- `.claude/agents/win-loss-analyst.md` (Win/Loss Analyst): Win/Loss Synthesis
+- `.claude/agents/knowledge-curator.md` (Knowledge Curator): Messaging Refresh Recommendations, and carries the learnings into the next cycle
+- `.claude/agents/governance-check.md` (Governance Check): checks each deliverable before approval
+
+## Approval
+
+Each deliverable stays a Draft until the PMM approves it. Nothing is published until the PMM approves the publish plan.
+
+## See Also
+
+- `/pmm-os:guide`: guided mode across all stages
+- `/pmm-os:next`: the next recommended step

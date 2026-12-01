@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="400" viewBox="0 0 1400 400" role="img" aria-labelledby="t d">
+<title id="t">The PMM OS lifecycle: Start plus 10 stages in four layers</title>
+<desc id="d">Start, then 10 stages. Intelligence: 01 Intake and Alignment, 02 Market Intelligence, 03 Audience and ICP. Strategy: 04 Positioning and Messaging, 05 Pricing and Packaging, 06 GTM Strategy. Activation: 07 Sales Enablement, 08 Launch and Activation. Optimization: 09 Measure and Optimize, 10 Learn and Refresh.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4f6ff0" stop-opacity="0.45"/><stop offset="1" stop-color="#4f6ff0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#9b7af0" stop-opacity="0.40"/><stop offset="1" stop-color="#9b7af0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  
+</defs>
+<rect width="1400" height="400" rx="20" fill="#0f1420"/>
+<rect width="1400" height="400" rx="20" fill="url(#grid)"/>
+<ellipse cx="700" cy="420" rx="700" ry="200" fill="url(#glowBlue)" opacity="0.6"/>
+<text x="48" y="58" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#a3abbf">THE PMM LIFECYCLE</text>
+<text x="48" y="92" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f4f6fa">One operating system. <tspan fill="url(#brand)">Ten connected stages.</tspan></text>
+<rect x="48" y="178" width="96" height="150" rx="14" fill="#1c2336" stroke="#2a3350" stroke-dasharray="4 4"/>
+<text x="96.0" y="240" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#a3abbf">START</text>
+<text x="96.0" y="266" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f4f6fa">6 steps</text>
+<text x="96.0" y="286" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#f4f6fa">incl. playback</text>
+<line x1="144" y1="253.0" x2="168" y2="253.0" stroke="#6f7892" stroke-width="2"/>
+<path d="M160 248.0 L168 253.0 L160 258.0" fill="none" stroke="#6f7892" stroke-width="2"/>
+<rect x="168" y="134" width="333.8" height="28" rx="8" fill="#4f6ff0" fill-opacity="0.14" stroke="#4f6ff0" stroke-opacity="0.55"/>
+<text x="334.9" y="153" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#4f6ff0">01 · INTELLIGENCE</text>
+<rect x="168.0" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="168.0" y="178" width="104.6" height="4" rx="2" fill="#4f6ff0"/>
+<text x="182.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#4f6ff0">01</text>
+<text x="182.0" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Intake &amp;</text>
+<text x="182.0" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Alignment</text>
+<rect x="282.6" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="282.6" y="178" width="104.6" height="4" rx="2" fill="#4f6ff0"/>
+<text x="296.6" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#4f6ff0">02</text>
+<text x="296.6" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Market</text>
+<text x="296.6" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Intelligence</text>
+<rect x="397.2" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="397.2" y="178" width="104.6" height="4" rx="2" fill="#4f6ff0"/>
+<text x="411.2" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#4f6ff0">03</text>
+<text x="411.2" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Audience</text>
+<text x="411.2" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">&amp; ICP</text>
+<rect x="527.8000000000001" y="134" width="333.8" height="28" rx="8" fill="#9b7af0" fill-opacity="0.14" stroke="#9b7af0" stroke-opacity="0.55"/>
+<text x="694.7" y="153" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#9b7af0">02 · STRATEGY</text>
+<rect x="527.8" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="527.8" y="178" width="104.6" height="4" rx="2" fill="#9b7af0"/>
+<text x="541.8" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#9b7af0">04</text>
+<text x="541.8" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Positioning</text>
+<text x="541.8" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">&amp; Messaging</text>
+<rect x="642.4" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="642.4" y="178" width="104.6" height="4" rx="2" fill="#9b7af0"/>
+<text x="656.4" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#9b7af0">05</text>
+<text x="656.4" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Pricing &amp;</text>
+<text x="656.4" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Packaging</text>
+<rect x="757.0" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="757.0" y="178" width="104.6" height="4" rx="2" fill="#9b7af0"/>
+<text x="771.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#9b7af0">06</text>
+<text x="771.0" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">GTM</text>
+<text x="771.0" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Strategy</text>
+<rect x="887.6000000000001" y="134" width="219.2" height="28" rx="8" fill="#e27bc0" fill-opacity="0.14" stroke="#e27bc0" stroke-opacity="0.55"/>
+<text x="997.2" y="153" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#e27bc0">03 · ACTIVATION</text>
+<rect x="887.6" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="887.6" y="178" width="104.6" height="4" rx="2" fill="#e27bc0"/>
+<text x="901.6" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e27bc0">07</text>
+<text x="901.6" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Sales</text>
+<text x="901.6" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Enablement</text>
+<rect x="1002.2" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="1002.2" y="178" width="104.6" height="4" rx="2" fill="#e27bc0"/>
+<text x="1016.2" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e27bc0">08</text>
+<text x="1016.2" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Launch &amp;</text>
+<text x="1016.2" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Activation</text>
+<rect x="1132.8000000000002" y="134" width="219.2" height="28" rx="8" fill="#3cc6b0" fill-opacity="0.14" stroke="#3cc6b0" stroke-opacity="0.55"/>
+<text x="1242.4" y="153" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#3cc6b0">04 · OPTIMIZATION</text>
+<rect x="1132.8" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="1132.8" y="178" width="104.6" height="4" rx="2" fill="#3cc6b0"/>
+<text x="1146.8" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3cc6b0">09</text>
+<text x="1146.8" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Measure &amp;</text>
+<text x="1146.8" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Optimize</text>
+<rect x="1247.4" y="178" width="104.6" height="150" rx="14" fill="#161c2b" stroke="#2a3350"/>
+<rect x="1247.4" y="178" width="104.6" height="4" rx="2" fill="#3cc6b0"/>
+<text x="1261.4" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#3cc6b0">10</text>
+<text x="1261.4" y="270" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Learn &amp;</text>
+<text x="1261.4" y="290" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f4f6fa">Refresh</text>
+<text x="48" y="370" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">48 agents (29 stage · 4 PMM work · 15 system) · 46 deliverable templates · every output informs the next stage</text>
+<rect x="0.5" y="0.5" width="1399" height="399" rx="19.5" fill="none" stroke="#2a3350"/>
+</svg>

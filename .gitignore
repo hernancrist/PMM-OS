@@ -1,0 +1,13 @@
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# A PMM's own initiative work stays on their machine, not in the public repo.
+# initiatives/README.md is kept to explain the folder.
+initiatives/*
+!initiatives/README.md
+
+# Build brief for this repo (includes the concept site's raw HTML/JS); not shipped.
+.pmm-spec/

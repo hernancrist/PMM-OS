@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="t d">
+<title id="t">The PMM OS learning loop</title>
+<desc id="d">Context, then Intelligence, Strategy, Execution, Measurement and Learning. Learning feeds the next cycle of context.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4f6ff0" stop-opacity="0.45"/><stop offset="1" stop-color="#4f6ff0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#9b7af0" stop-opacity="0.40"/><stop offset="1" stop-color="#9b7af0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f4f6fa" fill-opacity="0.85"/></marker>
+</defs>
+<rect width="1000" height="680" rx="20" fill="#0f1420"/>
+<rect width="1000" height="680" rx="20" fill="url(#grid)"/>
+<ellipse cx="500" cy="350" rx="300" ry="300" fill="url(#glowBlue)" opacity="0.7"/>
+<text x="48" y="58" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#a3abbf">THE LEARNING LOOP</text>
+<circle cx="500" cy="350" r="226" fill="none" stroke="url(#brandDiag)" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M581.0 139.0 A226 226 0 0 1 642.2 174.4" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M723.2 314.6 A226 226 0 0 1 723.2 385.4" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M642.2 525.6 A226 226 0 0 1 581.0 561.0" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M419.0 561.0 A226 226 0 0 1 357.8 525.6" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M276.8 385.4 A226 226 0 0 1 276.8 314.6" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M357.8 174.4 A226 226 0 0 1 419.0 139.0" fill="none" stroke="#f4f6fa" stroke-opacity="0.75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="412.0" y="99.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#4f6ff0" stroke-width="1.8"/>
+<circle cx="436.0" cy="124.0" r="6" fill="#4f6ff0"/>
+<text x="510.0" y="130.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Context</text>
+<rect x="607.7" y="212.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#6a72f1" stroke-width="1.8"/>
+<circle cx="631.7" cy="237.0" r="6" fill="#6a72f1"/>
+<text x="705.7" y="243.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Intelligence</text>
+<rect x="607.7" y="438.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#9b7af0" stroke-width="1.8"/>
+<circle cx="631.7" cy="463.0" r="6" fill="#9b7af0"/>
+<text x="705.7" y="469.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Strategy</text>
+<rect x="412.0" y="551.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#e27bc0" stroke-width="1.8"/>
+<circle cx="436.0" cy="576.0" r="6" fill="#e27bc0"/>
+<text x="510.0" y="582.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Execution</text>
+<rect x="216.3" y="438.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#8aa0c8" stroke-width="1.8"/>
+<circle cx="240.3" cy="463.0" r="6" fill="#8aa0c8"/>
+<text x="314.3" y="469.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Measurement</text>
+<rect x="216.3" y="212.0" width="176" height="50" rx="25" fill="#161c2b" stroke="#3cc6b0" stroke-width="1.8"/>
+<circle cx="240.3" cy="237.0" r="6" fill="#3cc6b0"/>
+<text x="314.3" y="243.0" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#f4f6fa">Learning</text>
+<text x="500" y="328" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="url(#brand)">PMM OS</text>
+<text x="500" y="360" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#f4f6fa">Learning feeds the next</text>
+<text x="500" y="382" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#f4f6fa">cycle of context.</text>
+<text x="500" y="656" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#6f7892">EVERY INSIGHT STRENGTHENS THE SYSTEM</text>
+<rect x="0.5" y="0.5" width="999" height="679" rx="19.5" fill="none" stroke="#2a3350"/>
+</svg>
