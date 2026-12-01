@@ -63,7 +63,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some of them (recommended)
 3. Not yet (record as named TBDs)
 
-**Question 4 of 4: Which teams must approve before anything reaches customers?**
+**Question 4 of 4: Which teams must approve before anything reaches customers? (pick all that apply)**
 
 1. Product and marketing leadership (recommended)
 2. Sales leadership too

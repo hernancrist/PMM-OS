@@ -656,7 +656,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. No, propose options (recommended)
 3. Decide later (named TBD)
 
-**Question 4 of 4: What constraints apply?**
+**Question 4 of 4: What constraints apply? (pick all that apply)**
 
 1. Existing contracts
 2. Sales compensation
@@ -779,20 +779,20 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: How is the product priced today?**
+**Question 1 of 4: How is the product priced today? (pick all that apply)**
 
 1. Per user or seat
 2. By usage
 3. Flat fee
 4. Not priced yet (recommended)
 
-**Question 2 of 4: Which candidate metrics should I compare?**
+**Question 2 of 4: Which candidate metrics should I compare? (pick all that apply)**
 
 1. Propose candidates from the value propositions (recommended)
 2. I will list them
 3. Both
 
-**Question 3 of 4: What data can you share about usage or value?**
+**Question 3 of 4: What data can you share about usage or value? (pick all that apply)**
 
 1. Usage data
 2. Customer outcome data
@@ -1031,7 +1031,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Yes, I will share it
 2. Not yet (named TBD) (recommended)
 
-**Question 4 of 4: Which teams carry the GTM?**
+**Question 4 of 4: Which teams carry the GTM? (pick all that apply)**
 
 1. Sales and marketing
 2. Add customer success (recommended)
@@ -1157,7 +1157,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: Which channels are available today?**
+**Question 1 of 4: Which channels are available today? (pick all that apply)**
 
 1. I will list them
 2. Propose from the Buyer Journey
@@ -1614,7 +1614,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 5: What is social media for in this initiative?**
+**Question 1 of 5: What is social media for in this initiative? (pick all that apply)**
 
 1. Awareness
 2. Engagement and community
@@ -1778,14 +1778,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 5"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 5: What should this video campaign do?**
+**Question 1 of 5: What should this video campaign do? (pick all that apply)**
 
 1. Build awareness of the launch (recommended)
 2. Drive sign-ups, demos or trials
 3. Explain the product (the web hero video)
 4. Several of these
 
-**Question 2 of 5: Where will the videos run?**
+**Question 2 of 5: Where will the videos run? (pick all that apply)**
 
 1. Paid social and organic reels, shorts and TikTok (recommended)
 2. YouTube pre-roll
@@ -1799,7 +1799,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 5"). Skip a
 2. No production budget: made in-house or with a video tool
 3. Not known yet (named TBD)
 
-**Question 4 of 5: Which lengths do you need?**
+**Question 4 of 5: Which lengths do you need? (pick all that apply)**
 
 1. 15s, 30s and 60s (recommended)
 2. 6s bumper and 15s only

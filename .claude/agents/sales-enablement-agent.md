@@ -47,20 +47,20 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some, scattered
 3. None yet
 
-**Question 2 of 4: Where do the objections come from?**
+**Question 2 of 4: Where do the objections come from? (pick all that apply)**
 
 1. Sales call notes you share
 2. Win/loss notes
 3. Stage 03 persona objections
 4. All of these (recommended)
 
-**Question 3 of 4: Who are the discovery questions for?**
+**Question 3 of 4: Who are the discovery questions for? (pick all that apply)**
 
 1. Account executives
 2. Sales development reps
 3. Both (recommended)
 
-**Question 4 of 4: Who reviews before release to the field?**
+**Question 4 of 4: Who reviews before release to the field? (pick all that apply)**
 
 1. Sales leadership (recommended)
 2. Sales enablement team

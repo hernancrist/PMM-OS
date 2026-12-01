@@ -55,7 +55,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 3. Global
 4. Same as the Initiative Brief (recommended)
 
-**Question 3 of 4: What sources can I use?**
+**Question 3 of 4: What sources can I use? (pick all that apply)**
 
 1. Analyst reports you share
 2. Public web research

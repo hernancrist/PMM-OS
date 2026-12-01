@@ -44,7 +44,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: Which announcement format?**
+**Question 1 of 4: Which announcement format? (pick all that apply)**
 
 1. Blog post (recommended)
 2. Press release

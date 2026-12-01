@@ -60,7 +60,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. No, propose options (recommended)
 3. Decide later (named TBD)
 
-**Question 4 of 4: What constraints apply?**
+**Question 4 of 4: What constraints apply? (pick all that apply)**
 
 1. Existing contracts
 2. Sales compensation

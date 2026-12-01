@@ -42,20 +42,20 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: How is the product priced today?**
+**Question 1 of 4: How is the product priced today? (pick all that apply)**
 
 1. Per user or seat
 2. By usage
 3. Flat fee
 4. Not priced yet (recommended)
 
-**Question 2 of 4: Which candidate metrics should I compare?**
+**Question 2 of 4: Which candidate metrics should I compare? (pick all that apply)**
 
 1. Propose candidates from the value propositions (recommended)
 2. I will list them
 3. Both
 
-**Question 3 of 4: What data can you share about usage or value?**
+**Question 3 of 4: What data can you share about usage or value? (pick all that apply)**
 
 1. Usage data
 2. Customer outcome data

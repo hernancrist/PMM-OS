@@ -49,7 +49,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Your team's existing stages (share them)
 3. Add Expansion after Adoption
 
-**Question 2 of 4: How is this product bought?**
+**Question 2 of 4: How is this product bought? (pick all that apply)**
 
 1. Sales-led (recommended)
 2. Product-led (self-serve)
@@ -61,7 +61,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. The Economic Buyer
 3. Map each persona separately
 
-**Question 4 of 4: How should the journey look?**
+**Question 4 of 4: How should the journey look? (pick all that apply)**
 
 1. A table in a doc
 2. A visual journey page (artifact) (recommended)

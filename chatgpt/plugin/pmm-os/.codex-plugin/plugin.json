@@ -1,6 +1,6 @@
 {
   "name": "pmm-os",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "PMM OS, the AI-powered operating system for product marketing: guided questions, 10 stages, 49 agents, 50 deliverable templates and a PMM OS Board. Type \"@PMM OS Start PMM OS\", or choose Try in chat.",
   "author": {
     "name": "Hernán Cristaldi"

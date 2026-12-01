@@ -49,7 +49,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Messaging and enablement (recommended)
 3. Everything the evidence touches
 
-**Question 2 of 3: How should recommendations be ranked?**
+**Question 2 of 3: How should recommendations be ranked? (pick all that apply)**
 
 1. By impact on win rate
 2. By effort

@@ -45,14 +45,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. First 90 days
 3. A custom period
 
-**Question 2 of 3: What data can you share?**
+**Question 2 of 3: What data can you share? (pick all that apply)**
 
 1. Dashboard export
 2. CRM report
 3. Product analytics report
 4. Several of these (recommended)
 
-**Question 3 of 3: Who is the readout for?**
+**Question 3 of 3: Who is the readout for? (pick all that apply)**
 
 1. Leadership (recommended)
 2. The PMM team

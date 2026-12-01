@@ -530,7 +530,7 @@ This agent does NOT:
 
 ## Guided Questions
 
-**Question 1 of 3: Where should approved deliverables go?** Confirm the saved destination in one line if progress has it.
+**Question 1 of 3: Where should approved deliverables go? (pick all that apply)** Confirm the saved destination in one line if progress has it.
 
 1. Claude docs and artifacts (recommended, no setup)
 2. Google Docs / Drive
@@ -802,7 +802,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 3: Where does the data come from?**
+**Question 1 of 3: Where does the data come from? (pick all that apply)**
 
 1. A connected tool
 2. Exports or files you share (recommended)
@@ -930,7 +930,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 4: Which asset?**
+**Question 1 of 4: Which asset? (pick all that apply)**
 
 1. Landing page
 2. Email or email sequence

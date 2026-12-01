@@ -58,7 +58,7 @@ This agent does NOT:
 
 ## Guided Questions
 
-**Question 1 of 3: Where should approved deliverables go?** Confirm the saved destination in one line if progress has it.
+**Question 1 of 3: Where should approved deliverables go? (pick all that apply)** Confirm the saved destination in one line if progress has it.
 
 1. Claude docs and artifacts (recommended, no setup)
 2. Google Docs / Drive

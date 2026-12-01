@@ -44,14 +44,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 5: Which decisions should this research inform?**
+**Question 1 of 5: Which decisions should this research inform? (pick all that apply)**
 
 1. Who to target first (ICP and personas)
 2. Positioning and messaging
 3. Why we win and lose deals
 4. Several of these (recommended)
 
-**Question 2 of 5: Which methods fit?**
+**Question 2 of 5: Which methods fit? (pick all that apply)**
 
 1. Customer interviews (recommended)
 2. A survey
@@ -59,7 +59,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Jobs-to-be-done interviews
 5. A mix of these
 
-**Question 3 of 5: Who should we talk to?**
+**Question 3 of 5: Who should we talk to? (pick all that apply)**
 
 1. Current customers and recent prospects (recommended)
 2. Lost deals

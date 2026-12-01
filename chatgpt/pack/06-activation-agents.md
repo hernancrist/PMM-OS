@@ -132,20 +132,20 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some, scattered
 3. None yet
 
-**Question 2 of 4: Where do the objections come from?**
+**Question 2 of 4: Where do the objections come from? (pick all that apply)**
 
 1. Sales call notes you share
 2. Win/loss notes
 3. Stage 03 persona objections
 4. All of these (recommended)
 
-**Question 3 of 4: Who are the discovery questions for?**
+**Question 3 of 4: Who are the discovery questions for? (pick all that apply)**
 
 1. Account executives
 2. Sales development reps
 3. Both (recommended)
 
-**Question 4 of 4: Who reviews before release to the field?**
+**Question 4 of 4: Who reviews before release to the field? (pick all that apply)**
 
 1. Sales leadership (recommended)
 2. Sales enablement team
@@ -277,7 +277,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Only the competitors seen most in deals (recommended)
 3. Let me choose
 
-**Question 2 of 4: How should cards look?**
+**Question 2 of 4: How should cards look? (pick all that apply)**
 
 1. A battlecard page (artifact) per competitor (recommended)
 2. One doc with a section per competitor
@@ -288,7 +288,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Yes, from public sources only
 2. No (recommended)
 
-**Question 4 of 4: Who in sales reviews the cards?**
+**Question 4 of 4: Who in sales reviews the cards? (pick all that apply)**
 
 1. Sales leadership (recommended)
 2. A few senior sellers
@@ -643,13 +643,13 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. A target window only (recommended)
 3. Not yet (named TBD)
 
-**Question 2 of 4: How should the timeline look?**
+**Question 2 of 4: How should the timeline look? (pick all that apply)**
 
 1. A timeline page (artifact) (recommended)
 2. A table in a doc
 3. Both
 
-**Question 3 of 4: Who attends the go/no-go?**
+**Question 3 of 4: Who attends the go/no-go? (pick all that apply)**
 
 1. The PMM and product lead
 2. Add sales and support leads (recommended)
@@ -778,7 +778,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 3: Which areas need a readiness check?**
+**Question 1 of 3: Which areas need a readiness check? (pick all that apply)**
 
 1. Product, sales, support, marketing
 2. Add legal and compliance (recommended)
@@ -914,7 +914,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: Which announcement format?**
+**Question 1 of 4: Which announcement format? (pick all that apply)**
 
 1. Blog post (recommended)
 2. Press release

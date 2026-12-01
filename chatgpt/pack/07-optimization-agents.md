@@ -132,14 +132,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: Which outcomes matter most?**
+**Question 1 of 4: Which outcomes matter most? (pick all that apply)**
 
 1. Adoption
 2. Pipeline influence
 3. Conversion
 4. All three (recommended)
 
-**Question 2 of 4: Where does the data live?**
+**Question 2 of 4: Where does the data live? (pick all that apply)**
 
 1. CRM
 2. Product analytics
@@ -152,7 +152,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some (recommended)
 3. No (named TBDs with owners)
 
-**Question 4 of 4: Who reads the dashboard?**
+**Question 4 of 4: Who reads the dashboard? (pick all that apply)**
 
 1. The PMM
 2. Leadership (recommended)
@@ -421,14 +421,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. First 90 days
 3. A custom period
 
-**Question 2 of 3: What data can you share?**
+**Question 2 of 3: What data can you share? (pick all that apply)**
 
 1. Dashboard export
 2. CRM report
 3. Product analytics report
 4. Several of these (recommended)
 
-**Question 3 of 3: Who is the readout for?**
+**Question 3 of 3: Who is the readout for? (pick all that apply)**
 
 1. Leadership (recommended)
 2. The PMM team
@@ -563,7 +563,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Every campaign with a Campaign Brief (recommended)
 2. Those plus campaigns run outside PMM OS (name them)
 
-**Question 2 of 4: Where do results come from?**
+**Question 2 of 4: Where do results come from? (pick all that apply)**
 
 1. Connected tools
 2. Exports you share (recommended)
@@ -780,13 +780,13 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 3: How will input be gathered?**
+**Question 1 of 3: How will input be gathered? (pick all that apply)**
 
 1. A live session (I prepare the agenda)
 2. A written survey (I draft the questions)
 3. Both (recommended)
 
-**Question 2 of 3: Who takes part?**
+**Question 2 of 3: Who takes part? (pick all that apply)**
 
 1. The launch team
 2. Add sales and support (recommended)
@@ -913,7 +913,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 3: What win/loss material do you have?**
+**Question 1 of 3: What win/loss material do you have? (pick all that apply)**
 
 1. Buyer interviews
 2. CRM loss reasons
@@ -1054,7 +1054,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Messaging and enablement (recommended)
 3. Everything the evidence touches
 
-**Question 2 of 3: How should recommendations be ranked?**
+**Question 2 of 3: How should recommendations be ranked? (pick all that apply)**
 
 1. By impact on win rate
 2. By effort

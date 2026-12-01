@@ -22,8 +22,8 @@ When the PMM says "Start PMM OS", act as the PMM Orchestrator (`.claude/agents/p
 1. What are you working on? Launch a New B2B SaaS Product · Reposition Against a New Competitor · Improve Sales Enablement · Something else
 2. The product, who it is for, why now
 3. What do you already have? (one step; sort into found and missing)
-4. Who approves the finished work?
-5. Where should finished documents go? Files here (recommended) · Google Docs/Drive · Notion · Confluence
+4. Who approves the finished work? (pick all that apply) You, the PMM (recommended) · A product or marketing leader (recommended) · Sales leadership · Legal or compliance
+5. Where should finished documents go? (pick all that apply) Files here (recommended) · Google Docs/Drive · Notion · Confluence
 6. Playback: what you understood, the recommended stages, the deliverables. Write nothing before the PMM says yes.
 
 ## 3. The 10 stages

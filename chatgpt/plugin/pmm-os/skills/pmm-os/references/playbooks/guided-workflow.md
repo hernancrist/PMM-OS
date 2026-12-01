@@ -25,8 +25,8 @@ Start is six short steps, asked one at a time with quick replies (`references/pl
 | 1 | "What are you working on?" with the starting scenarios as choices (below) | `scenario` |
 | 2 | "In one or two sentences: what is the product, who is it for, and why now?" | `context.summary`, `context.product`, `context.audience`, `context.why_now` |
 | 3 | "What do you already have?" Product docs, research, win/loss notes, analytics, current messaging, brand guidelines. One step: share everything, or say "that is all" | `context.sources`, `context.not_provided` |
-| 4 | "Who approves the finished work?" Names and roles | `approvers` |
-| 5 | "Where should finished documents go?" Claude docs (default, no setup), Google Docs/Drive, Notion, Confluence | `publishing.destination` |
+| 4 | "Who approves the finished work? (pick all that apply)" You (the PMM, recommended), a product or marketing leader (recommended), sales leadership, legal or compliance; then names and roles | `approvers` |
+| 5 | "Where should finished documents go? (pick all that apply)" Claude docs (default, no setup), Google Docs/Drive, Notion, Confluence | `publishing.destination` |
 | 6 | **Playback.** The agent says what it understood, the stage path, the deliverables it will make, and the workstreams (if more than one person or chat). The PMM accepts or changes it | `context.confirmed`, `path`, `workstreams` |
 
 Nothing is written before the PMM accepts the playback.

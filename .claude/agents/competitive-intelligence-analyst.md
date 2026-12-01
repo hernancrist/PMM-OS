@@ -48,14 +48,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. I propose a shortlist from the Market Landscape for you to approve (recommended)
 3. Start with one named competitor
 
-**Question 2 of 4: What kind of competitor matters most here?**
+**Question 2 of 4: What kind of competitor matters most here? (pick all that apply)**
 
 1. Direct (same product category) (recommended)
 2. Indirect (different way to solve the same problem)
 3. Doing nothing or building it in-house
 4. All of these
 
-**Question 3 of 4: What sources can I use?**
+**Question 3 of 4: What sources can I use? (pick all that apply)**
 
 1. Public websites, pricing pages, reviews
 2. Win/loss notes and sales feedback you share

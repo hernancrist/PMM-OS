@@ -196,6 +196,7 @@ FILE: .claude/skills/guided-questions.md
 4. **Ask only what changes the deliverable.** If both answers lead to the same text, do not ask.
 5. **Never ask twice.** An answer in `progress.yaml`, in a source the PMM gave, or in an approved deliverable is used, not asked again.
 6. **Ask, do not demand.** "What research do you already have?", not "Give me all your research."
+7. **One answer or several.** When the options do not exclude each other (channels, platforms, formats, lengths, audiences, competitors in scope, sources, approvers, destinations, asset types, KPIs), the question is pick-all-that-apply: end it with "(pick all that apply)" and mark every option the sources support as recommended. In Claude, ask it with multi-select in the choices tool. In Claude Code, Cursor and ChatGPT, say "Reply with every number that applies, for example 1, 3". When only one answer can be true (a launch tier, the first segment, a date, a target), it stays a single choice. "I don't know yet" is always on its own, and so is any option that means none ("Nothing written yet", "No data yet", "Only the PMM"). An option such as "All of these" or "Several of these" is a shortcut for ticking every option.
 
 Example:
 
@@ -224,8 +225,8 @@ PMM OS is a conversation with an agent. On every platform the question comes fro
 
 The chat is the one place the PMM is asked and answers. In Claude, the PMM OS Board sits beside the chat and shows the question Claude is waiting on.
 
-1. **Ask in the chat, then mirror it.** Each time you ask, write the question to the board (`questions/<id>`: task, deliverable, agent, n, total, text, options with the recommended one marked, `status: open`).
-2. **When the PMM answers in the chat,** mark it `answered` with the answer in a few words.
+1. **Ask in the chat, then mirror it.** Each time you ask, write the question to the board (`questions/<id>`: task, deliverable, agent, n, total, text, options with the recommended ones marked, `multi: true` for a pick-all-that-apply question, `status: open`).
+2. **When the PMM answers in the chat,** mark it `answered` with the answer in a few words (every pick, for a pick-all-that-apply question).
 3. **The board never takes answers.** It shows the question and the line "You answer in the Claude chat". Never tell the PMM to answer on the board.
 4. **No board in this session?** Ask in the chat only. Say once that the board is not updated, and never say it is.
 

@@ -63,7 +63,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Yes, I will share it
 2. Not yet (named TBD) (recommended)
 
-**Question 4 of 4: Which teams carry the GTM?**
+**Question 4 of 4: Which teams carry the GTM? (pick all that apply)**
 
 1. Sales and marketing
 2. Add customer success (recommended)

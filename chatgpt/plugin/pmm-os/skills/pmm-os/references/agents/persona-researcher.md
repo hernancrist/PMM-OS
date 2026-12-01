@@ -47,14 +47,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. One per buying committee role
 3. Only the primary buyer
 
-**Question 2 of 4: Which committee roles apply?**
+**Question 2 of 4: Which committee roles apply? (pick all that apply)**
 
 1. Economic Buyer, Champion, Technical Evaluator (recommended)
 2. Add end users
 3. Add procurement or legal
 4. Let me list them
 
-**Question 3 of 4: What evidence can I build personas from?**
+**Question 3 of 4: What evidence can I build personas from? (pick all that apply)**
 
 1. Interviews and call notes you share
 2. Stage 02 Customer Insight Synthesis

@@ -50,7 +50,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Only the competitors seen most in deals (recommended)
 3. Let me choose
 
-**Question 2 of 4: How should cards look?**
+**Question 2 of 4: How should cards look? (pick all that apply)**
 
 1. A battlecard page (artifact) per competitor (recommended)
 2. One doc with a section per competitor
@@ -61,7 +61,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Yes, from public sources only
 2. No (recommended)
 
-**Question 4 of 4: Who in sales reviews the cards?**
+**Question 4 of 4: Who in sales reviews the cards? (pick all that apply)**
 
 1. Sales leadership (recommended)
 2. A few senior sellers

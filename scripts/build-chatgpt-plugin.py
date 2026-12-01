@@ -121,6 +121,7 @@ SKILL_PAIRS = [
      "\"In ChatGPT, open Settings, then Apps, connect <name>, sign in, and tell me when it is done.\""),
     ("Make each deliverable a Claude doc. Offer the Messaging House and Competitive Battlecards as a page too.",
      "Make each deliverable a file the PMM can download, named by its template slug (`messaging-house.md`), or a canvas doc when they ask. Offer the Messaging House and Competitive Battlecards as a page file (`.html`) too."),
+    ("allow several choices, as multi-select in the choices tool", "ask the PMM to reply with every number that applies, for example 1, 3"),
     ("choices to tap", "numbered choices"),
     ("one question to tap", "one question with numbered choices"),
 ]
@@ -146,6 +147,7 @@ BOARD_PAIRS = [
     ('"From your files · updated " + ago(u) : "From your files"', '"From your chat · updated " + ago(u) : "From your chat"'),
     ("It updates by itself as Claude works.", "ChatGPT gives you a fresh copy as the work moves."),
     ("Tap a choice there or reply with the number.", "Reply there with the number of a choice."),
+    ("Tap every choice that fits there, or reply with the numbers, for example 1, 3.", "Reply there with every number that fits, for example 1, 3."),
     ("Claude", "ChatGPT"),
     ("\x00CC", "Claude Code"),
 ]

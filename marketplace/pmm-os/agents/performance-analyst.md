@@ -46,14 +46,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: Which outcomes matter most?**
+**Question 1 of 4: Which outcomes matter most? (pick all that apply)**
 
 1. Adoption
 2. Pipeline influence
 3. Conversion
 4. All three (recommended)
 
-**Question 2 of 4: Where does the data live?**
+**Question 2 of 4: Where does the data live? (pick all that apply)**
 
 1. CRM
 2. Product analytics
@@ -66,7 +66,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some (recommended)
 3. No (named TBDs with owners)
 
-**Question 4 of 4: Who reads the dashboard?**
+**Question 4 of 4: Who reads the dashboard? (pick all that apply)**
 
 1. The PMM
 2. Leadership (recommended)

@@ -407,8 +407,8 @@ PMM OS does not produce every deliverable it can. It asks guided questions, one 
 | 1 | **What are you working on?** | Launch a New B2B SaaS Product (Scenario A, recommended) · Reposition Against a New Competitor (Scenario B) · Improve Sales Enablement (Scenario C) · Something else | The scenario and its recommended stage path |
 | 2 | **In one or two sentences: what is the product, who is it for, and why now?** | Your own words | The context every agent reads |
 | 3 | **What do you already have?** | Product docs, research, win/loss notes, analytics, current messaging, brand guidelines. Share everything, or say "that is all" | The sources, and what is not provided |
-| 4 | **Who approves the finished work?** | Names and roles | The approvers, per stage |
-| 5 | **Where should finished documents go?** | Claude docs (default, no setup) · Google Docs/Drive · Notion · Confluence | The publishing destination |
+| 4 | **Who approves the finished work?** | Pick all that apply: you, a product or marketing leader, sales leadership, legal or compliance | The approvers, per stage |
+| 5 | **Where should finished documents go?** | Pick all that apply: Claude docs (default, no setup) · Google Docs/Drive · Notion · Confluence | The publishing destinations |
 | 6 | **Playback.** Here is what I understood: the stage path, the deliverables and the workstreams. Accept or change it. | Accept the playback (recommended) · Change it | Your path and your numbered tasks. Nothing is written before your yes |
 
 Each step is skipped when a source already answers it. Rules: [`.claude/skills/guided-questions.md`](.claude/skills/guided-questions.md) and [`.claude/skills/guided-workflow.md`](.claude/skills/guided-workflow.md).

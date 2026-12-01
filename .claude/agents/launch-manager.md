@@ -47,13 +47,13 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. A target window only (recommended)
 3. Not yet (named TBD)
 
-**Question 2 of 4: How should the timeline look?**
+**Question 2 of 4: How should the timeline look? (pick all that apply)**
 
 1. A timeline page (artifact) (recommended)
 2. A table in a doc
 3. Both
 
-**Question 3 of 4: Who attends the go/no-go?**
+**Question 3 of 4: Who attends the go/no-go? (pick all that apply)**
 
 1. The PMM and product lead
 2. Add sales and support leads (recommended)

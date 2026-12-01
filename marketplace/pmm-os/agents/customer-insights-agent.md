@@ -46,7 +46,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: What customer material can you share?**
+**Question 1 of 4: What customer material can you share? (pick all that apply)**
 
 1. Interview notes or recordings
 2. Survey results
@@ -54,7 +54,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Win/loss notes
 5. Several of these (recommended)
 
-**Question 2 of 4: Whose voice matters most here?**
+**Question 2 of 4: Whose voice matters most here? (pick all that apply)**
 
 1. Current customers
 2. Prospects and lost deals

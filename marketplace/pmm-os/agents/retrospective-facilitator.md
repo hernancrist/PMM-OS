@@ -42,13 +42,13 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 3: How will input be gathered?**
+**Question 1 of 3: How will input be gathered? (pick all that apply)**
 
 1. A live session (I prepare the agenda)
 2. A written survey (I draft the questions)
 3. Both (recommended)
 
-**Question 2 of 3: Who takes part?**
+**Question 2 of 3: Who takes part? (pick all that apply)**
 
 1. The launch team
 2. Add sales and support (recommended)

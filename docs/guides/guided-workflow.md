@@ -24,8 +24,8 @@ Six steps, one question each. Tap a choice or type your own answer.
 1. **What are you working on?** Launch a New B2B SaaS Product · Reposition Against a New Competitor · Improve Sales Enablement · Something else
 2. **What is it?** One or two sentences: the product, who it is for, why now
 3. **What do you already have?** Share everything at once: product docs, research, win/loss notes, analytics, current messaging, brand guidelines. "That is all" is a fine answer
-4. **Who approves the finished work?**
-5. **Where should finished documents go?** Claude docs (default), Google Docs/Drive, Notion, Confluence
+4. **Who approves the finished work?** Pick all that apply: you, a product or marketing leader, sales leadership, legal or compliance
+5. **Where should finished documents go?** Pick all that apply: Claude docs (default), Google Docs/Drive, Notion, Confluence
 6. **Playback.** The Orchestrator says what it understood, the stages it recommends, and the deliverables it will make. You accept it or change it
 
 Nothing is written before you accept the playback.

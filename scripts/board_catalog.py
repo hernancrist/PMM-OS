@@ -165,6 +165,9 @@ def main():
         ask_m = re.search(r"\"([^\"]+)\"", row[1])
         step = {"n": n, "label": "", "ask": ask_m.group(1) if ask_m else re.sub(r"\*", "", row[1]).strip()}
         rest = row[1][ask_m.end():].strip() if ask_m else ""
+        if step["ask"].endswith(" (pick all that apply)"):  # several answers can be true together
+            step["ask"] = step["ask"][:-len(" (pick all that apply)")]
+            step["multi"] = True
         if n == 1:
             opts = []
             for sr in scen_rows:
@@ -172,12 +175,14 @@ def main():
                 opts.append({"label": m.group(2) + ("" if m.group(1) == "D" else " (Scenario %s)" % m.group(1)), "scenario": m.group(1)})
             opts[0]["recommended"] = True
             step["options"] = opts
-        elif n == 5:
+        elif n in (4, 5):
             opts = []
-            for part in re.split(r",\s*(?![^()]*\))", rest):
+            for part in re.split(r",\s*(?![^()]*\))", rest.split(";")[0]):
                 m = re.match(r"(.+?)(?: \((.+)\))?$", part.strip())
-                o = {"label": m.group(1).strip() + (" (" + m.group(2).replace("default, ", "") + ")" if m.group(2) else "")}
-                if m.group(2) and "default" in m.group(2):
+                note = re.sub(r"(,\s*)?\b(default|recommended)\b(,\s*)?", "", m.group(2) or "").strip()
+                label = m.group(1).strip()
+                o = {"label": label[0].upper() + label[1:] + (" (" + note + ")" if note else "")}
+                if m.group(2) and ("default" in m.group(2) or "recommended" in m.group(2)):
                     o["recommended"] = True
                 opts.append(o)
             step["options"] = opts

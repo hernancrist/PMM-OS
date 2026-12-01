@@ -50,7 +50,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 1. Every campaign with a Campaign Brief (recommended)
 2. Those plus campaigns run outside PMM OS (name them)
 
-**Question 2 of 4: Where do results come from?**
+**Question 2 of 4: Where do results come from? (pick all that apply)**
 
 1. Connected tools
 2. Exports you share (recommended)

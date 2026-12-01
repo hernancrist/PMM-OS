@@ -1,6 +1,6 @@
 {
   "name": "pmm-os",
-  "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 49 agents, 40 commands (/pmm-os:*) and 50 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence. Version 1.1.4.",
+  "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 49 agents, 40 commands (/pmm-os:*) and 50 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence. Version 1.1.5.",
   "owner": {
     "name": "Hernán Cristaldi",
     "url": "https://github.com/hernancrist"
@@ -9,11 +9,11 @@
     {
       "name": "pmm-os",
       "source": "./marketplace/pmm-os",
-      "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 49 agents, 40 commands (/pmm-os:*) and 50 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence. Version 1.1.4.",
-      "version": "1.1.4"
+      "description": "PMM OS, the AI-powered operating system for product marketing. Claude guides a Product Marketing Manager through 10 stages, from intake to learning, with 49 agents, 40 commands (/pmm-os:*) and 50 deliverable templates. It asks before it writes, sources every claim or labels it an assumption, keeps a live PMM OS Board, and publishes approved deliverables to Claude docs and artifacts, Google Docs, Notion or Confluence. Version 1.1.5.",
+      "version": "1.1.5"
     }
   ],
   "metadata": {
-    "version": "1.1.4"
+    "version": "1.1.5"
   }
 }

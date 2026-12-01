@@ -49,7 +49,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Sales enablement refresh
 5. Other (your words)
 
-**Question 2 of 4: What product material can you share?**
+**Question 2 of 4: What product material can you share? (pick all that apply)**
 
 1. Product docs or a spec
 2. Roadmap or release notes

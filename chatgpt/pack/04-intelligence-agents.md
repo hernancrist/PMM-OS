@@ -147,7 +147,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Some of them (recommended)
 3. Not yet (record as named TBDs)
 
-**Question 4 of 4: Which teams must approve before anything reaches customers?**
+**Question 4 of 4: Which teams must approve before anything reaches customers? (pick all that apply)**
 
 1. Product and marketing leadership (recommended)
 2. Sales leadership too
@@ -280,7 +280,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Sales enablement refresh
 5. Other (your words)
 
-**Question 2 of 4: What product material can you share?**
+**Question 2 of 4: What product material can you share? (pick all that apply)**
 
 1. Product docs or a spec
 2. Roadmap or release notes
@@ -515,7 +515,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 3. Global
 4. Same as the Initiative Brief (recommended)
 
-**Question 3 of 4: What sources can I use?**
+**Question 3 of 4: What sources can I use? (pick all that apply)**
 
 1. Analyst reports you share
 2. Public web research
@@ -653,14 +653,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. I propose a shortlist from the Market Landscape for you to approve (recommended)
 3. Start with one named competitor
 
-**Question 2 of 4: What kind of competitor matters most here?**
+**Question 2 of 4: What kind of competitor matters most here? (pick all that apply)**
 
 1. Direct (same product category) (recommended)
 2. Indirect (different way to solve the same problem)
 3. Doing nothing or building it in-house
 4. All of these
 
-**Question 3 of 4: What sources can I use?**
+**Question 3 of 4: What sources can I use? (pick all that apply)**
 
 1. Public websites, pricing pages, reviews
 2. Win/loss notes and sales feedback you share
@@ -801,14 +801,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 5: Which decisions should this research inform?**
+**Question 1 of 5: Which decisions should this research inform? (pick all that apply)**
 
 1. Who to target first (ICP and personas)
 2. Positioning and messaging
 3. Why we win and lose deals
 4. Several of these (recommended)
 
-**Question 2 of 5: Which methods fit?**
+**Question 2 of 5: Which methods fit? (pick all that apply)**
 
 1. Customer interviews (recommended)
 2. A survey
@@ -816,7 +816,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Jobs-to-be-done interviews
 5. A mix of these
 
-**Question 3 of 5: Who should we talk to?**
+**Question 3 of 5: Who should we talk to? (pick all that apply)**
 
 1. Current customers and recent prospects (recommended)
 2. Lost deals
@@ -960,7 +960,7 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the draft.
 
-**Question 1 of 4: What customer material can you share?**
+**Question 1 of 4: What customer material can you share? (pick all that apply)**
 
 1. Interview notes or recordings
 2. Survey results
@@ -968,7 +968,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 4. Win/loss notes
 5. Several of these (recommended)
 
-**Question 2 of 4: Whose voice matters most here?**
+**Question 2 of 4: Whose voice matters most here? (pick all that apply)**
 
 1. Current customers
 2. Prospects and lost deals
@@ -1201,7 +1201,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. One primary and one secondary (recommended)
 3. Up to three, ranked
 
-**Question 2 of 4: What should rank the segments?**
+**Question 2 of 4: What should rank the segments? (pick all that apply)**
 
 1. Size of the pain
 2. Ability to pay
@@ -1344,14 +1344,14 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. One per buying committee role
 3. Only the primary buyer
 
-**Question 2 of 4: Which committee roles apply?**
+**Question 2 of 4: Which committee roles apply? (pick all that apply)**
 
 1. Economic Buyer, Champion, Technical Evaluator (recommended)
 2. Add end users
 3. Add procurement or legal
 4. Let me list them
 
-**Question 3 of 4: What evidence can I build personas from?**
+**Question 3 of 4: What evidence can I build personas from? (pick all that apply)**
 
 1. Interviews and call notes you share
 2. Stage 02 Customer Insight Synthesis
@@ -1484,7 +1484,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. Your team's existing stages (share them)
 3. Add Expansion after Adoption
 
-**Question 2 of 4: How is this product bought?**
+**Question 2 of 4: How is this product bought? (pick all that apply)**
 
 1. Sales-led (recommended)
 2. Product-led (self-serve)
@@ -1496,7 +1496,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. The Economic Buyer
 3. Map each persona separately
 
-**Question 4 of 4: How should the journey look?**
+**Question 4 of 4: How should the journey look? (pick all that apply)**
 
 1. A table in a doc
 2. A visual journey page (artifact) (recommended)

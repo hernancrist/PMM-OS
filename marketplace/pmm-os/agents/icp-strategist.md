@@ -51,7 +51,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 2. One primary and one secondary (recommended)
 3. Up to three, ranked
 
-**Question 2 of 4: What should rank the segments?**
+**Question 2 of 4: What should rank the segments? (pick all that apply)**
 
 1. Size of the pain
 2. Ability to pay

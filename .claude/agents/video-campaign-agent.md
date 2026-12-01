@@ -47,14 +47,14 @@ This agent does NOT:
 
 Ask these one at a time, each opening with its place ("Question 2 of 5"). Skip any that the initiative's progress or a source already answers: confirm it in one line instead. The PMM can answer with a number, "recommended", "I don't know yet", "later" or their own words. "I don't know yet" or "later" becomes a named TBD and an open item; it never blocks the work.
 
-**Question 1 of 5: What should this video campaign do?**
+**Question 1 of 5: What should this video campaign do? (pick all that apply)**
 
 1. Build awareness of the launch (recommended)
 2. Drive sign-ups, demos or trials
 3. Explain the product (the web hero video)
 4. Several of these
 
-**Question 2 of 5: Where will the videos run?**
+**Question 2 of 5: Where will the videos run? (pick all that apply)**
 
 1. Paid social and organic reels, shorts and TikTok (recommended)
 2. YouTube pre-roll
@@ -68,7 +68,7 @@ Ask these one at a time, each opening with its place ("Question 2 of 5"). Skip a
 2. No production budget: made in-house or with a video tool
 3. Not known yet (named TBD)
 
-**Question 4 of 5: Which lengths do you need?**
+**Question 4 of 5: Which lengths do you need? (pick all that apply)**
 
 1. 15s, 30s and 60s (recommended)
 2. 6s bumper and 15s only
