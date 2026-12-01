@@ -34,7 +34,7 @@ To publish to Google Drive, Notion or Confluence, turn on that connector: [conne
 2. In ChatGPT, open **Plugins** (sidebar, or Settings → Plugins)
 3. Choose **Add → Upload plugin archive** and pick the file
 4. Choose **Add plugin**, then **Install plugin**
-5. Open a new chat and say: *"Start PMM OS."* ChatGPT gives you the PMM OS Board as a page to open beside the chat
+5. Open a new chat and type *"@PMM OS Start PMM OS"* (type `@`, pick PMM OS). Without @PMM OS, ChatGPT does not use the plugin. ChatGPT gives you the PMM OS Board as a page to open beside the chat
 
 Only a Skills tab? Upload [`chatgpt/pmm-os-chatgpt-skill.zip`](../../chatgpt/pmm-os-chatgpt-skill.zip) with **Add → Upload from your computer**.
 

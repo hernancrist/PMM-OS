@@ -1,10 +1,10 @@
 # PMM OS in ChatGPT
 
-> **TL;DR:** Download [`pmm-os-chatgpt-plugin.zip`](pmm-os-chatgpt-plugin.zip), then in ChatGPT open **Plugins → Add → Upload plugin archive**, choose the file, and choose **Add plugin**, then **Install plugin**. Open a new chat and say "Start PMM OS." It is the same PMM OS as in Claude: the same agents, questions, deliverables, Governance Check and approval rules, and the same PMM OS Board, which ChatGPT gives you as a page to open beside the chat.
+> **TL;DR:** Download [`pmm-os-chatgpt-plugin.zip`](pmm-os-chatgpt-plugin.zip), then in ChatGPT open **Plugins → Add → Upload plugin archive**, choose the file, and choose **Add plugin**, then **Install plugin**. Open a new chat and type **@PMM OS Start PMM OS** (type `@`, pick PMM OS, then "Start PMM OS"). It is the same PMM OS as in Claude: the same agents, questions, deliverables, Governance Check and approval rules, and the same PMM OS Board, which ChatGPT gives you as a page to open beside the chat.
 
 ## What It Looks Like
 
-1. **You say "Start PMM OS"**, and ChatGPT gives you the **PMM OS Board** (`pmm-os-board.html`). Open it in a browser tab next to ChatGPT
+1. **You type "@PMM OS Start PMM OS"**, and ChatGPT gives you the **PMM OS Board** (`pmm-os-board.html`). Open it in a browser tab next to ChatGPT
 2. **ChatGPT asks, one question at a time**, with numbered choices and a recommended answer. Reply with a number, "recommended", or your own words
 3. **You share what you have**: product docs, research, win/loss notes, current messaging
 4. **ChatGPT plays back the plan.** Nothing is written before you say yes
@@ -18,7 +18,7 @@
 2. **Open Plugins:** in ChatGPT, choose **Plugins** in the left sidebar. Not there? Open **Settings**, then **Plugins**
 3. **Upload it:** choose **Add**, then **Upload plugin archive**, and pick `pmm-os-chatgpt-plugin.zip`
 4. **Install it:** choose **Add plugin**, then **Install plugin**
-5. **Start:** open a new chat and type **Start PMM OS**
+5. **Start:** open a new chat, type **@**, pick **PMM OS**, then type **Start PMM OS**. Without @PMM OS, ChatGPT answers on its own and does not use the plugin
 
 You should see: Start question 1 of 6, "What are you working on?", with numbered choices, and the board file to open.
 

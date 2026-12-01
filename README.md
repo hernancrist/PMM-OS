@@ -308,7 +308,7 @@ For PMMs who work in ChatGPT. It is the same PMM OS as in Claude, added as a plu
 **Set it up once: 7 steps, about 5 minutes.** The pictures are illustrations of the ChatGPT screens, so yours can look a little different. The numbered ring marks what to click. All of them, zoomable, in the [Visual guide](https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF) (ChatGPT tab).
 
 <p align="center">
-  <a href="docs/images/setup/setup-overview-chatgpt.png" title="Open full size"><img src="docs/images/setup/setup-overview-chatgpt.png" alt="The seven ChatGPT setup steps as thumbnails with arrows: 1 download the plugin file, 2 open Plugins, 3 Add then Upload plugin archive, 4 Add plugin then Install, 5 new chat and type Start PMM OS, 6 question 1 and the board file, 7 the board beside the chat" width="100%"></a>
+  <a href="docs/images/setup/setup-overview-chatgpt.png" title="Open full size"><img src="docs/images/setup/setup-overview-chatgpt.png" alt="The seven ChatGPT setup steps as thumbnails with arrows: 1 download the plugin file, 2 open Plugins, 3 Add then Upload plugin archive, 4 Add plugin then Install, 5 new chat and type @PMM OS Start PMM OS, 6 question 1 and the board file, 7 the board beside the chat" width="100%"></a>
 </p>
 
 #### Step 1. Download the plugin file
@@ -339,9 +339,9 @@ You should see: PMM OS in your plugins. Only a **Skills** tab? Choose **Add → 
 
 #### Step 5. Start PMM OS
 
-**Open a new chat and type "Start PMM OS".**
+**Open a new chat, type @, pick PMM OS, then type "Start PMM OS".** Without @PMM OS, ChatGPT answers on its own and does not use the plugin.
 
-<a href="docs/images/setup/gpt-5-start-pmm-os.png" title="Open full size"><img src="docs/images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with Start PMM OS typed and the send button ringed and numbered 5" width="720"></a>
+<a href="docs/images/setup/gpt-5-start-pmm-os.png" title="Open full size"><img src="docs/images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with @PMM OS Start PMM OS typed and the send button ringed and numbered 5" width="720"></a>
 
 #### Step 6. Open the board file
 
@@ -1081,7 +1081,8 @@ The **PMM Orchestrator** runs guided mode. Say *"Start PMM OS"* (or `/pmm-os:gui
 
 | Platform | Start | Where am I? | Next step |
 |----------|-------|-------------|-----------|
-| Claude, ChatGPT | "Start PMM OS" | `board` | `next` |
+| Claude | "Start PMM OS" | `board` | `next` |
+| ChatGPT | "@PMM OS Start PMM OS" | `board` | `next` |
 | Claude Code | `/pmm-os:guide` | `/pmm-os:status` | `/pmm-os:next` |
 | Cursor | "Read `.claude/agents/pmm-orchestrator.md` and start PMM OS" | `board` | `next` |
 

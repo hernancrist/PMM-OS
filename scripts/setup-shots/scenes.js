@@ -196,14 +196,14 @@ var SCENES = {
     call: { t: 'addplug', n: 4, at: 'r', tip: 'Then Install plugin', tipFor: 'addplug', tipAt: 'below' }
   },
   'gpt-5-start-pmm-os': {
-    no: 'Step 5', cap: 'Open a <b>new chat</b> and type <b>"Start PMM OS"</b>',
-    html: gptWindow('New chat', '<div class="hello"><h2>What can I help with?</h2>' + gptComposer('Start PMM OS', 'send') + '</div>'),
-    call: { t: 'send', n: 5, at: 'r', tip: 'First: New chat', tipFor: 'newchat' }
+    no: 'Step 5', cap: 'Open a <b>new chat</b> and type <b>"@PMM OS Start PMM OS"</b>',
+    html: gptWindow('New chat', '<div class="hello"><h2>What can I help with?</h2>' + gptComposer('<b class="at" data-t="at">@PMM OS</b> Start PMM OS', 'send') + '</div>'),
+    call: { t: 'send', n: 5, at: 'r', tip: 'Type @ and pick PMM OS first', tipFor: 'at', tipAt: 'below' }
   },
   'gpt-6-question-and-board': {
     no: 'Step 6', cap: 'ChatGPT asks Question 1 of 6 and gives you the <b>board file</b>',
     html: gptWindow('', '<div class="chat"><div class="title">Start PMM OS</div><div class="msgs">' +
-      '<div class="um">Start PMM OS</div>' +
+      '<div class="um"><b class="at">@PMM OS</b> Start PMM OS</div>' +
       '<div class="cm"><div class="filecard" data-t="boardfile"><span class="fi"></span><div><b>pmm-os-board.html</b><span>PMM OS Board · open it in a new browser tab</span></div></div>' +
       '<div class="meta">Task 0 · Start · Question 1 of 6</div>' +
       '<div class="q">' + Q1 + '</div>' + numbered() +
@@ -259,12 +259,12 @@ var OVERVIEW = [
   ['step-8-answer', 'Tap a choice to answer']
 ];
 OVERVIEWS['setup-overview'] = { no: '8 steps', cap: 'Add PMM OS to Claude, then say <b>"Start PMM OS"</b>', list: OVERVIEW };
-OVERVIEWS['setup-overview-chatgpt'] = { no: '7 steps', cap: 'Add PMM OS to ChatGPT, then say <b>"Start PMM OS"</b>', list: [
+OVERVIEWS['setup-overview-chatgpt'] = { no: '7 steps', cap: 'Add PMM OS to ChatGPT, then type <b>"@PMM OS Start PMM OS"</b>', list: [
   ['gpt-1-download-plugin', 'Download the plugin file'],
   ['gpt-2-open-plugins', 'Open Plugins'],
   ['gpt-3-upload-archive', 'Add, then Upload plugin archive'],
   ['gpt-4-install', 'Add plugin, then Install'],
-  ['gpt-5-start-pmm-os', 'New chat: "Start PMM OS"'],
+  ['gpt-5-start-pmm-os', 'New chat: "@PMM OS Start PMM OS"'],
   ['gpt-6-question-and-board', 'Question 1 and the board file'],
   ['gpt-7-board-beside-chat', 'Board beside the chat']
 ] };
