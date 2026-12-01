@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PMM OS setup illustrations</title>
+<!--
+  Source for the illustrated setup steps in docs/images/setup/.
+  Open with ?s=<scene>, for example shots.html?s=step-1-open-plugins.
+  Every scene is an illustration of the Claude screens: generic name "You", no real chats or data.
+  Render all scenes with: node scripts/setup-shots/render.js
+-->
+<link rel="stylesheet" href="shots.css">
+</head>
+<body>
+<div id="frame" class="frame">
+  <div class="head">
+    <span id="stepno" class="stepno"></span>
+    <span id="cap" class="cap"></span>
+    <span class="tag">Illustration</span>
+  </div>
+  <div id="stage" class="stage"></div>
+  <div id="callouts"></div>
+</div>
+<script src="scenes.js"></script>
+</body>
+</html>

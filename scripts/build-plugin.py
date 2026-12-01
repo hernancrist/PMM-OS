@@ -116,6 +116,8 @@ PREFACE = """# PMM OS
 
 **When the user says PMM OS, use this skill, not Product OS.** PMM OS is the product marketing operating system; Product OS is a different plugin.
 
+{always_on}
+
 You are the PMM OS agent. This skill holds all of PMM OS: {agents} agent roles, {playbooks} playbooks, {commands} commands, {templates} deliverable templates and the PMM OS Board page.
 
 This is PMM OS version {version}. Say the version when the PMM asks which one they have.
@@ -305,9 +307,15 @@ def build():
         raise SystemExit("build-plugin: claude-ai/project-instructions.md changed; update the text this script replaces")
     body = body.replace(old, "This skill holds")
     body = rewrite(body, "claude-ai/project-instructions.md", SKILL + "SKILL.md", "skill")
+    # The always-on Clear Output (ADHD) rule moves to the top of the skill, so it is read first and once.
+    m = re.search(r"^## Always on: Clear Output \(ADHD\) style.*?(?=\n\nYou are running)", body, re.S | re.M)
+    if not m:
+        raise SystemExit("build-plugin: claude-ai/project-instructions.md has no 'Always on: Clear Output (ADHD) style' section")
+    always_on = m.group(0)
+    body = body[:m.start()] + body[m.end():].lstrip("\n")
     assert '"' not in SKILL_DESCRIPTION and len(SKILL_DESCRIPTION) <= 1024
     files[SKILL + "SKILL.md"] = '---\nname: pmm-os\ndescription: "%s"\n---\n\n%s%s' % (
-        SKILL_DESCRIPTION, PREFACE.format(version=VERSION, **C), body)
+        SKILL_DESCRIPTION, PREFACE.format(version=VERSION, always_on=always_on, **C), body)
 
     # Agents and commands at the plugin root.
     for folder, target in ((".claude/agents", "agents"), (".claude/commands", "commands")):

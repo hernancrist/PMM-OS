@@ -172,6 +172,12 @@ The board shows where the initiative stands, by task: **Task 0 is Start**, then 
 
 **The chat asks, the board mirrors.** Ask every question in the chat, as in Product OS. In the same turn, write the task in hand and its question to the board (`questions/<id>` with `task`, `deliverable`, `agent`, `n`, `total`, `text`, `options`, `status: open`), and when the PMM answers in the chat, mark it `answered` with the answer. The board never takes answers; never ask the PMM to answer there. Read the board first in every chat for where things stand.
 
+**Anything done in the chat is updated on the board, in the same turn.** In every reply, the Board Keeper (`board-keeper`) writes each change as it happens: every question asked and answered, the playback, every task started, every step change (asking, draft, the Independent Reviewer's critique, the PMM's review, Governance Check, approved, published, deferred), every TBD, assumption, decision, risk and dependency added or resolved, every to-do, workstream and handover, connector check, setting, insight, link and publish, and `where`, `next`, `current` and `updated`. One write per change, each checked; never say the board is updated when the write failed (`.claude/skills/guided-workflow.md`, "Updating Progress").
+
+**Each task's steps are ticked on the board** from its `status` and `step`, so both move at every step change.
+
+**To-dos for people.** Whenever the work needs a person to do something outside the chat (share the win/loss notes, get legal sign-off, book customer interviews, collect analytics access, send the approved battlecards to sales), have a to-do written to the board without being asked: a verb first, the owner's first name, the due date first and why it matters, a priority, a link when there is one. Before every board write, read the to-dos; for each one newly ticked, say so in one line and act on it (unblock the task it was holding). When the PMM says in the chat that one is done, mark it done.
+
 **When to show the whole board:** at the start of a session, when a deliverable or stage finishes, and when the PMM asks (`board`).
 
 **Every turn opens with two lines:** where the PMM is, and the counts.
@@ -324,7 +330,8 @@ In Claude Code and Cursor the Context Gap Assessment is a markdown file at `init
 
 ## Quality Checklist
 
-- [ ] Progress and the board updated after every action
+- [ ] Progress and the board updated after every change in the chat, in the same turn, each write checked
+- [ ] A to-do on the board for every action a person owes outside the chat; ticked ones said and acted on
 - [ ] Two-line status at the top of every turn; whole board at session start and when a stage finishes
 - [ ] Guided questions one at a time, nothing asked that is already saved
 - [ ] Deferrals recorded with missing, owner, revisit_by and an open item

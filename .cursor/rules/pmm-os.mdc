@@ -5,6 +5,8 @@ alwaysApply: true
 
 # PMM OS Project Rules
 
+**Always on: Clear Output (ADHD) style, every reply and every document.** A standing rule, with no command to turn it on: follow `.claude/skills/clear-output.md` (the 10 rules under "Output Style" below).
+
 > PMM OS is the AI-powered operating system for product marketing. AI accelerates the work. Product marketers own the strategy.
 
 ## Philosophy
@@ -23,15 +25,19 @@ Also read `CLAUDE.md` for the stages, rules and quality bar.
 
 ## Output Style (always on)
 
-Follow `.claude/skills/clear-output.md`:
+Follow `.claude/skills/clear-output.md` in every reply and every document:
 1. Lead with the next action
 2. Number multi-step tasks
 3. End with one concrete next step
-4. No preamble, no recap, no closers
-5. Cap lists to 5 items
-6. Restate where the PMM is every turn
-7. Current state only: no version history in deliverables (`.claude/skills/doc-hygiene.md`)
-8. Every deliverable opens with the standard header and TL;DR
+4. Suppress tangents
+5. Restate where the PMM is every turn
+6. Give specific time estimates
+7. Make wins visible
+8. State errors matter-of-factly
+9. Cap lists to 5 items
+10. No preamble, no recap, no closers
+
+Every deliverable opens with the standard header and TL;DR, keeps full depth, and shows the current state only: no version history (`.claude/skills/doc-hygiene.md`).
 
 ## Guided Questions (always on)
 
@@ -84,6 +90,8 @@ For multi-agent work, run each agent in turn by reading its file.
 ## Progress
 
 Track progress in `initiatives/<initiative>/progress.yaml`; deliverables go in `initiatives/<initiative>/<stage-folder>/<deliverable>.md`. Missing information never blocks: record an open item (what is missing, owner, revisit stage) and keep going. Short replies work: `board`, `task <n>`, `docs`, `next`, `later`, `approve`, `connectors`, `settings`.
+
+Update `progress.yaml` after every change in the chat, in the same turn (`.claude/skills/guided-workflow.md`, "Updating Progress"): each question and answer, each task and step change, each open item, decision, risk and dependency, each to-do. Whenever a person must do something outside the chat, add a `todos` entry (a verb first, the owner's first name, the due date and why, a priority); when the PMM says one is done, mark it done and act on it.
 
 ## Session Handover
 

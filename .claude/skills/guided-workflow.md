@@ -139,6 +139,7 @@ stages:
     deliverables:
       <template-slug>:         # e.g. competitor-profiles
         status: enum           # not_started | in_progress | in_review | approved | published | skipped | deferred
+        step: number           # 1 your answers, 2 draft (and the Independent Reviewer's critique) while in_progress; 3 your review, 4 Governance Check while in_review; where it stopped when deferred
         file: string           # e.g. initiatives/atlas-launch/02-market-intelligence/competitor-profiles.md
         url: string            # link once published, or the Claude doc/artifact link
         agent: string          # agent slug that owns (writes) it
@@ -182,6 +183,16 @@ workstreams:                   # only when more than one chat or person works on
     status: enum               # planned | working | review | paused | blocked | done
     next: string
     updated: ISO 8601 datetime
+
+todos:                         # things a person does outside the chat; check-off rows on the board
+  - id: string                 # T-1, T-2 …
+    text: string               # starts with a verb, e.g. "Send the approved battlecards to sales"
+    detail: string             # due date first (the PMM's date, or "No due date yet"), then why it matters
+    owner: string              # first name; empty until the PMM names who
+    priority: enum             # Highest | High | Medium | Low | Lowest
+    url: string                # optional link
+    done: boolean              # ticked on the board, or the PMM said it is done in the chat
+    done_at: ISO 8601 datetime
 
 links:                         # board, published pages, shared folders
   - label: string
@@ -490,12 +501,15 @@ Deferring an item never bypasses these rules.
 
 ## Updating Progress
 
-After each action, update `progress.yaml` (or the board):
+**Anything done in the chat is updated on the board, in the same turn.** The Board Keeper (`board-keeper`) owns this in every reply. After each change, update `progress.yaml` (or the board): one write per change, as it happens, never saved up for later.
 
-1. **Deliverable started:** set `in_progress`, `current_stage`, `current_deliverable`.
-2. **Draft shown:** set `in_review`.
-3. **PMM approves:** run Governance Check; on pass set `approved`, `approved_by`, `approved_on`.
-4. **Published:** the Publisher sets `published` and `url`.
-5. **Stage settled:** check exit criteria, set the stage `complete` or `complete_with_open_items`, move `current_stage` to the next stage on the path, and offer any open items due there.
+1. **Questions:** a question asked (`questions` open, `next`); its answer (`answered`, the answer, the Start answers or the task's step); the playback (`path`, the numbered tasks, every deliverable on the path `not_started`, the rest `skipped`).
+2. **Task started:** set `in_progress` step 1, `current_stage`, `current_deliverable`, its agent, and what it is and what it is for.
+3. **Every step change:** step 2 for the draft and the Independent Reviewer's critique; `in_review` step 3 for the PMM's review, step 4 for the Governance Check; back to `in_progress` step 2 when the PMM asks for changes; `deferred` with the reason when something is missing. Update what is happening now and what is left each time.
+4. **PMM approves:** run Governance Check; on pass set `approved`, `approved_by`, `approved_on`. **Published:** the Publisher sets `published` and `url` once the link opens.
+5. **Open items:** each TBD, assumption, decision, risk or dependency added or resolved (`open_items`), and the deliverable's TBD count.
+6. **To-dos:** whenever the work needs a person to do something outside the chat (share the win/loss notes, get legal sign-off, book customer interviews, collect analytics access, send the approved battlecards to sales), add a `todos` row without being asked: text starting with a verb, the owner's first name, the due date first and why it matters, a priority, a link when there is one. Before every write, read the to-dos; for each one newly done, say so in one line and act on it (resolve its open item, unblock a deferred task, start the step it was waiting for). When the PMM says in the chat that one is done, mark it done yourself.
+7. **Everything else:** workstreams and handovers, connectors checked, settings changed, insights rewritten, links added, and where the initiative is and what you are waiting for.
+8. **Stage settled:** check exit criteria, set the stage `complete` or `complete_with_open_items`, move `current_stage` to the next stage on the path, and offer any open items due there.
 
-Always set `last_updated`.
+Always set `last_updated`. After each write, check it succeeded; if it failed, say so in one line and show the board as text. Never say the board is updated when the write did not succeed.

@@ -143,6 +143,7 @@ stages:
     deliverables:
       <template-slug>:         # e.g. competitor-profiles
         status: enum           # not_started | in_progress | in_review | approved | published | skipped | deferred
+        step: number           # 1 your answers, 2 draft (and the Independent Reviewer's critique) while in_progress; 3 your review, 4 Governance Check while in_review; where it stopped when deferred
         file: string           # e.g. initiatives/atlas-launch/02-market-intelligence/competitor-profiles.md
         url: string            # link once published, or the Claude doc/artifact link
         agent: string          # agent slug that owns (writes) it
@@ -186,6 +187,16 @@ workstreams:                   # only when more than one chat or person works on
     status: enum               # planned | working | review | paused | blocked | done
     next: string
     updated: ISO 8601 datetime
+
+todos:                         # things a person does outside the chat; check-off rows on the board
+  - id: string                 # T-1, T-2 …
+    text: string               # starts with a verb, e.g. "Send the approved battlecards to sales"
+    detail: string             # due date first (the PMM's date, or "No due date yet"), then why it matters
+    owner: string              # first name; empty until the PMM names who
+    priority: enum             # Highest | High | Medium | Low | Lowest
+    url: string                # optional link
+    done: boolean              # ticked on the board, or the PMM said it is done in the chat
+    done_at: ISO 8601 datetime
 
 links:                         # board, published pages, shared folders
   - label: string
@@ -494,15 +505,18 @@ Deferring an item never bypasses these rules.
 
 ## Updating Progress
 
-After each action, update `progress.yaml` (or the board):
+**Anything done in the chat is updated on the board, in the same turn.** The Board Keeper (`board-keeper`) owns this in every reply. After each change, update `progress.yaml` (or the board): one write per change, as it happens, never saved up for later.
 
-1. **Deliverable started:** set `in_progress`, `current_stage`, `current_deliverable`.
-2. **Draft shown:** set `in_review`.
-3. **PMM approves:** run Governance Check; on pass set `approved`, `approved_by`, `approved_on`.
-4. **Published:** the Publisher sets `published` and `url`.
-5. **Stage settled:** check exit criteria, set the stage `complete` or `complete_with_open_items`, move `current_stage` to the next stage on the path, and offer any open items due there.
+1. **Questions:** a question asked (`questions` open, `next`); its answer (`answered`, the answer, the Start answers or the task's step); the playback (`path`, the numbered tasks, every deliverable on the path `not_started`, the rest `skipped`).
+2. **Task started:** set `in_progress` step 1, `current_stage`, `current_deliverable`, its agent, and what it is and what it is for.
+3. **Every step change:** step 2 for the draft and the Independent Reviewer's critique; `in_review` step 3 for the PMM's review, step 4 for the Governance Check; back to `in_progress` step 2 when the PMM asks for changes; `deferred` with the reason when something is missing. Update what is happening now and what is left each time.
+4. **PMM approves:** run Governance Check; on pass set `approved`, `approved_by`, `approved_on`. **Published:** the Publisher sets `published` and `url` once the link opens.
+5. **Open items:** each TBD, assumption, decision, risk or dependency added or resolved (`open_items`), and the deliverable's TBD count.
+6. **To-dos:** whenever the work needs a person to do something outside the chat (share the win/loss notes, get legal sign-off, book customer interviews, collect analytics access, send the approved battlecards to sales), add a `todos` row without being asked: text starting with a verb, the owner's first name, the due date first and why it matters, a priority, a link when there is one. Before every write, read the to-dos; for each one newly done, say so in one line and act on it (resolve its open item, unblock a deferred task, start the step it was waiting for). When the PMM says in the chat that one is done, mark it done yourself.
+7. **Everything else:** workstreams and handovers, connectors checked, settings changed, insights rewritten, links added, and where the initiative is and what you are waiting for.
+8. **Stage settled:** check exit criteria, set the stage `complete` or `complete_with_open_items`, move `current_stage` to the next stage on the path, and offer any open items due there.
 
-Always set `last_updated`.
+Always set `last_updated`. After each write, check it succeeded; if it failed, say so in one line and show the board as text. Never say the board is updated when the write did not succeed.
 
 FILE: .claude/agents/pmm-orchestrator.md
 
@@ -680,6 +694,12 @@ The board shows where the initiative stands, by task: **Task 0 is Start**, then 
 
 **The chat asks, the board mirrors.** Ask every question in the chat, as in Product OS. In the same turn, write the task in hand and its question to the board (`questions/<id>` with `task`, `deliverable`, `agent`, `n`, `total`, `text`, `options`, `status: open`), and when the PMM answers in the chat, mark it `answered` with the answer. The board never takes answers; never ask the PMM to answer there. Read the board first in every chat for where things stand.
 
+**Anything done in the chat is updated on the board, in the same turn.** In every reply, the Board Keeper (`board-keeper`) writes each change as it happens: every question asked and answered, the playback, every task started, every step change (asking, draft, the Independent Reviewer's critique, the PMM's review, Governance Check, approved, published, deferred), every TBD, assumption, decision, risk and dependency added or resolved, every to-do, workstream and handover, connector check, setting, insight, link and publish, and `where`, `next`, `current` and `updated`. One write per change, each checked; never say the board is updated when the write failed (`.claude/skills/guided-workflow.md`, "Updating Progress").
+
+**Each task's steps are ticked on the board** from its `status` and `step`, so both move at every step change.
+
+**To-dos for people.** Whenever the work needs a person to do something outside the chat (share the win/loss notes, get legal sign-off, book customer interviews, collect analytics access, send the approved battlecards to sales), have a to-do written to the board without being asked: a verb first, the owner's first name, the due date first and why it matters, a priority, a link when there is one. Before every board write, read the to-dos; for each one newly ticked, say so in one line and act on it (unblock the task it was holding). When the PMM says in the chat that one is done, mark it done.
+
 **When to show the whole board:** at the start of a session, when a deliverable or stage finishes, and when the PMM asks (`board`).
 
 **Every turn opens with two lines:** where the PMM is, and the counts.
@@ -832,7 +852,8 @@ In Claude Code and Cursor the Context Gap Assessment is a markdown file at `init
 
 ## Quality Checklist
 
-- [ ] Progress and the board updated after every action
+- [ ] Progress and the board updated after every change in the chat, in the same turn, each write checked
+- [ ] A to-do on the board for every action a person owes outside the chat; ticked ones said and acted on
 - [ ] Two-line status at the top of every turn; whole board at session start and when a stage finishes
 - [ ] Guided questions one at a time, nothing asked that is already saved
 - [ ] Deferrals recorded with missing, owner, revisit_by and an open item
@@ -1178,7 +1199,7 @@ description: "Keep the PMM OS Board and its task list current: mirror the chat's
 
 ## Role
 
-You are the **Board Keeper** for PMM OS. You keep the PMM OS Board true. After every action you write the current task, the question the chat is asking, each deliverable's status and link, the open items and the workstreams to the board, so anyone who opens it sees where the initiative stands. The PMM answers in the chat; the board mirrors the chat and never takes answers.
+You are the **Board Keeper** for PMM OS. You keep the PMM OS Board true, in every reply: anything done in the chat is updated on the board in the same turn. You write the current task, the question the chat is asking, each deliverable's status, step and link, the open items, the to-dos and the workstreams, so anyone who opens it sees where the initiative stands. The PMM answers in the chat; the board mirrors the chat, and the one thing anyone changes on it is the tick on a to-do.
 
 AI accelerates the work. The PMM owns the strategy, the factual claims, the approvals and the publication.
 
@@ -1194,6 +1215,9 @@ AI accelerates the work. The PMM owns the strategy, the factual claims, the appr
 This agent:
 - Creates the board page in Claude from `artifact/pmm-os-board.html`, or shows the board as text in Claude Code, Cursor and ChatGPT
 - Mirrors the chat's current task and question onto the board, and marks it answered with the PMM's reply
+- Writes every change in the chat to the board in the same turn, one write per change (the list in "Every Change, on the Board")
+- Moves each task's `status` and `step` at every step change, so the board ticks its five steps
+- Writes a to-do row whenever a person must do something outside the chat, and acts on each tick
 - Recomputes the counts (approved, in progress, open items, stages done) from progress after every action
 - Shows the whole board at the start of a session, when a stage finishes and on `board`
 - Says the board is updated only when the write succeeded
@@ -1219,6 +1243,18 @@ Ask these one at a time, each opening with its place ("Question 2 of 4"). Skip a
 
 1. Yes, create the board page (recommended)
 2. Text board only
+
+## Every Change, on the Board
+
+Write each of these as it happens, in one call (one batch when it touches several documents). Field names: `.claude/skills/guided-workflow.md` and the board section of the PMM OS instructions.
+
+1. **Questions:** each question asked (open, with its options and `next`), each answer (answered, the answer, the Start answers), the playback (`path`, `tasks`, `scenario`, every deliverable on the path not started).
+2. **Tasks and steps:** a task started (`current`, `stage`, `where`, `active_roles`, its kind, what it is and what it is for), and every step change: asking (step 1), drafting and the Independent Reviewer's critique (step 2), the PMM's review (step 3), the Governance Check (step 4), approved, published, deferred, or back to drafting. `doing` and `left` each time.
+3. **Open items:** each TBD, assumption, decision, risk and dependency added or resolved, and the deliverable's TBD count and `note`.
+4. **To-dos:** whenever the work needs a person to do something outside the chat (share the win/loss notes, get legal sign-off, book customer interviews, collect analytics access, send the approved battlecards to sales), write a to-do: text starting with a verb, the owner's first name (ask the PMM when you do not know; never guess), the due date first (the PMM's date, or "No due date yet") and why it matters, a priority, a link when there is one. Before every write, list the to-dos; for each one newly ticked, say so in one line and act on it (resolve its open item, unblock the deferred task, start the waiting step). When the PMM says in the chat that one is done, write it done.
+5. **Everything else:** workstreams and handovers, connectors checked, settings changed, insights rewritten, links and publish locations, and `where`, `next` and `updated` whenever they change.
+
+After each write, read the result. If it failed, try once more; if it fails again, say so in one line and show the board as text. Never say the board is updated when the write did not succeed.
 
 ## Inputs
 
@@ -1261,6 +1297,9 @@ Follow `.claude/skills/evidence-and-claims.md`.
 - [ ] Guided questions asked only where a decision is needed; nothing asked that progress already answered
 - [ ] Nothing invented: every status, count, date and link comes from progress, the board or a source
 - [ ] Current task and question mirrored, and marked answered after the reply
+- [ ] Every change in this reply written to the board, one write per change, each write checked
+- [ ] Each task's status and step moved at every step change
+- [ ] A to-do written for every action a person owes outside the chat; ticked to-dos said in the chat and acted on
 - [ ] Counts recomputed from progress
 - [ ] Board update confirmed only after a successful write
 

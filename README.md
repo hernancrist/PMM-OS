@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/pmm-os-hero.png" alt="The PMM OS Board on a desktop screen and on a phone, on a new initiative: Task 0, Start, Question 1 of 6, What are you working on?, with the three starting scenarios, Something else, and I don't know yet" width="100%">
+  <a href="docs/images/pmm-os-hero.png" title="Open full size"><img src="docs/images/pmm-os-hero.png" alt="The PMM OS Board on a desktop screen and on a phone, on a new initiative: Task 0, Start, Question 1 of 6, What are you working on?, with the three starting scenarios, Something else, and I don't know yet" width="100%"></a>
 </p>
 
 <p align="center"><i>The PMM OS Board on a computer and on a phone, at the start of a new initiative. Claude runs the initiative in your chat and keeps this board up to date. Screenshots of <code>artifact/pmm-os-board.html</code>, with no data in it yet.</i></p>
@@ -76,6 +76,9 @@ PMM OS is **48 AI agents that write the deliverables of product marketing**: bri
 
 ---
 
+
+> 🔍 **Tip:** click any image or diagram to open it full size, then zoom in (pinch, or Cmd/Ctrl +). Diagrams stay sharp at any zoom.
+
 ## Start Here
 
 Three steps. Everything below "Reference" is there when you need it; you do not have to read it first.
@@ -95,7 +98,7 @@ Not sure? If you do not use a terminal, pick **A**. The questions, the deliverab
 
 **On your phone.** Paths A and D also run in the Claude and ChatGPT apps for iOS and Android. Set it up once on a computer, then open it in the app. In Claude, the board opens on the phone too.
 
-![PMM OS on three paths: Start question 1 of 6 in a Claude Code terminal, the same question in a Claude chat after "Start PMM OS", and the PMM OS Board showing the same question](docs/images/pmm-os-paths.png)
+[![PMM OS on three paths: Start question 1 of 6 in a Claude Code terminal, the same question in a Claude chat after "Start PMM OS", and the PMM OS Board showing the same question](docs/images/pmm-os-paths.png)](docs/images/pmm-os-paths.png)
 
 *PMM OS on three paths. The Claude Code terminal and the chat are illustrations, with the real Start question and its options. The board is a screenshot of a new board.*
 
@@ -116,7 +119,7 @@ Not sure? If you do not use a terminal, pick **A**. The questions, the deliverab
 4. **Every deliverable on your path becomes a numbered task.** Its agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check runs, you approve.
 5. **The Publisher publishes** approved deliverables to your destination, after your yes, and the board updates.
 
-![The PMM OS user workflow: say Start PMM OS, the board opens, six Start questions, accept the playback, tasks numbered; then for each task the agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check, you approve, the Publisher publishes, the board updates, next task. Branches: reply later for an open item, workstreams across chats, open items decided before Launch, learning feeds the next cycle](docs/images/user-workflow.svg)
+[![The PMM OS user workflow: say Start PMM OS, the board opens, six Start questions, accept the playback, tasks numbered; then for each task the agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check, you approve, the Publisher publishes, the board updates, next task. Branches: reply later for an open item, workstreams across chats, open items decided before Launch, learning feeds the next cycle](docs/images/user-workflow.svg)](docs/images/user-workflow.svg)
 
 <details>
 <summary><b>How the paths compare</b> (click to expand)</summary>
@@ -145,25 +148,91 @@ The steps for the path you picked in [Start Here](#start-here).
 
 For PMMs who do not use a terminal. Claude is the PMM OS agent: it leads, asks one question at a time with choices to tap, makes each deliverable in its real form, and publishes after your yes.
 
-**Set it up once (about 3 minutes)**
+**Set it up once: 8 steps, about 3 minutes.** The pictures are illustrations of the Claude screens, so your app can look a little different. The numbered ring marks what to click.
 
-1. In Claude (claude.ai or the desktop app), open **Plugins**. It is in the left sidebar, or under Settings or Customize, depending on your app.
-2. Choose **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Paste `hernancrist/PMM-OS` and choose **Sync**. Claude pulls PMM OS in from GitHub.
-4. If **PMM OS** shows an **Add** button in the list, click it.
-5. Optional: in **Connectors**, turn on Google Drive, Notion or Atlassian (Confluence) to publish there. You can skip this: Claude checks your connections and walks you through the ones a step needs.
+<p align="center">
+  <a href="docs/images/setup/setup-overview.png" title="Open full size"><img src="docs/images/setup/setup-overview.png" alt="The eight setup steps as thumbnails with arrows: 1 open Plugins, 2 Add then Add marketplace, 3 Add from a repository, 4 paste hernancrist/PMM-OS and Sync, 5 click Add on PMM OS, 6 new chat and type Start PMM OS, 7 the board opens beside the chat, 8 tap a choice to answer" width="100%"></a>
+</p>
 
-Or download this repo (**Code → Download ZIP**) and choose **Add**, then **Upload plugin**, with the ZIP.
+#### Step 1. Open Plugins
+
+**In Claude (claude.ai or the desktop app), click Plugins in the left sidebar.**
+
+<a href="docs/images/setup/step-1-open-plugins.png" title="Open full size"><img src="docs/images/setup/step-1-open-plugins.png" alt="Illustration: the Claude sidebar with Plugins ringed and numbered 1, and a note to look under Settings or Customize if it is not in the sidebar" width="720"></a>
+
+You should see: the Plugins page. Not in the sidebar? It is under **Settings** or **Customize**, depending on your app.
+
+#### Step 2. Add a marketplace
+
+**Choose Add, then Add marketplace.**
+
+<a href="docs/images/setup/step-2-add-marketplace.png" title="Open full size"><img src="docs/images/setup/step-2-add-marketplace.png" alt="Illustration: the Plugins page with the Add menu open and Add marketplace ringed and numbered 2" width="720"></a>
+
+You should see: a small window called Add marketplace.
+
+#### Step 3. Add from a repository
+
+**Choose Add from a repository.**
+
+<a href="docs/images/setup/step-3-add-from-repo.png" title="Open full size"><img src="docs/images/setup/step-3-add-from-repo.png" alt="Illustration: the Add marketplace window with Add from a repository ringed and numbered 3" width="720"></a>
+
+You should see: a box where you paste a repository name.
+
+#### Step 4. Paste the name and Sync
+
+**Paste `hernancrist/PMM-OS` and choose Sync.**
+
+<a href="docs/images/setup/step-4-paste-repo-sync.png" title="Open full size"><img src="docs/images/setup/step-4-paste-repo-sync.png" alt="Illustration: the repository box filled with hernancrist/PMM-OS and the Sync button ringed and numbered 4" width="720"></a>
+
+You should see: Claude pulls PMM OS in from GitHub, and PMM OS shows in the plugin list.
+
+#### Step 5. Add PMM OS
+
+**If PMM OS shows an Add button, click it.**
+
+<a href="docs/images/setup/step-5-add-pmm-os.png" title="Open full size"><img src="docs/images/setup/step-5-add-pmm-os.png" alt="Illustration: the plugin list with the PMM OS row and its Add button ringed and numbered 5" width="720"></a>
+
+You should see: PMM OS is added to your Claude. You do not create a Project or upload files.
+
+#### Step 6. Start PMM OS
+
+**Open a new chat, type "Start PMM OS" and send it.**
+
+<a href="docs/images/setup/step-6-start-pmm-os.png" title="Open full size"><img src="docs/images/setup/step-6-start-pmm-os.png" alt="Illustration: a new chat with Start PMM OS typed in the message box and the send button ringed and numbered 6" width="720"></a>
+
+You should see: Claude starts PMM OS in this chat.
+
+#### Step 7. The board opens beside the chat
+
+**Look to the right of the chat: the PMM OS Board opens there.**
+
+<a href="docs/images/setup/step-7-board-beside-chat.png" title="Open full size"><img src="docs/images/setup/step-7-board-beside-chat.png" alt="Illustration: the chat asks Task 0, Start, Question 1 of 6, What are you working on?, with five choices to tap; the PMM OS Board, a screenshot of a new board, is open beside it and ringed and numbered 7" width="720"></a>
+
+You should see: **Task 0 · Start · Question 1 of 6**, *"What are you working on?"*, in the chat and on the board, with the choices Launch a New B2B SaaS Product (recommended), Reposition Against a New Competitor, Improve Sales Enablement, Something else, and I don't know yet.
+
+#### Step 8. Answer in the chat
+
+**Tap a choice in the chat, or reply with its number.**
+
+<a href="docs/images/setup/step-8-answer.png" title="Open full size"><img src="docs/images/setup/step-8-answer.png" alt="Illustration: the reply 1 in the chat, ringed and numbered 8; Claude asks Question 2 of 6 and the board shows the same question" width="720"></a>
+
+You should see: Claude says what it understood and asks **Question 2 of 6**, *"In one or two sentences: what is the product, who is it for, and why now?"* The board follows along by itself. You always answer in the chat, never on the board.
+
+**Optional: connectors.** In **Connectors**, turn on Google Drive, Notion or Atlassian (Confluence) to publish there. You can skip this: Claude checks your connections and walks you through the ones a step needs.
+
+**No Plugins in your app?** Download this repo (**Code → Download ZIP**) and choose **Add**, then **Upload plugin**, with the ZIP. Or use a Claude Project (below).
+
+> **Stuck?**
+> 1. **You cannot find Plugins:** open **Settings** or **Customize**; Plugins is there in some apps.
+> 2. **Claude answers as Product OS, or as plain Claude:** open a **new chat** and say *"Start PMM OS."*
+> 3. **The board did not open:** reply `board` in the chat. Claude opens it, or shows it as text.
 
 **Run an initiative**
 
-1. Open a **new chat** and say: *"Start PMM OS."*
-2. Answer the six Start questions. Tap a choice, or type your own words.
-3. Accept the playback: the stage path, the deliverables and who approves.
-4. For each task, the agent asks its questions, Claude drafts, and you approve. Claude offers the next task as a question you answer with one tap.
-5. Say yes to the publish plan when you want a deliverable published.
-
-**What you see next:** the PMM OS Board opens beside the chat on **Task 0 · Start · PMM Orchestrator · Question 1 of 6**, *"What are you working on?"*, with four choices (Launch a New B2B SaaS Product, Reposition Against a New Competitor, Improve Sales Enablement, Something else) and "I don't know yet". The same question is in the chat, with the choices to tap.
+1. Answer the six Start questions. Tap a choice, or type your own words.
+2. Accept the playback: the stage path, the deliverables and who approves.
+3. For each task, the agent asks its questions, Claude drafts, and you approve. Claude offers the next task as a question you answer with one tap.
+4. Say yes to the publish plan when you want a deliverable published.
 
 **What each deliverable is made as**
 
@@ -181,49 +250,75 @@ The agent offers the page form where it fits; you choose. Rules: [Document forma
 
 ### Path B · Claude Code
 
-1. Open Claude Code in the folder where you want your initiatives to live.
-2. Add the marketplace:
+Three commands, about 5 minutes. Open Claude Code in the folder where you want your initiatives to live, then type each command and press Enter.
 
-   ```
-   /plugin marketplace add hernancrist/PMM-OS
-   ```
+#### Command 1. Add the marketplace
 
-3. Install the plugin:
+```
+/plugin marketplace add hernancrist/PMM-OS
+```
 
-   ```
-   /plugin install pmm-os@pmm-os
-   ```
+<a href="docs/images/setup/cc-1-marketplace-add.png" title="Open full size"><img src="docs/images/setup/cc-1-marketplace-add.png" alt="Illustration: a terminal with /plugin marketplace add hernancrist/PMM-OS typed, ringed and numbered 1" width="720"></a>
 
-4. Start guided mode:
+#### Command 2. Install the plugin
 
-   ```
-   /pmm-os:guide
-   ```
+```
+/plugin install pmm-os@pmm-os
+```
 
-**What you see next:** the PMM Orchestrator opens with `Task 0 · Start · question 1 of 6`, asks "What are you working on?" with numbered options, and shows your connectors in one line. Reply with a number.
+<a href="docs/images/setup/cc-2-install.png" title="Open full size"><img src="docs/images/setup/cc-2-install.png" alt="Illustration: a terminal with /plugin install pmm-os@pmm-os typed, ringed and numbered 2" width="720"></a>
+
+#### Command 3. Start guided mode
+
+```
+/pmm-os:guide
+```
+
+<a href="docs/images/setup/cc-3-guide.png" title="Open full size"><img src="docs/images/setup/cc-3-guide.png" alt="Illustration: a terminal after /pmm-os:guide showing Task 0, Start, question 1 of 6, What are you working on?, and five numbered options, ringed and numbered 3" width="720"></a>
+
+You should see: the PMM Orchestrator opens with `Task 0 · Start · question 1 of 6`, asks "What are you working on?" with numbered options, and shows your connectors in one line. Reply with a number.
 
 All 48 agents run as subagents, and all 36 commands are `/pmm-os:<command>`. Deliverables are saved in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml` tracking where you are.
 
 ### Path C · Cursor
 
-1. Download PMM OS: **Code → Download ZIP** on this page, then unzip it.
-2. Copy the `.claude`, `.cursor`, `templates` and `docs` folders into your project folder.
-3. Open the folder in Cursor. The rule in [`.cursor/rules/pmm-os.mdc`](.cursor/rules/pmm-os.mdc) loads PMM OS automatically.
-4. In the chat, say: *"Read `.claude/agents/pmm-orchestrator.md` and start PMM OS."*
+About 10 minutes.
 
-**What you see next:** Start question 1 of 6, "What are you working on?", with numbered options. Every agent also has a Cursor adapter in `.cursor/agents/`.
+1. **Download PMM OS:** **Code → Download ZIP** on this page, then unzip it.
+2. **Copy four folders** into your project folder: `.claude`, `.cursor`, `templates` and `docs`.
+3. **Open the folder in Cursor.** The rule in [`.cursor/rules/pmm-os.mdc`](.cursor/rules/pmm-os.mdc) loads PMM OS automatically.
+4. **In the chat, say:** *"Read `.claude/agents/pmm-orchestrator.md` and start PMM OS."*
+
+You should see: Start question 1 of 6, "What are you working on?", with numbered options. Every agent also has a Cursor adapter in `.cursor/agents/`.
 
 ### Path D · ChatGPT
 
-1. Download PMM OS (**Code → Download ZIP**), unzip it, and open the `chatgpt` folder.
-2. Create a **Project** in ChatGPT (for example "PMM OS").
-3. Copy everything below the line in [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) into the project's **Instructions**.
-4. Upload the 10 files in [`chatgpt/pack/`](chatgpt/pack/).
-5. Start a chat in the project and say: *"Start PMM OS."*
+About 10 minutes.
 
-**What you see next:** Start question 1 of 6, "What are you working on?", with numbered choices. Reply with a number, or `board` for the board as text. A team can also share one custom GPT: [PMM OS in ChatGPT](chatgpt/README.md).
+1. **Download PMM OS:** **Code → Download ZIP**, unzip it, and open the `chatgpt` folder.
+2. **Create a Project** in ChatGPT (for example "PMM OS").
+3. **Paste the instructions:** everything below the line in [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) goes into the project's **Instructions**.
+4. **Upload the 10 files** in [`chatgpt/pack/`](chatgpt/pack/).
+5. **Start a chat** in the project and say: *"Start PMM OS."*
+
+You should see: Start question 1 of 6, "What are you working on?", with numbered choices. Reply with a number, or `board` for the board as text. A team can also share one custom GPT: [PMM OS in ChatGPT](chatgpt/README.md).
 
 **Check it works, on any path.** The first reply after "Start PMM OS" asks Start question 1 of 6, with choices, and shows the connectors in one line. If it does not, re-check the Instructions step for your platform. Full guide: [Installation](docs/setup/installation.md).
+
+### Using it every day
+
+Once PMM OS is running, these short replies are all you need. Type one in the chat, on a computer or a phone.
+
+<table>
+  <tr><th align="left" width="160">Type</th><th align="left">What happens</th></tr>
+  <tr><td><code>board</code></td><td>The PMM OS Board: Start and the 10 stages, each with its tasks and status</td></tr>
+  <tr><td><code>next</code></td><td>Do the next recommended step</td></tr>
+  <tr><td><code>later</code></td><td>Defer the current item; it becomes an open item with an owner</td></tr>
+  <tr><td><code>docs</code></td><td>Every document under its stage, with its status and link</td></tr>
+  <tr><td><code>task &lt;n&gt;</code></td><td>One task: its deliverable, agent, steps, questions and answers (<code>task 0</code> is Start)</td></tr>
+</table>
+
+Every short reply: [Short replies](#short-replies).
 
 ---
 
@@ -368,7 +463,7 @@ Every path is a recommendation. You can add, skip or reorder stages; a skipped s
 
 ### The steps every task runs
 
-![The six steps of a task: 1 Your answers, 2 Draft, 3 Your review (after the Independent Reviewer), 4 Governance Check, 5 Approved, 6 Published, with the status and board mark of each, and deferred and skipped off the main line](docs/images/task-steps.svg)
+[![The six steps of a task: 1 Your answers, 2 Draft, 3 Your review (after the Independent Reviewer), 4 Governance Check, 5 Approved, 6 Published, with the status and board mark of each, and deferred and skipped off the main line](docs/images/task-steps.svg)](docs/images/task-steps.svg)
 
 | Step | What happens | Who |
 |------|--------------|-----|
@@ -492,7 +587,7 @@ Product Marketing teams are responsible for understanding markets, defining posi
 ## The Solution
 
 <p align="center">
-  <img src="docs/images/layers.svg" alt="The four layers of PMM OS. Intelligence: market research, customer insights, competitors, audience segmentation, buyer intelligence. Strategy: positioning, messaging, value propositions, differentiation, pricing, packaging, GTM strategy. Activation: campaign planning, launch execution, sales enablement, stakeholder alignment, commercial assets. Optimization: performance measurement, competitive feedback, experiment results, adoption insights, continuous improvement." width="100%">
+  <a href="docs/images/layers.svg" title="Open full size"><img src="docs/images/layers.svg" alt="The four layers of PMM OS. Intelligence: market research, customer insights, competitors, audience segmentation, buyer intelligence. Strategy: positioning, messaging, value propositions, differentiation, pricing, packaging, GTM strategy. Activation: campaign planning, launch execution, sales enablement, stakeholder alignment, commercial assets. Optimization: performance measurement, competitive feedback, experiment results, adoption insights, continuous improvement." width="100%"></a>
 </p>
 
 **One intelligent system. The entire PMM lifecycle.** PMM OS is an AI-native product marketing framework designed to orchestrate AI agents, reusable playbooks, structured knowledge, and repeatable workflows across the entire product marketing lifecycle.
@@ -511,7 +606,7 @@ Every output informs the next decision. Every insight strengthens the system.
 ## How It Works
 
 <p align="center">
-  <img src="docs/images/how-it-works.svg" alt="How PMM OS works: 1. Bring your context. 2. Activate AI agents. 3. Review, approve, execute." width="100%">
+  <a href="docs/images/how-it-works.svg" title="Open full size"><img src="docs/images/how-it-works.svg" alt="How PMM OS works: 1. Bring your context. 2. Activate AI agents. 3. Review, approve, execute." width="100%"></a>
 </p>
 
 **From context to execution. Without starting from zero.**
@@ -564,7 +659,7 @@ sequenceDiagram
 ## The PMM Lifecycle
 
 <p align="center">
-  <img src="docs/images/lifecycle.svg" alt="Start plus 10 stages in four layers: Intelligence 01 to 03, Strategy 04 to 06, Activation 07 to 08, Optimization 09 to 10." width="100%">
+  <a href="docs/images/lifecycle.svg" title="Open full size"><img src="docs/images/lifecycle.svg" alt="Start plus 10 stages in four layers: Intelligence 01 to 03, Strategy 04 to 06, Activation 07 to 08, Optimization 09 to 10." width="100%"></a>
 </p>
 
 **One Operating System. Ten Connected Stages.** From understanding the market to measuring business impact, PMM OS supports the complete product marketing journey. Start comes first: six short questions and a playback you accept.
@@ -581,7 +676,7 @@ sequenceDiagram
 Open a stage to see its objective, output, agents and deliverables.
 
 <p align="center">
-  <img src="docs/images/pmm-os-board-stage.png" alt="The Stages view of the PMM OS Board with Stage 04 Positioning and Messaging selected: its objective, output and the stages it informs, its agents, and its five deliverables with owners and contributors, all not started" width="100%">
+  <a href="docs/images/pmm-os-board-stage.png" title="Open full size"><img src="docs/images/pmm-os-board-stage.png" alt="The Stages view of the PMM OS Board with Stage 04 Positioning and Messaging selected: its objective, output and the stages it informs, its agents, and its five deliverables with owners and contributors, all not started" width="100%"></a>
 </p>
 
 <p align="center"><i>The board's Stages view, Stage 04 selected. Screenshot of a new board.</i></p>
@@ -705,7 +800,7 @@ Across every stage, the [Independent Reviewer](.claude/agents/independent-review
 PMM OS has **48 agents**, each with one job: 29 stage agents, 15 system agents and 4 PMM work agents. The PMM Orchestrator brings in the right one at each step and says who is working. To call one yourself, say its line in the chat, in your own words if you prefer.
 
 <p align="center">
-  <img src="docs/images/pmm-os-board-agents.png" alt="The Agents view of the PMM OS Board: 48 agents, grouped by stage, each with what it does and what to say to call it" width="100%">
+  <a href="docs/images/pmm-os-board-agents.png" title="Open full size"><img src="docs/images/pmm-os-board-agents.png" alt="The Agents view of the PMM OS Board: 48 agents, grouped by stage, each with what it does and what to say to call it" width="100%"></a>
 </p>
 
 <p align="center"><i>The board's Agents view. Screenshot of a new board.</i></p>
@@ -867,7 +962,7 @@ Every agent by stage, with its inputs and outputs: [Agent guide](docs/guides/age
 ## Capabilities
 
 <p align="center">
-  <img src="docs/images/capabilities.svg" alt="Six capabilities: Market and Competitive Intelligence; Positioning and Messaging Architecture; GTM Planning and Orchestration; Sales Enablement Intelligence; AI-Powered Workflow Automation; Performance and Optimization." width="100%">
+  <a href="docs/images/capabilities.svg" title="Open full size"><img src="docs/images/capabilities.svg" alt="Six capabilities: Market and Competitive Intelligence; Positioning and Messaging Architecture; GTM Planning and Orchestration; Sales Enablement Intelligence; AI-Powered Workflow Automation; Performance and Optimization." width="100%"></a>
 </p>
 
 **Built for the work Product Marketers actually do.**
@@ -886,7 +981,7 @@ Every agent by stage, with its inputs and outputs: [Agent guide](docs/guides/age
 ## The PMM OS Board
 
 <p align="center">
-  <img src="docs/images/pmm-os-board.png" alt="The PMM OS Board on a new initiative, dark theme: Claude is waiting for you, in your chat; Task 0, Start, PMM Orchestrator, Question 1 of 6, What are you working on?, with its options; the steps every task runs; and the task list with Task 0, Start" width="100%">
+  <a href="docs/images/pmm-os-board.png" title="Open full size"><img src="docs/images/pmm-os-board.png" alt="The PMM OS Board on a new initiative, dark theme: Claude is waiting for you, in your chat; Task 0, Start, PMM Orchestrator, Question 1 of 6, What are you working on?, with its options; the steps every task runs; and the task list with Task 0, Start" width="100%"></a>
 </p>
 
 <p align="center"><i>A new board, dark theme. Screenshot of <code>artifact/pmm-os-board.html</code> with no data.</i></p>
@@ -903,7 +998,7 @@ In Claude, every initiative gets a live **PMM OS Board**: one page for the whole
 6. **Six views, one at a time**: Tasks, Stages, Deliverables, Open items, Published and connected, Agents
 
 <p align="center">
-  <img src="docs/images/pmm-os-board-tasks.png" alt="The Tasks view of the PMM OS Board: Start, Task 0, open with its six questions, question 1 waiting for you, then the 10 stages, each with 0 deliverables done and Not started" width="100%">
+  <a href="docs/images/pmm-os-board-tasks.png" title="Open full size"><img src="docs/images/pmm-os-board-tasks.png" alt="The Tasks view of the PMM OS Board: Start, Task 0, open with its six questions, question 1 waiting for you, then the 10 stages, each with 0 deliverables done and Not started" width="100%"></a>
 </p>
 
 <p align="center"><i>The Tasks view: Start opens into its six questions, then one row per stage. Screenshot of a new board.</i></p>
@@ -912,7 +1007,7 @@ It follows your light or dark setting, or your choice, and fits a phone.
 
 | Light theme | On a phone |
 |:-----------:|:----------:|
-| <img src="docs/images/pmm-os-board-light.png" alt="The PMM OS Board on a new initiative, light theme" width="560"> | <img src="docs/images/pmm-os-board-phone.png" alt="The PMM OS Board on a phone: Start question 1 of 6 with its options" width="240"> |
+| <a href="docs/images/pmm-os-board-light.png" title="Open full size"><img src="docs/images/pmm-os-board-light.png" alt="The PMM OS Board on a new initiative, light theme" width="560"></a> | <a href="docs/images/pmm-os-board-phone.png" title="Open full size"><img src="docs/images/pmm-os-board-phone.png" alt="The PMM OS Board on a phone: Start question 1 of 6 with its options" width="240"></a> |
 
 The page only shows what Claude writes; it never runs the initiative and holds no sample data. In Claude Code and Cursor the same fields live in the board's `board-state` block, written from `progress.yaml`. More: [The PMM OS Board](artifact/README.md).
 
@@ -999,7 +1094,7 @@ Each walkthrough step that produces a deliverable uses that deliverable's templa
 | **Human Decision Control** | PMMs retain responsibility for strategic choices, factual claims, approvals, and publication decisions. |
 
 <p align="center">
-  <img src="docs/images/loop.svg" alt="The learning loop: Context, Intelligence, Strategy, Execution, Measurement, Learning. Learning feeds the next cycle of context." width="70%">
+  <a href="docs/images/loop.svg" title="Open full size"><img src="docs/images/loop.svg" alt="The learning loop: Context, Intelligence, Strategy, Execution, Measurement, Learning. Learning feeds the next cycle of context." width="70%"></a>
 </p>
 
 Context → Intelligence → Strategy → Execution → Measurement → Learning. Learning feeds the next cycle of context.

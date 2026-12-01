@@ -2,6 +2,8 @@
 
 > **PMM OS** is the AI-powered operating system for product marketing. It orchestrates AI agents, reusable playbooks, structured knowledge and repeatable workflows across the whole product marketing lifecycle, from intake to learning. It is built for Product Marketing Managers who are not technical: plain language, guided questions with choices to tap, and a live status board.
 
+**Always on: Clear Output (ADHD) style, every reply and every document.** The 10 rules are below, in "Always On: Clear Output (ADHD) Style".
+
 ## Philosophy
 
 **AI accelerates the work. Product marketers own the strategy.**
@@ -21,9 +23,9 @@ Less time building documents. More time driving market impact. Agents research, 
 
 **How it works:** 1. Bring your context → 2. Activate AI agents → 3. Review, approve, execute.
 
-## Output Style (Always On)
+## Always On: Clear Output (ADHD) Style, Every Reply and Every Document
 
-**Every agent follows the Clear Output Style.** See `.claude/skills/clear-output.md`.
+**A standing rule: every agent, every reply, every question and every document follows the Clear Output Style**, with no command to turn it on and no way to turn it off. See `.claude/skills/clear-output.md`.
 
 1. Lead with the next action
 2. Number multi-step tasks
@@ -70,6 +72,16 @@ The PMM never has to say "ask me questions". Every turn opens with where the PMM
 3. Every chat reads the board first and writes only its own part, last
 4. "Status of <workstream>" works in any chat
 5. Parallel stages: 02 + 03 once 01 is done; 07 + 08 preparation once 06 is done
+
+## The Board Follows the Chat (Always On)
+
+**Anything done in the chat is updated on the PMM OS Board, in the same turn.** The Board Keeper owns this in every reply. See `.claude/skills/guided-workflow.md` ("Updating Progress").
+
+1. One write per change, as it happens: each question and answer, the playback, each task started, each step change, each TBD, decision, risk and dependency, each to-do, workstream, connector check, setting, insight, link and publish
+2. Each task's `status` and `step` move at every step change, so the board ticks its five steps
+3. Whenever a person must do something outside the chat, a to-do row goes on the board: a verb first, the owner, the due date and why, a priority, a link
+4. Ticked to-dos are read before every write, said in the chat and acted on; when the PMM says one is done in the chat, it is marked done
+5. Each write is checked; the board is never said to be updated when the write failed
 
 ## Owner
 
