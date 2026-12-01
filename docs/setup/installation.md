@@ -4,7 +4,7 @@
 
 PMM OS is free and public. You download it; you do not need an account with us.
 
-**Repository address:** https://github.com/hernancrist/PMM-OS (public and free; you download or clone it, nobody outside the project can change it).
+**Repository address:** https://github.com/johnedelatorre/pmm-os (public and free; you download or clone it, nobody outside the project can change it).
 
 ## Claude (web, desktop, mobile)
 
@@ -12,12 +12,12 @@ PMM OS is free and public. You download it; you do not need an account with us.
 
 1. In Claude, open **Plugins** (left sidebar, or under Settings or Customize, depending on your app)
 2. Choose **Add**, then **Add marketplace**, then **Add from a repository**
-3. Paste `https://github.com/hernancrist/PMM-OS` and choose **Sync**. If **PMM OS** shows an **Add** button, click it
+3. Paste `https://github.com/johnedelatorre/pmm-os` and choose **Sync**. If **PMM OS** shows an **Add** button, click it
 4. Start a chat and say: *"Start PMM OS."*
 
 ### Option 2: A Claude Project
 
-1. **Download PMM OS:** on the [repository page](https://github.com/hernancrist/PMM-OS) choose **Code → Download ZIP**, then unzip it
+1. **Download PMM OS:** on the [repository page](https://github.com/johnedelatorre/pmm-os) choose **Code → Download ZIP**, then unzip it
 2. **Show hidden folders:** on a Mac press **Cmd+Shift+.** in Finder; on Windows turn on **View → Show → Hidden items**. The agent files are in a folder named `.claude`
 3. **Create a Project** in Claude (for example "PMM OS")
 4. **Instructions:** open `claude-ai/project-instructions.md`, copy everything below its line, and paste it into the project's **Instructions**
@@ -45,7 +45,7 @@ Details and plan limits: [chatgpt/README.md](../../chatgpt/README.md).
 ## Claude Code
 
 1. Open Claude Code in the folder where you want your initiatives to live
-2. Add the marketplace: `/plugin marketplace add hernancrist/PMM-OS`
+2. Add the marketplace: `/plugin marketplace add johnedelatorre/pmm-os`
 3. Install the plugin: `/plugin install pmm-os@pmm-os`
 4. Start: `/pmm-os:guide`
 
@@ -70,7 +70,7 @@ If it does not, the instructions were not loaded. Re-check the Instructions step
 
 | Platform | How |
 |----------|-----|
-| Claude plugin | Turn on **Sync automatically** on the hernancrist/PMM-OS marketplace (Customize → Plugins), or choose **Check for updates** there |
+| Claude plugin | Turn on **Sync automatically** on the johnedelatorre/pmm-os marketplace (Customize → Plugins), or choose **Check for updates** there |
 | Claude Project | Download again; replace the Instructions and the knowledge files |
 | ChatGPT plugin | Download the new `chatgpt/pmm-os-chatgpt-plugin.zip`, remove PMM OS in Plugins, and upload the new file |
 | ChatGPT Project | Download again; replace the Instructions and the pack files |

@@ -130,17 +130,17 @@ var SCENES = {
     call: { t: 'fromrepo', n: 3, at: 'l' }
   },
   'step-4-paste-repo-sync': {
-    no: 'Step 4', cap: 'Paste <code>hernancrist/PMM-OS</code> and choose <b>Sync</b>',
+    no: 'Step 4', cap: 'Paste <code>johnedelatorre/pmm-os</code> and choose <b>Sync</b>',
     html: windowWith('Plugins', pluginsPage('<div class="empty"></div>') + '<div class="shade"></div>' +
       '<div class="dialog"><h3>Add from a repository</h3><p>Claude pulls the marketplace in from GitHub.</p>' +
-      '<div class="label">Repository</div><div class="input" data-t="repo">hernancrist/PMM-OS<span class="cur"></span></div>' +
+      '<div class="label">Repository</div><div class="input" data-t="repo">johnedelatorre/pmm-os<span class="cur"></span></div>' +
       '<div class="actions"><span class="btn small">Cancel</span><span class="btn small dark" data-t="sync">Sync</span></div></div>'),
     call: { t: 'sync', n: 4, at: 'r', tip: 'Paste here first', tipFor: 'repo' }
   },
   'step-5-add-pmm-os': {
     no: 'Step 5', cap: 'Click <b>Add</b> on <b>PMM OS</b>',
     html: windowWith('Plugins', pluginsPage(
-      '<div class="mk"><span class="ok"></span>Marketplace synced: hernancrist/PMM-OS</div>' +
+      '<div class="mk"><span class="ok"></span>Marketplace synced: johnedelatorre/pmm-os</div>' +
       '<div class="plug"><span class="logo"></span><div class="txt"><b>PMM OS</b><div>The AI-powered operating system for product marketing.</div></div>' +
       '<span class="pill">Plugin</span><span class="btn dark small" data-t="addpmm">Add</span></div>')),
     call: { t: 'addpmm', n: 5, at: 'l' }
@@ -170,8 +170,8 @@ var SCENES = {
   },
   'gpt-1-download-plugin': {
     no: 'Step 1', cap: 'Download <b>pmm-os-chatgpt-plugin.zip</b> from GitHub',
-    html: '<div class="window gpt"><div class="bar"><i></i><i></i><i></i><span class="url">github.com/hernancrist/PMM-OS</span></div>' +
-      '<div class="gh"><div class="crumbs">PMM-OS / chatgpt / <b>pmm-os-chatgpt-plugin.zip</b></div>' +
+    html: '<div class="window gpt"><div class="bar"><i></i><i></i><i></i><span class="url">github.com/johnedelatorre/pmm-os</span></div>' +
+      '<div class="gh"><div class="crumbs">pmm-os / chatgpt / <b>pmm-os-chatgpt-plugin.zip</b></div>' +
       '<div class="file"><div class="fh"><span>415 KB</span><span class="btn small" data-t="dl">Download raw file</span></div>' +
       '<div class="fb">View raw<br><span>This file is the PMM OS plugin for ChatGPT.</span></div></div></div></div>',
     call: { t: 'dl', n: 1, at: 'l', tip: 'Keep it as a .zip file', tipFor: 'dl', tipAt: 'below' }
@@ -225,7 +225,7 @@ var SCENES = {
   'cc-1-marketplace-add': {
     no: 'Claude Code 1', cap: 'Add the marketplace',
     html: term('<div class="dim">Open Claude Code in the folder where your initiatives will live, then type:</div><br>' +
-      '<div class="box"><span class="pr">&gt;</span> <span class="cmd" data-t="cmd">/plugin marketplace add hernancrist/PMM-OS</span><span class="curs"></span></div>' +
+      '<div class="box"><span class="pr">&gt;</span> <span class="cmd" data-t="cmd">/plugin marketplace add johnedelatorre/pmm-os</span><span class="curs"></span></div>' +
       '<div class="dim">Press Enter.</div>'),
     call: { t: 'cmd', n: 1, at: 'tl' }
   },
@@ -252,7 +252,7 @@ var OVERVIEW = [
   ['step-1-open-plugins', 'Open Plugins'],
   ['step-2-add-marketplace', 'Add, then Add marketplace'],
   ['step-3-add-from-repo', 'Add from a repository'],
-  ['step-4-paste-repo-sync', 'Paste hernancrist/PMM-OS, Sync'],
+  ['step-4-paste-repo-sync', 'Paste johnedelatorre/pmm-os, Sync'],
   ['step-5-add-pmm-os', 'Click Add on PMM OS'],
   ['step-6-start-pmm-os', 'New chat: "Start PMM OS"'],
   ['step-7-board-beside-chat', 'The board opens beside the chat'],

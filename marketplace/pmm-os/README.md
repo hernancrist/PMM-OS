@@ -15,11 +15,11 @@ PMM OS turns Claude into the agent that runs product marketing work with you, fr
 In Claude Code:
 
 ```
-/plugin marketplace add hernancrist/PMM-OS
+/plugin marketplace add johnedelatorre/pmm-os
 /plugin install pmm-os@pmm-os
 ```
 
-Or in one step: `/plugin install pmm-os --marketplace hernancrist/PMM-OS`
+Or in one step: `/plugin install pmm-os --marketplace johnedelatorre/pmm-os`
 
 ## Use it
 
@@ -27,6 +27,6 @@ In Claude Code, run `/pmm-os:guide`, or say "Start PMM OS". Every command is lis
 
 ## Source and license
 
-PMM OS is a concept by Hernán Cristaldi, open source under the MIT License: https://github.com/hernancrist/PMM-OS
+PMM OS is a concept by Hernán Cristaldi, open source under the MIT License: https://github.com/johnedelatorre/pmm-os
 
-PMM OS 1.1.1.
+PMM OS 1.1.2.

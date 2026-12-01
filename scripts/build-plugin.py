@@ -3,7 +3,7 @@
 
 Writes marketplace/pmm-os/ and .claude-plugin/marketplace.json, so that
 
-    /plugin marketplace add hernancrist/PMM-OS
+    /plugin marketplace add johnedelatorre/pmm-os
     /plugin install pmm-os@pmm-os
 
 installs it. The layout mirrors Product OS:
@@ -55,9 +55,9 @@ OUT_REL = "marketplace/pmm-os"
 OUT = os.path.join(ROOT, *OUT_REL.split("/"))
 MARKETPLACE = os.path.join(ROOT, ".claude-plugin", "marketplace.json")
 ICON = os.path.join(ROOT, ".claude-plugin", "icon.png")
-REPO = "https://github.com/hernancrist/PMM-OS"
+REPO = "https://github.com/johnedelatorre/pmm-os"
 BLOB = REPO + "/blob/main/"
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 NAME = "pmm-os"
 TITLE = "PMM OS"
 AUTHOR = {"name": "Hernán Cristaldi", "url": "https://github.com/hernancrist"}
@@ -174,11 +174,11 @@ PMM OS turns Claude into the agent that runs product marketing work with you, fr
 In Claude Code:
 
 ```
-/plugin marketplace add hernancrist/PMM-OS
+/plugin marketplace add johnedelatorre/pmm-os
 /plugin install pmm-os@pmm-os
 ```
 
-Or in one step: `/plugin install pmm-os --marketplace hernancrist/PMM-OS`
+Or in one step: `/plugin install pmm-os --marketplace johnedelatorre/pmm-os`
 
 ## Use it
 

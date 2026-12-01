@@ -28,7 +28,7 @@ You should see: Start question 1 of 6, "What are you working on?", with numbered
 
 ## Without plugins: a ChatGPT Project (about 10 minutes)
 
-1. **Download PMM OS:** on the [repository page](https://github.com/hernancrist/PMM-OS) choose **Code → Download ZIP**, then unzip it. Open the `chatgpt` folder
+1. **Download PMM OS:** on the [repository page](https://github.com/johnedelatorre/pmm-os) choose **Code → Download ZIP**, then unzip it. Open the `chatgpt` folder
 2. **Create a Project** in ChatGPT (for example "PMM OS")
 3. **Instructions:** open [`project-instructions.md`](project-instructions.md), copy everything below its line, and paste it into the project's **Instructions**
 4. **Files:** upload the files in `pack/`

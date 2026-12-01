@@ -37,7 +37,7 @@ SRC = os.path.join(ROOT, "marketplace", "pmm-os")
 OUT = os.path.join(ROOT, "chatgpt", "plugin", "pmm-os")
 ZIP_PLUGIN = os.path.join(ROOT, "chatgpt", "pmm-os-chatgpt-plugin.zip")
 ZIP_SKILL = os.path.join(ROOT, "chatgpt", "pmm-os-chatgpt-skill.zip")
-REPO = "https://github.com/hernancrist/PMM-OS"
+REPO = "https://github.com/johnedelatorre/pmm-os"
 SKILL = "skills/pmm-os/"
 STAMP = (2026, 1, 1, 0, 0, 0)
 

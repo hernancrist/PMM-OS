@@ -6,7 +6,7 @@
 
 1. In Claude (claude.ai or the desktop app), open **Plugins**. It is in the left sidebar, or under Settings or Customize, depending on your app
 2. Choose **Add**, then **Add marketplace**, then **Add from a repository**
-3. Paste `https://github.com/hernancrist/PMM-OS` and choose **Sync**. If **PMM OS** shows an **Add** button, click it. Or download the repo ZIP and choose **Add**, then **Upload plugin**
+3. Paste `https://github.com/johnedelatorre/pmm-os` and choose **Sync**. If **PMM OS** shows an **Add** button, click it. Or download the repo ZIP and choose **Add**, then **Upload plugin**
 4. Open a new chat and type *"Start PMM OS"*
 
 Claude opens your PMM OS Board beside the chat, then asks the first question, "What are you working on?", with choices to tap. The plugin carries every agent, playbook and template. You do not create a Project or upload files.
@@ -40,7 +40,7 @@ Set up once on a computer, then work from the Claude app on iOS or Android. Shor
 
 ## Setup Without the Plugin: A Claude Project
 
-1. **Download PMM OS:** on the [repository page](https://github.com/hernancrist/PMM-OS) choose **Code → Download ZIP**, then unzip it
+1. **Download PMM OS:** on the [repository page](https://github.com/johnedelatorre/pmm-os) choose **Code → Download ZIP**, then unzip it
 2. **Show hidden folders:** on a Mac press **Cmd+Shift+.** in Finder; on Windows turn on **View → Show → Hidden items**. The agent files are in a folder named `.claude`
 3. **Create a Project** in Claude (for example "PMM OS – Product Marketing")
 4. **Instructions:** open [`project-instructions.md`](project-instructions.md), copy everything below its line, and paste it into the project's **Instructions**

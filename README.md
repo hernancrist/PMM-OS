@@ -154,10 +154,12 @@ The steps for the path you picked in [Start Here](#start-here).
 
 For PMMs who do not use a terminal. Claude is the PMM OS agent: it leads, asks one question at a time with choices to tap, makes each deliverable in its real form, and publishes after your yes.
 
+**Where it installs from:** `johnedelatorre/pmm-os`, a copy of [hernancrist/PMM-OS](https://github.com/hernancrist/PMM-OS) kept identical to it, so new versions reach Claude.
+
 **Set it up once: 8 steps, about 3 minutes.** The pictures are illustrations of the Claude screens, so your app can look a little different. The numbered ring marks what to click.
 
 <p align="center">
-  <a href="docs/images/setup/setup-overview.png" title="Open full size"><img src="docs/images/setup/setup-overview.png" alt="The eight setup steps as thumbnails with arrows: 1 open Plugins, 2 Add then Add marketplace, 3 Add from a repository, 4 paste hernancrist/PMM-OS and Sync, 5 click Add on PMM OS, 6 new chat and type Start PMM OS, 7 the board opens beside the chat, 8 tap a choice to answer" width="100%"></a>
+  <a href="docs/images/setup/setup-overview.png" title="Open full size"><img src="docs/images/setup/setup-overview.png" alt="The eight setup steps as thumbnails with arrows: 1 open Plugins, 2 Add then Add marketplace, 3 Add from a repository, 4 paste johnedelatorre/pmm-os and Sync, 5 click Add on PMM OS, 6 new chat and type Start PMM OS, 7 the board opens beside the chat, 8 tap a choice to answer" width="100%"></a>
 </p>
 
 #### Step 1. Open Plugins
@@ -186,9 +188,9 @@ You should see: a box where you paste a repository name.
 
 #### Step 4. Paste the name and Sync
 
-**Paste `hernancrist/PMM-OS` and choose Sync.**
+**Paste `johnedelatorre/pmm-os` and choose Sync.**
 
-<a href="docs/images/setup/step-4-paste-repo-sync.png" title="Open full size"><img src="docs/images/setup/step-4-paste-repo-sync.png" alt="Illustration: the repository box filled with hernancrist/PMM-OS and the Sync button ringed and numbered 4" width="720"></a>
+<a href="docs/images/setup/step-4-paste-repo-sync.png" title="Open full size"><img src="docs/images/setup/step-4-paste-repo-sync.png" alt="Illustration: the repository box filled with johnedelatorre/pmm-os and the Sync button ringed and numbered 4" width="720"></a>
 
 You should see: Claude pulls PMM OS in from GitHub, and PMM OS shows in the plugin list.
 
@@ -200,7 +202,7 @@ You should see: Claude pulls PMM OS in from GitHub, and PMM OS shows in the plug
 
 You should see: PMM OS is added to your Claude. You do not create a Project or upload files.
 
-**Keep it up to date:** on the **hernancrist/PMM-OS** marketplace, turn on **Sync automatically**. Then new versions arrive by themselves. Without it, choose **Check for updates** there now and then. To see your version, ask Claude *"Which PMM OS version do you have?"*
+**Keep it up to date:** on the **johnedelatorre/pmm-os** marketplace, turn on **Sync automatically**. Then new versions arrive by themselves. Without it, choose **Check for updates** there now and then. To see your version, ask Claude *"Which PMM OS version do you have?"*
 
 #### Step 6. Start PMM OS
 
@@ -263,10 +265,10 @@ Three commands, about 5 minutes. Open Claude Code in the folder where you want y
 #### Command 1. Add the marketplace
 
 ```
-/plugin marketplace add hernancrist/PMM-OS
+/plugin marketplace add johnedelatorre/pmm-os
 ```
 
-<a href="docs/images/setup/cc-1-marketplace-add.png" title="Open full size"><img src="docs/images/setup/cc-1-marketplace-add.png" alt="Illustration: a terminal with /plugin marketplace add hernancrist/PMM-OS typed, ringed and numbered 1" width="720"></a>
+<a href="docs/images/setup/cc-1-marketplace-add.png" title="Open full size"><img src="docs/images/setup/cc-1-marketplace-add.png" alt="Illustration: a terminal with /plugin marketplace add johnedelatorre/pmm-os typed, ringed and numbered 1" width="720"></a>
 
 #### Command 2. Install the plugin
 
@@ -1322,7 +1324,7 @@ Arguments (`--initiative`, `--deliverable`, `--stage`, `--compact`, `--workstrea
 
 Product OS is a different plugin, for product management. If you have both:
 
-1. Check **Plugins**: **PMM OS** must be added (no **Add** button left on it). If it is missing, add the `hernancrist/PMM-OS` marketplace and click **Add**.
+1. Check **Plugins**: **PMM OS** must be added (no **Add** button left on it). If it is missing, add the `johnedelatorre/pmm-os` marketplace and click **Add**.
 2. Open a **new chat** and say exactly *"Start PMM OS."* The PMM OS skill is told to answer to "PMM OS", not Product OS.
 3. In Claude Code, use the `/pmm-os:` commands, such as `/pmm-os:guide`.
 
@@ -1368,7 +1370,7 @@ Turn on that connector in Claude (**Connectors**), then reply `connectors` to ch
 
 | Platform | How |
 |----------|-----|
-| Claude plugin | Turn on **Sync automatically** on the hernancrist/PMM-OS marketplace (Customize → Plugins), or choose **Check for updates** there |
+| Claude plugin | Turn on **Sync automatically** on the johnedelatorre/pmm-os marketplace (Customize → Plugins), or choose **Check for updates** there |
 | Claude Project | Download again; replace the Instructions and the knowledge files |
 | ChatGPT plugin | Download the new `pmm-os-chatgpt-plugin.zip`, remove PMM OS in Plugins, and upload the new file |
 | ChatGPT Project | Download again; replace the Instructions and the pack files |
