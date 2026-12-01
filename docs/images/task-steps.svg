@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="470" viewBox="0 0 1440 470" role="img" aria-labelledby="t d">
+<title id="t">The steps every PMM OS task runs</title>
+<desc id="d">1. Your answers: the owner agent asks up to 5 questions. 2. Draft: Claude writes from your sources; every claim sourced or an assumption. 3. Your review, after the Independent Reviewer. 4. Governance Check: claims, sources, approvals, brand rules. 5. Approved by you or a named approver. 6. Published by the Publisher after your yes. Deferred and skipped sit off the main line.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4f6ff0" stop-opacity="0.45"/><stop offset="1" stop-color="#4f6ff0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#9b7af0" stop-opacity="0.40"/><stop offset="1" stop-color="#9b7af0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  
+</defs>
+<rect width="1440" height="470" rx="20" fill="#0f1420"/>
+<rect width="1440" height="470" rx="20" fill="url(#grid)"/>
+<ellipse cx="1300" cy="30" rx="380" ry="200" fill="url(#glowViolet)"/>
+<text x="48" y="58" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#a3abbf">EVERY TASK RUNS THESE STEPS</text>
+<text x="48" y="92" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f4f6fa">From your answers <tspan fill="url(#brand)">to a published deliverable.</tspan></text>
+<rect x="48.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="48.0" y="132" width="209.0" height="4" rx="2" fill="#4f6ff0"/>
+<circle cx="84.0" cy="176" r="20" fill="#4f6ff0" fill-opacity="0.16" stroke="#4f6ff0"/>
+<text x="84.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#4f6ff0">1</text>
+<text x="239.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#4f6ff0">●</text>
+<text x="68.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Your answers</text>
+<text x="68.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#4f6ff0">in_progress · step 1</text>
+<text x="68.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">Its owner agent asks up</text>
+<text x="68.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">to 5 questions, one at a</text>
+<text x="68.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">time, with the</text>
+<text x="68.0" y="335" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">recommended answer</text>
+<text x="68.0" y="354" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">marked. Reply later to</text>
+<text x="68.0" y="373" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">make an open item.</text>
+<path d="M260.0 261.0 L272.0 267.0 L260.0 273.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="275.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="275.0" y="132" width="209.0" height="4" rx="2" fill="#4f6ff0"/>
+<circle cx="311.0" cy="176" r="20" fill="#4f6ff0" fill-opacity="0.16" stroke="#4f6ff0"/>
+<text x="311.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#4f6ff0">2</text>
+<text x="466.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#4f6ff0">●</text>
+<text x="295.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Draft</text>
+<text x="295.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#4f6ff0">in_progress · step 2</text>
+<text x="295.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">Claude writes from your</text>
+<text x="295.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">sources and approved</text>
+<text x="295.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">deliverables. Every claim</text>
+<text x="295.0" y="335" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">sourced or labeled an</text>
+<text x="295.0" y="354" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">assumption; gaps are</text>
+<text x="295.0" y="373" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">named TBDs.</text>
+<path d="M487.0 261.0 L499.0 267.0 L487.0 273.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="502.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="502.0" y="132" width="209.0" height="4" rx="2" fill="#9b7af0"/>
+<circle cx="538.0" cy="176" r="20" fill="#9b7af0" fill-opacity="0.16" stroke="#9b7af0"/>
+<text x="538.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#9b7af0">3</text>
+<text x="693.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9b7af0">◐</text>
+<text x="522.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Your review</text>
+<text x="522.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#9b7af0">in_review · step 3</text>
+<text x="522.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">The Independent Reviewer</text>
+<text x="522.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">reads it cold first. You</text>
+<text x="522.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">approve it, or ask for</text>
+<text x="522.0" y="335" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">changes and it goes back</text>
+<text x="522.0" y="354" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">to the draft.</text>
+<path d="M714.0 261.0 L726.0 267.0 L714.0 273.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="729.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="729.0" y="132" width="209.0" height="4" rx="2" fill="#e27bc0"/>
+<circle cx="765.0" cy="176" r="20" fill="#e27bc0" fill-opacity="0.16" stroke="#e27bc0"/>
+<text x="765.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e27bc0">4</text>
+<text x="920.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#e27bc0">◐</text>
+<text x="749.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Governance Check</text>
+<text x="749.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#e27bc0">in_review · step 4</text>
+<text x="749.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">Checks claims, sources,</text>
+<text x="749.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">approvals and brand rules</text>
+<text x="749.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">before approval. Pass, or</text>
+<text x="749.0" y="335" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">changes needed.</text>
+<path d="M941.0 261.0 L953.0 267.0 L941.0 273.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="956.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="956.0" y="132" width="209.0" height="4" rx="2" fill="#3cc6b0"/>
+<circle cx="992.0" cy="176" r="20" fill="#3cc6b0" fill-opacity="0.16" stroke="#3cc6b0"/>
+<text x="992.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#3cc6b0">5</text>
+<text x="1147.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3cc6b0">✓</text>
+<text x="976.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Approved</text>
+<text x="976.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#3cc6b0">approved</text>
+<text x="976.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">You, or the approver you</text>
+<text x="976.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">named, say yes. The board</text>
+<text x="976.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">marks the task done.</text>
+<path d="M1168.0 261.0 L1180.0 267.0 L1168.0 273.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1183.0" y="132" width="209.0" height="270" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="1183.0" y="132" width="209.0" height="4" rx="2" fill="#3cc6b0"/>
+<circle cx="1219.0" cy="176" r="20" fill="#3cc6b0" fill-opacity="0.16" stroke="#3cc6b0"/>
+<text x="1219.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#3cc6b0">6</text>
+<text x="1374.0" y="182" text-anchor="end" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3cc6b0">✓</text>
+<text x="1203.0" y="226" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">Published</text>
+<text x="1203.0" y="248" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#3cc6b0">published</text>
+<text x="1203.0" y="278" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">The Publisher sends it to</text>
+<text x="1203.0" y="297" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">your destination after</text>
+<text x="1203.0" y="316" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">your yes on the exact</text>
+<text x="1203.0" y="335" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">plan. The link lands on</text>
+<text x="1203.0" y="354" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a3abbf">the board.</text>
+<text x="48" y="442" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#a3abbf">Off the main line: <tspan fill="#f0b45a">– deferred</tspan> (waiting on missing information, an open item) and <tspan fill="#f0b45a">– skipped</tspan> (not on your path, with the reason). Board marks: ○ not started · ● in progress · ◐ in review · ✓ approved or published.</text>
+<rect x="0.5" y="0.5" width="1439" height="469" rx="19.5" fill="none" stroke="#2a3350"/>
+</svg>

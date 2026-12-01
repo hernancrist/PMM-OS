@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate the diagrams in docs/images/ (hero, lifecycle, how it works, loop, layers, capabilities, icon).
+"""Generate the diagrams in docs/images/ (hero, lifecycle, how it works, loop, layers, capabilities,
+user workflow, task steps, icon).
 
 Usage:
     python3 scripts/gen_svgs.py [out-dir]   # default: docs/images
@@ -328,5 +329,161 @@ def capabilities():
           "AI accelerates the work. Product marketers own the strategy.")
 
 
-hero(); lifecycle(); how(); loop(); layers(); capabilities(); icon()
+AMBER = "#f0b45a"
+ARROW = f'<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="{MUTED}"/></marker>' \
+        f'<marker id="arrowV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="{VIOLET}"/></marker>' \
+        f'<marker id="arrowA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="{AMBER}"/></marker>'
+
+
+def step_box(b, x, y, w, h, tag, title, sub, col, n=None, chars=None):
+    b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" rx="14" fill="{PANEL}" stroke="{LINE}"/>')
+    b.append(f'<rect x="{x:.1f}" y="{y}" width="4" height="{h}" rx="2" fill="{col}"/>')
+    tx = x + 20
+    if n is not None:
+        b.append(f'<circle cx="{x+34:.1f}" cy="{y+32}" r="15" fill="{col}" fill-opacity="0.16" stroke="{col}"/>')
+        b.append(f'<text x="{x+34:.1f}" y="{y+37}" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="700" fill="{col}">{n}</text>')
+        tx = x + 58
+    b.append(f'<text x="{tx:.1f}" y="{y+28}" font-family="{MONO}" font-size="10.5" letter-spacing="1.4" fill="{col}">{esc(tag)}</text>')
+    b.append(f'<text x="{tx:.1f}" y="{y+48}" font-family="{SANS}" font-size="16.5" font-weight="700" fill="{PAPER}">{esc(title)}</text>')
+    for k, ln in enumerate(wrap(sub, chars or int(w / 7.4))[:4]):
+        b.append(f'<text x="{x+20:.1f}" y="{y+74+k*18}" font-family="{SANS}" font-size="13" fill="{MUTED}">{esc(ln)}</text>')
+
+
+def arrow(b, x1, y1, x2, y2, col=None, dash=False, marker="arrow"):
+    c = col or MUTED
+    d = ' stroke-dasharray="5 5"' if dash else ""
+    b.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="2"{d} marker-end="url(#{marker})"/>')
+
+
+def chip(b, x, y, text, col, dash=True):
+    w = len(text) * 6.9 + 26
+    d = ' stroke-dasharray="4 4"' if dash else ""
+    b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="28" rx="14" fill="{col}" fill-opacity="0.10" stroke="{col}" stroke-opacity="0.7"{d}/>')
+    b.append(f'<text x="{x+13:.1f}" y="{y+18.5}" font-family="{SANS}" font-size="12.5" fill="{PAPER}">{esc(text)}</text>')
+    return w
+
+
+# ---------------- user workflow ----------------
+def user_workflow():
+    W, H = 1440, 1010
+    b = [f'<ellipse cx="1300" cy="40" rx="420" ry="240" fill="url(#glowViolet)"/>',
+         f'<ellipse cx="120" cy="980" rx="460" ry="240" fill="url(#glowBlue)"/>',
+         f'<text x="48" y="58" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{MUTED}">YOUR WORKFLOW IN PMM OS</text>',
+         f'<text x="48" y="92" font-family="{SANS}" font-size="28" font-weight="700" fill="{PAPER}">You say one line. <tspan fill="url(#brand)">Claude runs the rest, one task at a time.</tspan></text>']
+    # Row A: start
+    top = [("YOU SAY", '"Start PMM OS"', "In the Claude chat, or /pmm-os:guide in Claude Code.", BLUE),
+           ("CLAUDE OPENS", "The board", "Beside the chat. Task 0 · Start · Question 1 of 6.", BLUE),
+           ("TASK 0 · START", "Six questions", "Scenario, what it is, sources, approvers, destination, playback.", VIOLET),
+           ("YOU DECIDE", "Accept the playback", "Stage path, deliverables, workstreams. Nothing is written before your yes.", VIOLET),
+           ("CLAUDE NUMBERS", "Your tasks", "One task per deliverable on your path, in path order: T1, T2 ...", PINK)]
+    x0, gap, y = 48, 32, 128
+    w = (W - 2 * x0 - 4 * gap) / 5
+    for i, (tag, t, sub, col) in enumerate(top):
+        x = x0 + i * (w + gap)
+        step_box(b, x, y, w, 132, tag, t, sub, col, chars=34)
+        if i < 4:
+            arrow(b, x + w + 4, y + 66, x + w + gap - 4, y + 66)
+    # Row B: the task loop
+    cx, cy, cw, chh = 48, 318, W - 96, 460
+    b.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{chh}" rx="20" fill="{PANEL2}" fill-opacity="0.55" stroke="url(#brandDiag)" stroke-opacity="0.7" stroke-dasharray="6 6"/>')
+    b.append(f'<text x="{cx+24}" y="{cy+32}" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{VIOLET}">FOR EACH TASK, IN ORDER · THE SAME STEPS EVERY TIME</text>')
+    arrow(b, x0 + 4 * (w + gap) + w / 2, y + 136, x0 + 4 * (w + gap) + w / 2, cy - 4, VIOLET, marker="arrowV")
+    ix, iw, ig = cx + 24, (cw - 48 - 3 * 40) / 4, 40
+    r1 = [("1 · YOUR ANSWERS", "The agent asks", "The owner agent asks up to 5 questions, one at a time, with choices.", BLUE),
+          ("2 · DRAFT", "Claude drafts", "From your sources and approved deliverables. Every claim sourced or an assumption.", BLUE),
+          ("FRESH EYES", "Independent Reviewer", "Reads the draft cold against what it builds on and the quality bar.", VIOLET),
+          ("3 · YOUR REVIEW", "You review", "Approve it, or ask for changes. Changes go back to the draft.", VIOLET)]
+    r2 = [("THEN", "The board updates", "Status, link and where it is published. Then the next task.", TEAL),
+          ("AFTER YOUR YES", "Publisher publishes", "After your yes on the exact plan, to the destination you chose.", TEAL),
+          ("5 · APPROVED", "You approve", "You, or the approver you named. The task gets its check mark.", PINK),
+          ("4 · GOVERNANCE CHECK", "Governance Check", "Claims, sources, approvals and brand rules. The final gate.", PINK)]
+    y1, y2, bh = cy + 76, cy + 266, 120
+    for i, (tag, t, sub, col) in enumerate(r1):
+        x = ix + i * (iw + ig)
+        step_box(b, x, y1, iw, bh, tag, t, sub, col, chars=40)
+        if i < 3:
+            arrow(b, x + iw + 4, y1 + 60, x + iw + ig - 4, y1 + 60)
+    for i, (tag, t, sub, col) in enumerate(r2):
+        x = ix + i * (iw + ig)
+        step_box(b, x, y2, iw, bh, tag, t, sub, col, chars=40)
+        if i < 3:
+            arrow(b, x + iw + ig - 4, y2 + 60, x + iw + 4, y2 + 60)
+    # down on the right, then up on the left (next task)
+    rx = ix + 3 * (iw + ig) + iw / 2
+    arrow(b, rx, y1 + bh + 4, rx, y2 - 4)
+    lx = ix + iw / 2
+    arrow(b, lx, y2 - 4, lx, y1 + bh + 4, VIOLET, marker="arrowV")
+    b.append(f'<text x="{lx-12:.1f}" y="{(y1+bh+y2)/2+5:.1f}" text-anchor="end" font-family="{SANS}" font-size="13" font-weight="600" fill="{VIOLET}">Next task</text>')
+    # changes needed: review back to draft, above row 1
+    xr = ix + 3 * (iw + ig) + iw / 2
+    xd = ix + 1 * (iw + ig) + iw / 2
+    b.append(f'<path d="M{xr:.1f} {y1-2} C{xr:.1f} {y1-30} {xd:.1f} {y1-30} {xd:.1f} {y1-4}" fill="none" stroke="{AMBER}" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#arrowA)"/>')
+    b.append(f'<text x="{(xr+xd)/2:.1f}" y="{y1-30}" text-anchor="middle" font-family="{SANS}" font-size="12.5" fill="{AMBER}">Changes needed: back to the draft</text>')
+    # later chip under step 1, rejoin chip to the right
+    chip(b, lx + 18, y1 + bh + 21, 'Reply "later": it becomes an open item', AMBER)
+    # destinations under publisher
+    px = ix + 1 * (iw + ig)
+    dx = px
+    for d in ("Claude docs", "Google Docs", "Notion", "Confluence"):
+        dx += chip(b, dx, y2 + bh + 14, d, TEAL, dash=False) + 8
+    # Row C: branches, joined to the tasks box by a dashed line on the right margin
+    yc = cy + chh + 40
+    bot = [("MORE THAN ONE CHAT OR PERSON", "Workstreams", "Each owns its stages. The handover lives on the board; a new chat starts from its link and one prompt.", BLUE),
+           ("BEFORE 08 LAUNCH", "Decide each open item", "Resolve it now, or carry it forward as an accepted risk, with who accepted it.", AMBER),
+           ("AFTER 10 LEARN & REFRESH", "The next cycle", "What you learned feeds Stage 01 of the next initiative.", TEAL)]
+    bw = (W - 96 - 2 * 32) / 3
+    for i, (tag, t, sub, col) in enumerate(bot):
+        step_box(b, 48 + i * (bw + 32), yc, bw, 128, tag, t, sub, col, chars=52)
+    mx = W - 22
+    tx5 = x0 + 4 * (w + gap) + w
+    ly = yc - 20
+    ax = 48 + bw / 2
+    b.append(f'<path d="M{tx5+2:.1f} {y+100} H{mx} V{ly} H{ax:.1f} V{yc-4}" fill="none" stroke="{BLUE}" stroke-width="1.8" stroke-dasharray="5 5" stroke-opacity="0.8"/>')
+    b.append(f'<path d="M{ax-6:.1f} {yc-12} L{ax:.1f} {yc-2} L{ax+6:.1f} {yc-12}" fill="none" stroke="{BLUE}" stroke-width="1.8"/>')
+    b.append(f'<text x="{ax+12:.1f}" y="{ly-6}" font-family="{SANS}" font-size="12.5" fill="{BLUE}">Several chats or people? Split into workstreams</text>')
+    b.append(f'<text x="{W/2}" y="{H-24}" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="600" fill="{PAPER}">You answer and approve in the chat. <tspan fill="url(#brand)">Nothing is published without your yes.</tspan></text>')
+    write("user-workflow.svg", frame(W, H, "\n".join(b),
+        "The PMM OS user workflow",
+        "You say Start PMM OS. Claude opens the board beside the chat and asks the six Start questions. You accept the playback, and Claude numbers your tasks, one per deliverable on your path. "
+        "For each task: the agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check runs, you approve, the Publisher publishes after your yes "
+        "(Claude docs, Google Docs, Notion or Confluence), the board updates, then the next task. Reply later to make an open item. "
+        "Branches: workstreams across chats or people with the handover on the board; before Launch each open item is resolved or accepted as a risk; Learn and Refresh feeds the next cycle.", ARROW))
+
+
+# ---------------- task steps ----------------
+def task_steps():
+    W, H = 1440, 470
+    b = [f'<ellipse cx="1300" cy="30" rx="380" ry="200" fill="url(#glowViolet)"/>',
+         f'<text x="48" y="58" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{MUTED}">EVERY TASK RUNS THESE STEPS</text>',
+         f'<text x="48" y="92" font-family="{SANS}" font-size="28" font-weight="700" fill="{PAPER}">From your answers <tspan fill="url(#brand)">to a published deliverable.</tspan></text>']
+    steps = [("●", "in_progress · step 1", "Your answers", "Its owner agent asks up to 5 questions, one at a time, with the recommended answer marked. Reply later to make an open item.", BLUE),
+             ("●", "in_progress · step 2", "Draft", "Claude writes from your sources and approved deliverables. Every claim sourced or labeled an assumption; gaps are named TBDs.", BLUE),
+             ("◐", "in_review · step 3", "Your review", "The Independent Reviewer reads it cold first. You approve it, or ask for changes and it goes back to the draft.", VIOLET),
+             ("◐", "in_review · step 4", "Governance Check", "Checks claims, sources, approvals and brand rules before approval. Pass, or changes needed.", PINK),
+             ("✓", "approved", "Approved", "You, or the approver you named, say yes. The board marks the task done.", TEAL),
+             ("✓", "published", "Published", "The Publisher sends it to your destination after your yes on the exact plan. The link lands on the board.", TEAL)]
+    x0, gap = 48, 18
+    w = (W - 2 * x0 - 5 * gap) / 6
+    y, h = 132, 270
+    for i, (mark, status, t, sub, col) in enumerate(steps):
+        x = x0 + i * (w + gap)
+        b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" rx="16" fill="{PANEL}" stroke="{LINE}"/>')
+        b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="4" rx="2" fill="{col}"/>')
+        b.append(f'<circle cx="{x+36:.1f}" cy="{y+44}" r="20" fill="{col}" fill-opacity="0.16" stroke="{col}"/>')
+        b.append(f'<text x="{x+36:.1f}" y="{y+50}" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="700" fill="{col}">{i+1}</text>')
+        b.append(f'<text x="{x+w-18:.1f}" y="{y+50}" text-anchor="end" font-family="{SANS}" font-size="18" fill="{col}">{mark}</text>')
+        b.append(f'<text x="{x+20:.1f}" y="{y+94}" font-family="{SANS}" font-size="18" font-weight="700" fill="{PAPER}">{esc(t)}</text>')
+        b.append(f'<text x="{x+20:.1f}" y="{y+116}" font-family="{MONO}" font-size="11" letter-spacing="0.6" fill="{col}">{esc(status)}</text>')
+        for k, ln in enumerate(wrap(sub, 25)[:7]):
+            b.append(f'<text x="{x+20:.1f}" y="{y+146+k*19}" font-family="{SANS}" font-size="13" fill="{MUTED}">{esc(ln)}</text>')
+        if i < 5:
+            b.append(f'<path d="M{x+w+3:.1f} {y+h/2-6} L{x+w+gap-3:.1f} {y+h/2} L{x+w+3:.1f} {y+h/2+6}" fill="none" stroke="{VIOLET}" stroke-width="2" stroke-linejoin="round"/>')
+    b.append(f'<text x="48" y="{H-28}" font-family="{SANS}" font-size="14" fill="{MUTED}">Off the main line: <tspan fill="{AMBER}">– deferred</tspan> (waiting on missing information, an open item) and <tspan fill="{AMBER}">– skipped</tspan> (not on your path, with the reason). Board marks: ○ not started · ● in progress · ◐ in review · ✓ approved or published.</text>')
+    write("task-steps.svg", frame(W, H, "\n".join(b),
+        "The steps every PMM OS task runs",
+        "1. Your answers: the owner agent asks up to 5 questions. 2. Draft: Claude writes from your sources; every claim sourced or an assumption. 3. Your review, after the Independent Reviewer. "
+        "4. Governance Check: claims, sources, approvals, brand rules. 5. Approved by you or a named approver. 6. Published by the Publisher after your yes. Deferred and skipped sit off the main line."))
+
+
+hero(); lifecycle(); how(); loop(); layers(); capabilities(); user_workflow(); task_steps(); icon()
 print("ok")

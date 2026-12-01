@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="docs/images/pmm-os-hero.svg" alt="PMM OS. Product Marketing. Reimagined with AI. Less time building documents, more time driving market impact. 48 AI agents, 46 deliverable templates, 10 connected stages in four layers." width="100%">
+  <img src="docs/images/pmm-os-hero.png" alt="The PMM OS Board on a desktop screen and on a phone, on a new initiative: Task 0, Start, Question 1 of 6, What are you working on?, with the three starting scenarios, Something else, and I don't know yet" width="100%">
 </p>
+
+<p align="center"><i>The PMM OS Board on a computer and on a phone, at the start of a new initiative. Claude runs the initiative in your chat and keeps this board up to date. Screenshots of <code>artifact/pmm-os-board.html</code>, with no data in it yet.</i></p>
 
 <h1 align="center">PMM OS</h1>
 
@@ -12,48 +14,90 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4f6ff0?style=flat-square" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Free%20%26%20public-yes-9b7af0?style=flat-square" alt="Free and public">
-  <img src="https://img.shields.io/badge/Claude-ready-0f1420?style=flat-square" alt="Works in Claude">
+  <img src="https://img.shields.io/badge/agents-48-4f6ff0?style=flat-square" alt="48 agents">
+  <img src="https://img.shields.io/badge/deliverables-46-9b7af0?style=flat-square" alt="46 deliverable templates">
+  <img src="https://img.shields.io/badge/commands-36-e27bc0?style=flat-square" alt="36 commands">
+  <img src="https://img.shields.io/badge/stages-10-3cc6b0?style=flat-square" alt="10 stages">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-plugin-0f1420?style=flat-square" alt="Claude plugin">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-0f1420?style=flat-square" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/Cursor-ready-0f1420?style=flat-square" alt="Works in Cursor">
   <img src="https://img.shields.io/badge/ChatGPT-ready-0f1420?style=flat-square" alt="Works in ChatGPT">
 </p>
 
 <p align="center">
-  <a href="#start-here">Start Here</a> ·
-  <a href="#the-problem">The problem</a> ·
-  <a href="#how-it-works">How it works</a> ·
+  <a href="#start-here"><b>Start Here</b></a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#how-you-work-with-it">Your workflow</a> ·
+  <a href="#tasks">Tasks</a> ·
   <a href="#the-pmm-lifecycle">The 10 stages</a> ·
-  <a href="#all-agents">All agents</a> ·
+  <a href="#agents">All 48 agents</a> ·
   <a href="#the-pmm-os-board">The board</a> ·
   <a href="#commands">Commands</a> ·
-  <a href="#the-vision">The vision</a>
+  <a href="#faq-and-troubleshooting">FAQ</a>
 </p>
 
 > **TL;DR**
-> 1. PMM OS is **48 AI agents** (29 stage agents, 4 PMM work agents and 15 system agents), **46 deliverable templates** and **10 connected stages**, from intake to learning.
-> 2. You say *"Start PMM OS."* It asks six short questions, plays back the plan, then works one deliverable at a time.
-> 3. Every claim has a source or is labeled an assumption. Nothing is invented.
-> 4. You approve every deliverable. Nothing is published without your yes.
+> 1. PMM OS is **48 AI agents**, **46 deliverable templates** and **10 connected stages** for product marketing, from intake to learning.
+> 2. Add it to Claude, open a new chat and say *"Start PMM OS."* The board opens beside the chat and Claude asks Start question 1 of 6.
+> 3. Every deliverable is one numbered task: the agent asks, Claude drafts, you review, Governance Check runs, you approve.
+> 4. Every claim has a source or is labeled an assumption. Nothing is invented, and nothing is published without your yes.
 > 5. Works in **Claude**, **Claude Code**, **Cursor** and **ChatGPT**. Free, public, MIT-licensed.
 
+## What Is PMM OS?
+
+PMM OS is **48 AI agents that write the deliverables of product marketing**: briefs, competitor profiles, ICPs, positioning, messaging houses, GTM plans, battlecards, launch plans, KPI frameworks, retrospectives. You make the decisions. The agents ask, draft, and wait for your approval at every step.
+
 **AI accelerates the work. Product marketers own the strategy.**
+
+**The problem it solves**
+
+1. PMMs rebuild the same frameworks from scratch: messaging, briefs, battlecards, GTM plans, launch assets.
+2. Research, positioning and enablement live in separate documents, so the story drifts between them.
+3. PMM OS asks before it writes, builds each deliverable on the ones you already approved, and keeps one board for the whole initiative.
+
+**Who it is for**
+
+| Role | What you get |
+|------|--------------|
+| **Head of Product Marketing** | One standard for every initiative: the same 10 stages, templates, review points and approval gates across the team. |
+| **Product Marketing Manager** | Every deliverable drafted for you to review, one question at a time, with a source for every claim and a board that shows where you are. |
+| **Sales, CS and leadership** | Field-ready battlecards, pitch narratives and launch comms built on approved positioning, plus short status updates from the board. |
+
+**What it outputs**
+
+| For | What comes out |
+|-----|----------------|
+| **You** | The deliverables on your path, as Claude docs and pages, each with a TL;DR, its sources and assumptions, and an approval table |
+| **Your team** | One board link: the task in hand, every deliverable with its link, open items with owners, workstreams and handovers |
+| **Google Docs, Notion or Confluence** | Published pages, in stage order, only after you approve the exact publish plan |
 
 ---
 
 ## Start Here
 
-Three steps. Everything after this section is there when you need it.
+Three steps. Everything below "Reference" is there when you need it; you do not have to read it first.
 
 ### 1. Pick where you work
 
-| Where you work | Your path | Setup | Steps |
-|----------------|-----------|-------|-------|
-| In the Claude app (web, desktop or phone) | **A · Claude** (recommended) | About 3 minutes | [Path A](#path-a--claude) |
-| In a code editor, with Claude Code | **B · Claude Code** | About 5 minutes | [Path B](#path-b--claude-code) |
-| In Cursor | **C · Cursor** | About 10 minutes | [Path C](#path-c--cursor) |
-| In ChatGPT | **D · ChatGPT** | About 10 minutes | [Path D](#path-d--chatgpt) |
+Pick one row and follow its steps.
+
+| Where you work | Pick this path | Setup | Go to |
+|----------------|----------------|-------|-------|
+| In the Claude app (web, desktop or phone), not in a code editor | **A · Claude** (recommended) | About 3 minutes | [Path A steps](#path-a--claude) |
+| In a folder, with Claude Code | **B · Claude Code** | About 5 minutes | [Path B steps](#path-b--claude-code) |
+| In Cursor | **C · Cursor** | About 10 minutes | [Path C steps](#path-c--cursor) |
+| In ChatGPT | **D · ChatGPT** | About 10 minutes | [Path D steps](#path-d--chatgpt) |
 
 Not sure? If you do not use a terminal, pick **A**. The questions, the deliverables and the approval rules are the same on every path.
+
+**On your phone.** Paths A and D also run in the Claude and ChatGPT apps for iOS and Android. Set it up once on a computer, then open it in the app. In Claude, the board opens on the phone too.
+
+![PMM OS on three paths: Start question 1 of 6 in a Claude Code terminal, the same question in a Claude chat after "Start PMM OS", and the PMM OS Board showing the same question](docs/images/pmm-os-paths.png)
+
+*PMM OS on three paths. The Claude Code terminal and the chat are illustrations, with the real Start question and its options. The board is a screenshot of a new board.*
 
 ### 2. Have these ready (all optional)
 
@@ -62,80 +106,367 @@ Not sure? If you do not use a terminal, pick **A**. The questions, the deliverab
 3. **Who approves the finished work**: names and roles
 4. **Where finished documents go**: Claude docs (default), Google Docs or Drive, Notion, or Confluence
 
-"I don't have that yet" is always a valid answer.
+"I don't have that yet" is always a valid answer. It becomes an open item, and the work goes on.
 
-### 3. Follow your path
+### 3. Follow the flow
 
-#### Path A · Claude
+1. **You say:** *"Start PMM OS."*
+2. **The board opens beside the chat**, on Task 0 · Start · Question 1 of 6: "What are you working on?"
+3. **Claude asks six Start questions**, one at a time, then plays back the plan. Nothing is written before your yes.
+4. **Every deliverable on your path becomes a numbered task.** Its agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check runs, you approve.
+5. **The Publisher publishes** approved deliverables to your destination, after your yes, and the board updates.
 
-For PMMs who do not use a terminal. Claude leads, one question at a time, with choices to tap.
+![The PMM OS user workflow: say Start PMM OS, the board opens, six Start questions, accept the playback, tasks numbered; then for each task the agent asks, Claude drafts, the Independent Reviewer critiques, you review, Governance Check, you approve, the Publisher publishes, the board updates, next task. Branches: reply later for an open item, workstreams across chats, open items decided before Launch, learning feeds the next cycle](docs/images/user-workflow.svg)
 
-**Set it up once**
+<details>
+<summary><b>How the paths compare</b> (click to expand)</summary>
 
-1. In Claude, open **Plugins** (left sidebar, or under Settings or Customize, depending on your app)
-2. Choose **Add**, then **Add marketplace**, then **Add from a repository**
-3. Paste `hernancrist/PMM-OS` and choose **Sync**. If **PMM OS** shows an **Add** button, click it
-4. Optional: turn on the Google Drive, Notion or Atlassian (Confluence) connector to publish there
+| | **A · Claude** | **B · Claude Code** | **C · Cursor** | **D · ChatGPT** |
+|---|---|---|---|---|
+| **Setup** | The PMM OS plugin, added to your own Claude account (or a Claude Project with the files in `claude-ai/`) | The `pmm-os` plugin from this repo's marketplace | The `.claude`, `.cursor`, `templates` and `docs` folders in your project folder | A ChatGPT Project with the instructions and the 10-file pack in `chatgpt/pack/` |
+| **How you start** | "Start PMM OS" | `/pmm-os:guide` | "Read `.claude/agents/pmm-orchestrator.md` and start PMM OS" | "Start PMM OS" |
+| **How you answer** | Choices to tap | Numbered options | Numbered options | Numbered options |
+| **Agents** | All 48, one at a time, from the plugin | All 48 as subagents | `.cursor/agents/` and `.cursor/rules/` | One role at a time, from the pack |
+| **Deliverables** | Claude docs and pages | Markdown files in `initiatives/<initiative>/` | Markdown files in `initiatives/<initiative>/` | Files in the chat or canvas |
+| **The board** | A live page beside the chat | `/pmm-os:board`, as text | `board`, as text | `board`, as text |
+| **Publishing** | Google Drive, Notion or Atlassian connector (after your yes) | The same connectors, after your yes | The same, after your yes | The connectors your workspace has, after your yes |
+
+More: [Platform compatibility](docs/guides/platform-compatibility.md).
+
+</details>
+
+---
+
+## Quick Start
+
+The steps for the path you picked in [Start Here](#start-here).
+
+### Path A · Claude
+
+For PMMs who do not use a terminal. Claude is the PMM OS agent: it leads, asks one question at a time with choices to tap, makes each deliverable in its real form, and publishes after your yes.
+
+**Set it up once (about 3 minutes)**
+
+1. In Claude (claude.ai or the desktop app), open **Plugins**. It is in the left sidebar, or under Settings or Customize, depending on your app.
+2. Choose **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Paste `hernancrist/PMM-OS` and choose **Sync**. Claude pulls PMM OS in from GitHub.
+4. If **PMM OS** shows an **Add** button in the list, click it.
+5. Optional: in **Connectors**, turn on Google Drive, Notion or Atlassian (Confluence) to publish there. You can skip this: Claude checks your connections and walks you through the ones a step needs.
+
+Or download this repo (**Code → Download ZIP**) and choose **Add**, then **Upload plugin**, with the ZIP.
 
 **Run an initiative**
 
-1. Start a chat and say: *"Start PMM OS."*
-2. Answer the six Start questions, then accept the playback
-3. Each deliverable arrives as a Claude doc or page, with a source for every claim
-4. Approve it, and Claude offers the next step and the publish plan
+1. Open a **new chat** and say: *"Start PMM OS."*
+2. Answer the six Start questions. Tap a choice, or type your own words.
+3. Accept the playback: the stage path, the deliverables and who approves.
+4. For each task, the agent asks its questions, Claude drafts, and you approve. Claude offers the next task as a question you answer with one tap.
+5. Say yes to the publish plan when you want a deliverable published.
 
-No plugins? Set up a **Claude Project** with the instructions and starter files instead: [claude-ai/README.md](claude-ai/README.md).
+**What you see next:** the PMM OS Board opens beside the chat on **Task 0 · Start · PMM Orchestrator · Question 1 of 6**, *"What are you working on?"*, with four choices (Launch a New B2B SaaS Product, Reposition Against a New Competitor, Improve Sales Enablement, Something else) and "I don't know yet". The same question is in the chat, with the choices to tap.
 
-#### Path B · Claude Code
+**What each deliverable is made as**
 
-1. Open Claude Code in the folder where you want your initiatives to live
+| Deliverable | Made as |
+|-------------|---------|
+| Messaging House, Competitive Battlecards | A Claude page (artifact), plus a Claude doc |
+| Differentiation Matrix, Execution Timeline | A table in a Claude doc |
+| Buyer Journey | A diagram in a Claude doc |
+| Every other deliverable | A Claude doc |
+| The PMM OS Board | A Claude page (artifact) that Claude keeps up to date |
+
+The agent offers the page form where it fits; you choose. Rules: [Document format](docs/reference/document-format.md).
+
+**Without plugins: a Claude Project (about 10 minutes).** Download the repo (**Code → Download ZIP**), show hidden folders (**Cmd+Shift+.** in Finder on a Mac), create a Project, paste everything below the line in [`claude-ai/project-instructions.md`](claude-ai/project-instructions.md) into its **Instructions**, upload the starter files listed in [`claude-ai/README.md`](claude-ai/README.md), and say *"Start PMM OS."* Full steps: [PMM OS in Claude](claude-ai/README.md).
+
+### Path B · Claude Code
+
+1. Open Claude Code in the folder where you want your initiatives to live.
 2. Add the marketplace:
+
    ```
    /plugin marketplace add hernancrist/PMM-OS
    ```
+
 3. Install the plugin:
+
    ```
    /plugin install pmm-os@pmm-os
    ```
+
 4. Start guided mode:
+
    ```
    /pmm-os:guide
    ```
 
-All 48 agents run as subagents. Deliverables are saved in `initiatives/<initiative>/`.
+**What you see next:** the PMM Orchestrator opens with `Task 0 · Start · question 1 of 6`, asks "What are you working on?" with numbered options, and shows your connectors in one line. Reply with a number.
 
-#### Path C · Cursor
+All 48 agents run as subagents, and all 36 commands are `/pmm-os:<command>`. Deliverables are saved in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml` tracking where you are.
 
-1. Download PMM OS: **Code → Download ZIP** on this page, then unzip it
-2. Copy the `.claude`, `.cursor`, `templates` and `docs` folders into your project folder
-3. Open the folder in Cursor. The rule in [`.cursor/rules/pmm-os.mdc`](.cursor/rules/pmm-os.mdc) loads PMM OS automatically
+### Path C · Cursor
+
+1. Download PMM OS: **Code → Download ZIP** on this page, then unzip it.
+2. Copy the `.claude`, `.cursor`, `templates` and `docs` folders into your project folder.
+3. Open the folder in Cursor. The rule in [`.cursor/rules/pmm-os.mdc`](.cursor/rules/pmm-os.mdc) loads PMM OS automatically.
 4. In the chat, say: *"Read `.claude/agents/pmm-orchestrator.md` and start PMM OS."*
 
-#### Path D · ChatGPT
+**What you see next:** Start question 1 of 6, "What are you working on?", with numbered options. Every agent also has a Cursor adapter in `.cursor/agents/`.
 
-1. Download PMM OS (**Code → Download ZIP**), unzip it, and open the `chatgpt` folder
-2. Create a **Project** in ChatGPT (for example "PMM OS")
-3. Copy everything below the line in [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) into the project's **Instructions**
-4. Upload the files in `chatgpt/pack/`
-5. Start a chat and say: *"Start PMM OS."*
+### Path D · ChatGPT
 
-Team setup with one shared custom GPT: [chatgpt/README.md](chatgpt/README.md).
+1. Download PMM OS (**Code → Download ZIP**), unzip it, and open the `chatgpt` folder.
+2. Create a **Project** in ChatGPT (for example "PMM OS").
+3. Copy everything below the line in [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) into the project's **Instructions**.
+4. Upload the 10 files in [`chatgpt/pack/`](chatgpt/pack/).
+5. Start a chat in the project and say: *"Start PMM OS."*
 
-**Check it works.** On any path, the first reply after "Start PMM OS" asks Start question 1 of 6, with choices. If it does not, re-check the Instructions step. Full guide: [docs/setup/installation.md](docs/setup/installation.md).
+**What you see next:** Start question 1 of 6, "What are you working on?", with numbered choices. Reply with a number, or `board` for the board as text. A team can also share one custom GPT: [PMM OS in ChatGPT](chatgpt/README.md).
+
+**Check it works, on any path.** The first reply after "Start PMM OS" asks Start question 1 of 6, with choices, and shows the connectors in one line. If it does not, re-check the Instructions step for your platform. Full guide: [Installation](docs/setup/installation.md).
+
+---
+
+## Reference
+
+Everything from here down explains how PMM OS works. Read a section when you need it.
+
+**In this reference:** [How you work with it](#how-you-work-with-it) · [Key terms](#key-terms) · [Tasks](#tasks) · [The problem](#the-problem) · [The solution](#the-solution) · [How it works](#how-it-works) · [The lifecycle](#the-pmm-lifecycle) · [Agents](#agents) · [Capabilities](#capabilities) · [The board](#the-pmm-os-board) · [Guided mode](#guided-mode) · [Differentiator](#the-differentiator) · [Multi-workstream](#multi-workstream) · [Always on](#what-it-always-does) · [Publishing](#publishing-destinations) · [Commands](#commands) · [Impact](#designed-for-impact) · [FAQ](#faq-and-troubleshooting) · [Repo map](#repo-map) · [Vision](#the-vision)
+
+---
+
+## How You Work With It
+
+In Claude Code you drive PMM OS with 36 commands, all named `/pmm-os:<command>`. In Claude, Cursor and ChatGPT you ask for the same work in plain words ("start positioning", "publish the messaging house"), or use a short reply.
+
+### What stays with you
+
+The agents research, draft and check; **you make the decisions**: the strategic choices, every factual claim, every approval and what is published. Every deliverable waits for your yes.
+
+### It asks before it writes
+
+PMM OS does not produce every deliverable it can. It asks guided questions, one at a time, each with its place ("Question 2 of 6"), short numbered options, the recommended one marked, and "I don't know yet".
+
+**At the start of an initiative: Task 0, six questions**
+
+| # | The agent asks | Your choices | What it decides |
+|---|----------------|--------------|-----------------|
+| 1 | **What are you working on?** | Launch a New B2B SaaS Product (Scenario A, recommended) · Reposition Against a New Competitor (Scenario B) · Improve Sales Enablement (Scenario C) · Something else | The scenario and its recommended stage path |
+| 2 | **In one or two sentences: what is the product, who is it for, and why now?** | Your own words | The context every agent reads |
+| 3 | **What do you already have?** | Product docs, research, win/loss notes, analytics, current messaging, brand guidelines. Share everything, or say "that is all" | The sources, and what is not provided |
+| 4 | **Who approves the finished work?** | Names and roles | The approvers, per stage |
+| 5 | **Where should finished documents go?** | Claude docs (default, no setup) · Google Docs/Drive · Notion · Confluence | The publishing destination |
+| 6 | **Playback.** Here is what I understood: the stage path, the deliverables and the workstreams. Accept or change it. | Accept the playback (recommended) · Change it | Your path and your numbered tasks. Nothing is written before your yes |
+
+Each step is skipped when a source already answers it. Rules: [`.claude/skills/guided-questions.md`](.claude/skills/guided-questions.md) and [`.claude/skills/guided-workflow.md`](.claude/skills/guided-workflow.md).
+
+**Before every deliverable: the questions keep coming.** The agent says how many questions it has (at most 5), asks the decisions that deliverable needs, drafts, and asks a second round after the draft when it needs one. You never have to say "ask me questions".
+
+**Every turn opens with where you are:**
+
+```
+[Initiative] · Task 17 of 46 · Messaging House · Messaging Architect · question 2 of 3
+Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
+```
+
+*The shape of the status line, from the guided workflow playbook. The numbers are an illustration.*
+
+### Short replies
+
+They work on every path, on a phone too.
+
+| Reply | What happens |
+|-------|--------------|
+| `board` | The whole board: Start and the 10 stages, each with its tasks and status |
+| `task <n>` | One task: its deliverable, agent, steps, questions and answers (`task 0` is Start) |
+| `stage <nn>` | One stage and its tasks |
+| `docs` | Every document under its stage, with its status and link |
+| `next` | Do the next recommended step |
+| `later` | Defer the current item; it becomes an open item with an owner |
+| `approve` | Approve the deliverable just shown |
+| `connectors` | What is connected, and what happens without each |
+| `settings` | Where documents go, approvers, stage path, workstreams |
+| `status of <workstream>` | One workstream's line, checked |
+| `recommended`, or a number | Answer the open question |
+
+### Connectors and settings
+
+Claude checks what it is really connected to, says what happens without each connector, and never blocks on one.
+
+| Connector | Used for | Without it |
+|-----------|----------|------------|
+| Claude docs and artifacts | Writing deliverables as docs and pages (default) | Available in Claude; elsewhere deliverables are files |
+| Google Docs / Drive | Reading sources; publishing approved docs | You share files by upload; the Publisher gives a file to import |
+| Notion | Reading sources; publishing approved docs | The Publisher gives Markdown to paste |
+| Confluence | Reading sources; publishing approved docs | The Publisher gives each page to paste |
+| Web search | Market and competitor research with sources | The agent works only from the sources you provide, and says so |
+
+Settings (`settings`): publishing destination and location, approvers, stage path, workstreams and owners, phone view. Approval before publishing is not a setting: it is always on. Setup: [Connectors](docs/setup/connectors.md).
+
+---
+
+## Key Terms
+
+Plain-language definitions of the terms on this page.
+
+| Term | What it means |
+|------|---------------|
+| **Initiative** | One piece of product marketing work: a launch, a repositioning, an enablement refresh. Each gets its own board and folder. |
+| **Stage** | One of the 10 connected steps, from 01 Intake & Alignment to 10 Learn & Refresh. |
+| **Layer** | A group of stages: Intelligence (01–03), Strategy (04–06), Activation (07–08), Optimization (09–10). |
+| **Start** | Task 0: six short questions and a playback, before Stage 01. |
+| **Scenario** | Your starting point: A launch, B reposition, C enablement, or D something else. It sets the recommended stage path. |
+| **Path** | The stages on your initiative, in order, as you accepted them at the playback. |
+| **Task** | One deliverable on your path, numbered in path order. Task 0 is Start. |
+| **Deliverable** | A document or page PMM OS writes from one of the 46 templates, such as the Messaging House. |
+| **Template** | The skeleton of a deliverable, in `templates/<stage-folder>/`, with bracketed placeholders only. |
+| **Agent** | An AI role with one job (for example the Messaging Architect). Each is a file in `.claude/agents/`. |
+| **Owner agent** | The agent that writes a deliverable. Contributors add their part. |
+| **PMM Orchestrator** | The agent that runs guided mode: assesses the initiative, finds what is missing and recommends the next action. |
+| **Independent Reviewer** | The agent that gives each draft a fresh-eyes critique before you review it. |
+| **Governance Check** | The final gate: claims sourced or labeled assumptions, consistent with approved positioning, approvals in place, final state only. |
+| **Publisher** | The agent that publishes approved deliverables to your destination, after your yes. |
+| **Playback** | Claude saying back what it understood and what it will make. You accept or change it. |
+| **Open item** | Something missing: a TBD, an assumption, a risk or a decision still needed, with an owner and a stage to revisit by. |
+| **Named TBD** | A gap written inline: what is missing and who provides it. It never blocks the deliverable. |
+| **Source or assumption** | Every factual claim cites a source (S1, S2 …) or is labeled an assumption, in the deliverable's Sources and Assumptions table. |
+| **Workstream** | A named part of the initiative owned by one chat or one person, with its handover on the board. |
+| **Handover** | The note a new chat or person starts from: goal, stages, inputs, rules, steps, decisions. |
+| **The PMM OS Board** | The live page beside your Claude chat that shows the whole initiative. |
+| **Connector** | The link that lets Claude read and write Google Drive, Notion or Confluence. |
+| **Plugin** | The package that adds PMM OS to Claude and Claude Code, with its `/pmm-os:` commands. |
+| **progress.yaml** | The file that records where you are, in Claude Code and Cursor. In Claude the board holds the same fields. |
+| **ICP** | Ideal Customer Profile: the segments to target first, and why. |
+| **Messaging House** | The core message, its pillars and proof points, on one page. |
+| **Battlecard** | A field-ready page for one competitor: why we win, landmines, objection responses, proof points. |
+| **Launch tiering** | Sizing a launch (for example tier 1, 2 or 3) so the effort matches the market moment. |
+
+---
+
+## Tasks
+
+PMM OS is task based. Every deliverable is one task, and every task runs the same steps.
+
+### What a task is
+
+1. **Task 0 is Start**: the six questions and the playback.
+2. **Then one task per deliverable on your path**, numbered in path order: the deliverables of each stage on the path, in the order of the stage table.
+3. **The numbers are fixed** when you accept the playback, and the same numbers are used in the chat, on the board and in `task <n>`.
+4. **A stage that appears twice on a path** keeps its deliverables at its last visit. The first visit is the audit.
+5. **Only deliverables in the accepted playback are counted.** One deliverable is in progress per workstream.
+
+**The scenario paths**
+
+| Scenario | Recommended path | Tasks |
+|----------|------------------|-------|
+| **A. Launch a New B2B SaaS Product** | 01 → 02 + 03 → 04 → 05 → 06 → 07 + 08 → 09 → 10 (the full path) | T1 Initiative Brief to T46 Messaging Refresh Recommendations |
+| **B. Reposition Against a New Competitor** | 02 → 04 → 07 | T1–T6 Market Intelligence · T7–T11 Positioning & Messaging · T12–T15 Sales Enablement |
+| **C. Improve Sales Enablement** | 07 → 03 → 04 → 07 (audit, personas, persona-specific messaging, battlecards) | T1–T4 Audience & ICP · T5–T9 Positioning & Messaging · T10–T13 Sales Enablement (kept at the last visit) |
+| **D. Something else** | The Orchestrator recommends a path after Start question 2 | Numbered when you accept the playback |
+
+Every path is a recommendation. You can add, skip or reorder stages; a skipped stage records why.
+
+### The steps every task runs
+
+![The six steps of a task: 1 Your answers, 2 Draft, 3 Your review (after the Independent Reviewer), 4 Governance Check, 5 Approved, 6 Published, with the status and board mark of each, and deferred and skipped off the main line](docs/images/task-steps.svg)
+
+| Step | What happens | Who |
+|------|--------------|-----|
+| **1. Your answers** | The owner agent asks up to 5 questions, one at a time. `later` turns a gap into an open item | The owner agent, you |
+| **2. Draft** | Claude writes from your sources and the approved deliverables it builds on. Every claim sourced or labeled an assumption; gaps are named TBDs. The Independent Reviewer then reads it cold | Claude, the Independent Reviewer |
+| **3. Your review** | You approve it, or ask for changes and it goes back to the draft | You |
+| **4. Governance Check** | Claims, sources, approvals and brand rules, before approval. Pass, or a fix list | Governance Check |
+| **5. Approved** | You, or the approver you named, say yes | You |
+| **Then: Published** | The Publisher sends it to your destination after your yes on the exact plan, and the link lands on the board | The Publisher |
+
+### Statuses and board badges
+
+Every badge has a sign and a word, so it never depends on colour.
+
+| Status | Board badge | Mark | Meaning |
+|--------|-------------|------|---------|
+| `not_started` | Not started | ○ | Nothing asked or written yet |
+| `in_progress` | In progress | ● | Its agent is asking its questions (step 1), or Claude is drafting it (step 2) |
+| `in_review` | In review | ◐ | The draft waits for your review (step 3), or the Governance Check (step 4) |
+| `approved` | Approved | ✓ | You approved it. Set only by you or a named approver |
+| `published` | Published | ✓ | Approved, and sent by the Publisher; the board shows a badge per destination |
+| `deferred` | Deferred | – | Waiting on missing information, as an open item |
+| `skipped` | Skipped | – | Off your path, or not requested, with the reason |
+
+The task that follows the one in hand is marked **→ Next**. A stage is complete when every task in it is approved, published or skipped; "complete with open items" when the rest are deferred.
+
+### Open items and TBDs
+
+Missing information never blocks progress.
+
+1. **Reply `later`** on any question, deliverable or criterion. The agent asks one short question: what is missing, who can provide it, and by which stage to revisit.
+2. **The deliverable still gets written**, with the gap marked inline as a named TBD: `**Win rate vs [Competitor]:** TBD (Sales Ops provides)`.
+3. **Each gap becomes an open item** (a TBD, an assumption, a risk or a decision), with an owner (or `TBD`) and a stage to revisit by. It shows above the stage list on the board.
+4. **When you reach its stage**, Claude offers to resolve it first. An offer, never forced.
+5. **Before 08 Launch & Activation**, you decide each open item: resolve it now, or carry it forward as an accepted risk, with who accepted it.
+
+The hard stops stay: nothing is published without your approval, Governance Check runs before publishing, and no fact, number, customer or result is invented.
+
+### Every task, in path order
+
+The 46 tasks of the full path (Scenario A). Each deliverable links to its template; each owner links to its agent.
 
 <details>
-<summary><b>How the paths compare</b></summary>
+<summary><b>All 46 tasks: stage, deliverable, owner, contributors, what it is, made as, informs</b> (click to expand)</summary>
 
-| | Claude | Claude Code | Cursor | ChatGPT |
-|---|---|---|---|---|
-| **How you ask** | Plain language, choices to tap | `/pmm-os:<command>` | Ask by role or purpose | Plain language, numbered choices |
-| **Agents** | One agent at a time | All 48 as subagents | `.cursor/agents/` and `.cursor/rules/` | One role at a time, from the pack |
-| **Deliverables** | Claude docs and pages | Markdown files in your folder | Markdown files in your folder | Files in the chat or canvas |
-| **The board** | A live page | `/pmm-os:board` | On request | Text, on request |
+| Task | Stage | Deliverable | Owner agent | Contributors | What it is | Made as | Informs |
+|-----:|-------|-------------|-------------|--------------|------------|---------|---------|
+| T1 | 01 Intake & Alignment | [Initiative Brief](templates/01-intake-alignment/initiative-brief.md) | [Product Context Analyst](.claude/agents/product-context-analyst.md) | PMM Orchestrator, Stakeholder Alignment Lead | What this initiative is and the market moment it aims at, for the PMM and stakeholders. | Claude doc | Objectives & Success Criteria, Stakeholder Map, Context Gap Assessment, Market Landscape, Competitor Profiles, Discovery Plan, Customer Insight Synthesis, ICP Definition |
+| T2 | 01 Intake & Alignment | [Objectives & Success Criteria](templates/01-intake-alignment/objectives-success-criteria.md) | [Stakeholder Alignment Lead](.claude/agents/stakeholder-alignment-lead.md) | PMM Orchestrator | The business and PMM objectives this initiative commits to and how success is judged. | Claude doc | Context Gap Assessment, ICP Definition, GTM Plan, Launch Tiering, KPI Framework |
+| T3 | 01 Intake & Alignment | [Stakeholder Map](templates/01-intake-alignment/stakeholder-map.md) | [Stakeholder Alignment Lead](.claude/agents/stakeholder-alignment-lead.md) | — | Who has a stake in this initiative, what each needs, and who approves what. | Claude doc | Context Gap Assessment |
+| T4 | 01 Intake & Alignment | [Context Gap Assessment](templates/01-intake-alignment/context-gap-assessment.md) | [PMM Orchestrator](.claude/agents/pmm-orchestrator.md) | Product Context Analyst | What context we already have, what is missing, and what that means for each stage. | Claude doc | Market Landscape, Competitor Profiles, Discovery Plan, Customer Insight Synthesis, Trend Brief, ICP Definition |
+| T5 | 02 Market Intelligence | [Market Landscape](templates/02-market-intelligence/market-landscape.md) | [Market Research Analyst](.claude/agents/market-research-analyst.md) | — | The market we compete in, its size and structure, and what it means for us. | Claude doc | Competitor Profiles, Trend Brief, ICP Definition, Positioning Statement |
+| T6 | 02 Market Intelligence | [Competitor Profiles](templates/02-market-intelligence/competitor-profiles.md) | [Competitive Intelligence Analyst](.claude/agents/competitive-intelligence-analyst.md) | — | Who we compete with, including the status quo, and how each one plays. | Claude doc | Positioning Statement, Differentiation Matrix, Packaging Options, Pricing Rationale, Competitive Battlecards |
+| T7 | 02 Market Intelligence | [Discovery Plan](templates/02-market-intelligence/discovery-plan.md) | [Discovery Researcher](.claude/agents/discovery-researcher.md) | Customer Insights Agent | What we need to learn from customers and prospects, from whom, and how. | Claude doc | Interview Guide, Customer Insight Synthesis |
+| T8 | 02 Market Intelligence | [Interview Guide](templates/02-market-intelligence/interview-guide.md) | [Discovery Researcher](.claude/agents/discovery-researcher.md) | — | The conversation guide researchers use with customers and prospects, and who it is for. | Claude doc | Customer Insight Synthesis |
+| T9 | 02 Market Intelligence | [Customer Insight Synthesis](templates/02-market-intelligence/customer-insight-synthesis.md) | [Customer Insights Agent](.claude/agents/customer-insights-agent.md) | Discovery Researcher | What customers and prospects told us: their jobs, pains, triggers and words. | Claude doc | ICP Definition, Persona Profiles, Buyer Journey, Positioning Statement, Value Proposition Framework, Value Metric Analysis, Objection Handling Guide |
+| T10 | 02 Market Intelligence | [Trend Brief](templates/02-market-intelligence/trend-brief.md) | [Market Research Analyst](.claude/agents/market-research-analyst.md) | — | The trends shaping this market and what they mean for our strategy. | Claude doc | Positioning Statement |
+| T11 | 03 Audience & ICP | [ICP Definition](templates/03-audience-icp/icp-definition.md) | [ICP Strategist](.claude/agents/icp-strategist.md) | — | The companies we should target first and the ones we should not. | Claude doc | Persona Profiles, Buying Committee Map, Positioning Statement, Value Metric Analysis, GTM Plan |
+| T12 | 03 Audience & ICP | [Persona Profiles](templates/03-audience-icp/persona-profiles.md) | [Persona Researcher](.claude/agents/persona-researcher.md) | Customer Insights Agent | The people we sell to and serve, what they need, and how they decide. | Claude doc | Buying Committee Map, Buyer Journey, Value Proposition Framework, Audience-Specific Narratives, Packaging Options, Channel Strategy, Social Media Plan, Discovery Questions |
+| T13 | 03 Audience & ICP | [Buying Committee Map](templates/03-audience-icp/buying-committee-map.md) | [ICP Strategist](.claude/agents/icp-strategist.md) | Persona Researcher | Who takes part in the buying decision, what each person needs, and where deals stall. | Claude doc | Buyer Journey, Audience-Specific Narratives, Discovery Questions |
+| T14 | 03 Audience & ICP | [Buyer Journey](templates/03-audience-icp/buyer-journey.md) | [Buyer Journey Designer](.claude/agents/buyer-journey-designer.md) | Persona Researcher | How buyers move from problem to purchase to advocacy, and what they need at each step. | Claude doc (diagram) | Audience-Specific Narratives, Channel Strategy, Discovery Questions |
+| T15 | 04 Positioning & Messaging | [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Competitive Intelligence Analyst, Customer Insights Agent | The market position we will own and why the right customers will care. | Claude doc | Value Proposition Framework, Differentiation Matrix, Messaging House, Pricing Rationale, GTM Plan, Competitive Battlecards, External Announcement Draft |
+| T16 | 04 Positioning & Messaging | [Value Proposition Framework](templates/04-positioning-messaging/value-proposition-framework.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Messaging Architect, Customer Insights Agent | The value we deliver to each priority persona, and the proof behind it. | Claude doc | Messaging House, Value Metric Analysis, Pitch Narrative, Discovery Questions |
+| T17 | 04 Positioning & Messaging | [Messaging House](templates/04-positioning-messaging/messaging-house.md) | [Messaging Architect](.claude/agents/messaging-architect.md) | Competitive Intelligence Analyst, Customer Insights Agent | The single story we tell, the pillars that hold it up, and the proof behind each. | Claude page (artifact) + doc | Audience-Specific Narratives, GTM Plan, Campaign Framework, Campaign Brief, Social Media Plan, Pitch Narrative, Internal Comms, External Announcement Draft, Experiment Plan, Messaging Refresh Recommendations |
+| T18 | 04 Positioning & Messaging | [Differentiation Matrix](templates/04-positioning-messaging/differentiation-matrix.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Competitive Intelligence Analyst | Where we are different, better, at parity or behind, on the criteria buyers use. | Claude doc (table) | Messaging House, Competitive Battlecards |
+| T19 | 04 Positioning & Messaging | [Audience-Specific Narratives](templates/04-positioning-messaging/audience-specific-narratives.md) | [Messaging Architect](.claude/agents/messaging-architect.md) | Competitive Intelligence Analyst, Customer Insights Agent | How the core story is told to each priority audience. | Claude doc | Campaign Framework, Pitch Narrative |
+| T20 | 05 Pricing & Packaging | [Value Metric Analysis](templates/05-pricing-packaging/value-metric-analysis.md) | [Value Modeling Agent](.claude/agents/value-modeling-agent.md) | Pricing Strategist | The unit of value we should charge for and the evidence behind it. | Claude doc | Packaging Options, Pricing Rationale |
+| T21 | 05 Pricing & Packaging | [Packaging Options](templates/05-pricing-packaging/packaging-options.md) | [Packaging Analyst](.claude/agents/packaging-analyst.md) | — | The ways we could package the offering and the option we recommend. | Claude doc | Pricing Rationale, Offer Architecture |
+| T22 | 05 Pricing & Packaging | [Pricing Rationale](templates/05-pricing-packaging/pricing-rationale.md) | [Pricing Strategist](.claude/agents/pricing-strategist.md) | Value Modeling Agent | The prices we propose and the reasoning a finance or sales leader needs. | Claude doc | Offer Architecture, Competitive Battlecards, Objection Handling Guide |
+| T23 | 05 Pricing & Packaging | [Offer Architecture](templates/05-pricing-packaging/offer-architecture.md) | [Pricing Strategist](.claude/agents/pricing-strategist.md) | Packaging Analyst | Every offer a customer can buy, how they fit together, and how customers move between them. | Claude doc | GTM Plan, Objection Handling Guide |
+| T24 | 06 GTM Strategy | [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) | [GTM Strategist](.claude/agents/gtm-strategist.md) | Channel Planner, Campaign Architect | How we will take this offering to market: who, through which motion, with which plays. | Claude doc | Channel Strategy, Campaign Framework, Launch Tiering, Pitch Narrative, Launch Readiness Checklist, Execution Timeline, KPI Framework |
+| T25 | 06 GTM Strategy | [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md) | [Channel Planner](.claude/agents/channel-planner.md) | — | The channels we will use to reach the ICP and the job each channel does. | Claude doc | Campaign Framework, Campaign Brief, Social Media Plan, KPI Framework |
+| T26 | 06 GTM Strategy | [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md) | [Campaign Architect](.claude/agents/campaign-architect.md) | — | The campaign that brings the message to market: the idea, the phases and the assets. | Claude doc | Campaign Brief, Social Media Plan, Execution Timeline, Experiment Plan |
+| T27 | 06 GTM Strategy | [Launch Tiering](templates/06-gtm-strategy/launch-tiering.md) | [GTM Strategist](.claude/agents/gtm-strategist.md) | — | How big this launch is and what that tier commits us to. | Claude doc | Campaign Brief, Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, KPI Framework |
+| T28 | 06 GTM Strategy | [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md) | [Campaign Manager](.claude/agents/campaign-manager.md) | Campaign Architect | The single campaign this brief runs, its goal, its audience and its go-live. | Claude doc | Execution Timeline, Content Calendar, Campaign Tracker |
+| T29 | 06 GTM Strategy | [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | Campaign Manager | How social media carries the message: which channels, for whom, and how we know it works. | Claude doc | Content Calendar |
+| T30 | 07 Sales Enablement | [Competitive Battlecards](templates/07-sales-enablement/competitive-battlecards.md) | [Battlecard Writer](.claude/agents/battlecard-writer.md) | Competitive Intelligence Analyst | How sellers win against each priority competitor, on one card each. | Claude page (artifact) + doc | Objection Handling Guide, Launch Readiness Checklist, Win/Loss Synthesis |
+| T31 | 07 Sales Enablement | [Pitch Narrative](templates/07-sales-enablement/pitch-narrative.md) | [Pitch Narrative Designer](.claude/agents/pitch-narrative-designer.md) | — | The story sellers tell in a first meeting, beat by beat. | Claude doc | Launch Readiness Checklist, Internal Comms |
+| T32 | 07 Sales Enablement | [Objection Handling Guide](templates/07-sales-enablement/objection-handling-guide.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | Battlecard Writer | The objections sellers hear most and how to answer each one. | Claude doc | Launch Readiness Checklist, Win/Loss Synthesis |
+| T33 | 07 Sales Enablement | [Discovery Questions](templates/07-sales-enablement/discovery-questions.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | — | The questions sellers ask to qualify a deal and uncover real need. | Claude doc | Launch Readiness Checklist |
+| T34 | 08 Launch & Activation | [Launch Readiness Checklist](templates/08-launch-activation/launch-readiness-checklist.md) | [Readiness Assessor](.claude/agents/readiness-assessor.md) | Launch Manager | Whether every team is ready to launch, and what still blocks a go decision. | Claude doc | Execution Timeline, Launch Retrospective |
+| T35 | 08 Launch & Activation | [Execution Timeline](templates/08-launch-activation/execution-timeline.md) | [Launch Manager](.claude/agents/launch-manager.md) | — | What happens when, who owns it, and which review gates must pass. | Claude doc (table) | Internal Comms, External Announcement Draft, Content Calendar, Results Readout, Launch Retrospective |
+| T36 | 08 Launch & Activation | [Internal Comms](templates/08-launch-activation/internal-comms.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | What each internal team needs to know about the launch, and when they hear it. | Claude doc | Launch Retrospective |
+| T37 | 08 Launch & Activation | [External Announcement Draft](templates/08-launch-activation/external-announcement-draft.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | The public announcement: what we are saying, to whom, and in which channels. | Claude doc | Launch Retrospective |
+| T38 | 08 Launch & Activation | [Content Calendar](templates/08-launch-activation/content-calendar.md) | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | Campaign Manager | What goes out when, on which channel, and who owns each piece. | Claude doc | Campaign Tracker |
+| T39 | 09 Measure & Optimize | [KPI Framework](templates/09-measure-optimize/kpi-framework.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The KPIs that show whether this initiative is working, and how each is measured. | Claude doc | Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
+| T40 | 09 Measure & Optimize | [Performance Dashboard Spec](templates/09-measure-optimize/performance-dashboard-spec.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The dashboard that tracks this initiative: who uses it, what it shows, where the data comes from. | Claude doc | Results Readout |
+| T41 | 09 Measure & Optimize | [Experiment Plan](templates/09-measure-optimize/experiment-plan.md) | [Experimentation Lead](.claude/agents/experimentation-lead.md) | — | The tests we will run to improve results, and how we will decide what to keep. | Claude doc | Results Readout |
+| T42 | 09 Measure & Optimize | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | [Campaign Tracker](.claude/agents/campaign-tracker.md) | Campaign Manager, Social Media Marketing Manager | The single live view of every campaign: status, owner, dates, budget and results from real data. | Claude doc | Results Readout |
+| T43 | 09 Measure & Optimize | [Results Readout](templates/09-measure-optimize/results-readout.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent, Experimentation Lead | What this initiative achieved against its targets, and what we should do next. | Claude doc | Launch Retrospective, Win/Loss Synthesis, Messaging Refresh Recommendations |
+| T44 | 10 Learn & Refresh | [Launch Retrospective](templates/10-learn-refresh/launch-retrospective.md) | [Retrospective Facilitator](.claude/agents/retrospective-facilitator.md) | — | What we learned from this launch and what we will change next time. | Claude doc | Messaging Refresh Recommendations, Initiative Brief |
+| T45 | 10 Learn & Refresh | [Win/Loss Synthesis](templates/10-learn-refresh/win-loss-synthesis.md) | [Win/Loss Analyst](.claude/agents/win-loss-analyst.md) | — | Why we win, why we lose, and what the patterns tell us. | Claude doc | Messaging Refresh Recommendations, Initiative Brief, Discovery Plan, Customer Insight Synthesis |
+| T46 | 10 Learn & Refresh | [Messaging Refresh Recommendations](templates/10-learn-refresh/messaging-refresh-recommendations.md) | [Knowledge Curator](.claude/agents/knowledge-curator.md) | Win/Loss Analyst | What to keep, change or retire in our messaging, based on market feedback. | Claude doc | Initiative Brief |
 
-More: [docs/guides/platform-compatibility.md](docs/guides/platform-compatibility.md).
 
 </details>
+
+All templates by stage: [templates/README.md](templates/README.md). Every template follows the [document format](docs/reference/document-format.md): Title, Subtitle, the header table, TL;DR, Description, Next Action, its own sections, Open Items, Sources and Assumptions, and Approval.
 
 ---
 
@@ -195,7 +526,38 @@ Every output informs the next decision. Every insight strengthens the system.
 |:--------:|:-:|:------------:|:-:|:---------------:|
 | A draft positioning statement | | You edit and approve | | A launch messaging brief |
 
-**AI accelerates the work. Product marketers own the strategy.**
+```mermaid
+sequenceDiagram
+    participant PMM as You (PMM)
+    participant Orc as PMM Orchestrator
+    participant Agent as Owner agent
+    participant Rev as Independent Reviewer
+    participant Gov as Governance Check
+    participant Pub as Publisher
+    participant Board as PMM OS Board
+
+    PMM->>Orc: "Start PMM OS"
+    Orc->>Board: Open the board on Task 0
+    loop Six Start questions
+        Orc->>PMM: One question, with choices
+        PMM->>Orc: Answer, or "later"
+    end
+    Orc->>PMM: Playback: path, deliverables, workstreams
+    PMM->>Orc: Accept
+    loop Each task, in path order
+        Orc->>Agent: Hand over the task
+        Agent->>PMM: Up to 5 questions
+        PMM->>Agent: Answers
+        Agent->>Rev: Draft
+        Rev->>PMM: Draft and findings
+        PMM->>Gov: Review done
+        Gov->>PMM: Pass, or a fix list
+        PMM->>Orc: Approve
+        Orc->>Pub: Publish plan
+        PMM->>Pub: Yes
+        Pub->>Board: Link and status
+    end
+```
 
 ---
 
@@ -214,7 +576,15 @@ Every output informs the next decision. Every insight strengthens the system.
 | **03 Activation** | 07 Sales Enablement · 08 Launch & Activation |
 | **04 Optimization** | 09 Measure & Optimize · 10 Learn & Refresh |
 
+**Stages that run in parallel:** 02 Market Intelligence and 03 Audience & ICP once 01 is done; 07 Sales Enablement and 08 Launch & Activation preparation once 06 is done. Everything else runs in order, because each stage reads the approved deliverables of the stages that inform it.
+
 Open a stage to see its objective, output, agents and deliverables.
+
+<p align="center">
+  <img src="docs/images/pmm-os-board-stage.png" alt="The Stages view of the PMM OS Board with Stage 04 Positioning and Messaging selected: its objective, output and the stages it informs, its agents, and its five deliverables with owners and contributors, all not started" width="100%">
+</p>
+
+<p align="center"><i>The board's Stages view, Stage 04 selected. Screenshot of a new board.</i></p>
 
 <details>
 <summary><b>01 · Intake & Alignment</b>: Business objectives, product context, stakeholder alignment.</summary>
@@ -326,46 +696,171 @@ Open a stage to see its objective, output, agents and deliverables.
 
 </details>
 
-Across every stage, the Independent Reviewer critiques each draft, **[Governance Check](.claude/agents/governance-check.md)** identifies the approval gates and checks every deliverable before approval and publishing, and **[the Publisher](.claude/agents/pmm-publisher.md)** publishes approved deliverables to your chosen destination.
+Across every stage, the [Independent Reviewer](.claude/agents/independent-reviewer.md) critiques each draft, **[Governance Check](.claude/agents/governance-check.md)** identifies the approval gates and checks every deliverable before approval and publishing, and **[the Publisher](.claude/agents/pmm-publisher.md)** publishes approved deliverables to your chosen destination. Stage playbooks: `.claude/skills/stage-01-intake-alignment.md` to `.claude/skills/stage-10-learn-refresh.md`.
 
 ---
 
-## All Agents
+## Agents
 
-**48 agents:** 29 stage agents (in the stages above, the PMM Orchestrator included), 4 PMM work agents and 15 system agents. Each asks before it writes; every deliverable waits for your approval. Competitive analysis is the Competitive Intelligence Analyst's.
+PMM OS has **48 agents**, each with one job: 29 stage agents, 15 system agents and 4 PMM work agents. The PMM Orchestrator brings in the right one at each step and says who is working. To call one yourself, say its line in the chat, in your own words if you prefer.
 
-### PMM Work Agents
+<p align="center">
+  <img src="docs/images/pmm-os-board-agents.png" alt="The Agents view of the PMM OS Board: 48 agents, grouped by stage, each with what it does and what to say to call it" width="100%">
+</p>
 
-| Agent | Stages | Does | Ask |
-|-------|--------|------|-----|
-| [Discovery Researcher](.claude/agents/discovery-researcher.md) | 02 | Customer interviews, surveys, win/loss calls, jobs-to-be-done discovery: the Discovery Plan and Interview Guide | `discovery` |
-| [Campaign Manager](.claude/agents/campaign-manager.md) | 06 → 08 | Runs each campaign end to end, brief to go-live: the Campaign Brief | `campaign` |
-| [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | 06 → 08 | Social strategy, per-channel plan, content calendar, posts drafted from the Messaging House | `social` |
-| [Campaign Tracker](.claude/agents/campaign-tracker.md) | 08 → 09 | One live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner), from real data only | `campaigns` |
+<p align="center"><i>The board's Agents view. Screenshot of a new board.</i></p>
 
-### System Agents
+### Stage agents
+
+The 29 agents of the 10 stages, by the first stage that lists them. "Writes" is the deliverable each owns; "Contributes" is where it adds its part.
+
+<details>
+<summary><b>All 29 stage agents, by stage</b> (click to expand)</summary>
+
+**01 · Intake & Alignment**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [PMM Orchestrator](.claude/agents/pmm-orchestrator.md) | Guide and orchestrator for PMM OS. Runs Guided Mode: assesses the current state of an initiative, identifies missing information, recommends which agents to activate and the next action, and keeps the PMM OS Board current. | [Context Gap Assessment](templates/01-intake-alignment/context-gap-assessment.md)<br>Contributes: [Initiative Brief](templates/01-intake-alignment/initiative-brief.md) · [Objectives & Success Criteria](templates/01-intake-alignment/objectives-success-criteria.md) | "Start PMM OS" |
+| [Stakeholder Alignment Lead](.claude/agents/stakeholder-alignment-lead.md) | Map who has a stake in the initiative and agree the business objectives and success criteria with them. | [Objectives & Success Criteria](templates/01-intake-alignment/objectives-success-criteria.md) · [Stakeholder Map](templates/01-intake-alignment/stakeholder-map.md)<br>Contributes: [Initiative Brief](templates/01-intake-alignment/initiative-brief.md) | "Map the stakeholders" |
+| [Product Context Analyst](.claude/agents/product-context-analyst.md) | Capture the product context (what it is, who it is for, what it does today) and write the Initiative Brief. | [Initiative Brief](templates/01-intake-alignment/initiative-brief.md)<br>Contributes: [Context Gap Assessment](templates/01-intake-alignment/context-gap-assessment.md) | "Write the initiative brief" |
+
+**02 · Market Intelligence**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Market Research Analyst](.claude/agents/market-research-analyst.md) | Research the market: size signals, segments, buying trends and forces shaping demand. Writes the Market Landscape and Trend Brief. | [Market Landscape](templates/02-market-intelligence/market-landscape.md) · [Trend Brief](templates/02-market-intelligence/trend-brief.md) | "Map the market landscape" |
+| [Competitive Intelligence Analyst](.claude/agents/competitive-intelligence-analyst.md) | Run the competitive analysis: profile competitors and capture competitive signals; supply the competitor evidence for differentiation in positioning. | [Competitor Profiles](templates/02-market-intelligence/competitor-profiles.md)<br>Contributes: [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) · [Messaging House](templates/04-positioning-messaging/messaging-house.md) · [Differentiation Matrix](templates/04-positioning-messaging/differentiation-matrix.md) · [Audience-Specific Narratives](templates/04-positioning-messaging/audience-specific-narratives.md) · [Competitive Battlecards](templates/07-sales-enablement/competitive-battlecards.md) | "Profile the competitors" |
+| [Customer Insights Agent](.claude/agents/customer-insights-agent.md) | Synthesize customer evidence (interviews, feedback, reviews, win/loss notes) into insights; supply customer proof for value propositions and narratives. | [Customer Insight Synthesis](templates/02-market-intelligence/customer-insight-synthesis.md)<br>Contributes: [Discovery Plan](templates/02-market-intelligence/discovery-plan.md) · [Persona Profiles](templates/03-audience-icp/persona-profiles.md) · [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) · [Value Proposition Framework](templates/04-positioning-messaging/value-proposition-framework.md) · [Messaging House](templates/04-positioning-messaging/messaging-house.md) · [Audience-Specific Narratives](templates/04-positioning-messaging/audience-specific-narratives.md) | "Synthesize the customer insights" |
+
+**03 · Audience & ICP**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [ICP Strategist](.claude/agents/icp-strategist.md) | Define the Ideal Customer Profile and map the buying committee: the segments to target first, why, and who decides inside them. | [ICP Definition](templates/03-audience-icp/icp-definition.md) · [Buying Committee Map](templates/03-audience-icp/buying-committee-map.md) | "Define the ICP" |
+| [Persona Researcher](.claude/agents/persona-researcher.md) | Write persona profiles: roles, goals, pains, priorities and objections; contribute the persona view to the buying committee map. | [Persona Profiles](templates/03-audience-icp/persona-profiles.md)<br>Contributes: [Buying Committee Map](templates/03-audience-icp/buying-committee-map.md) · [Buyer Journey](templates/03-audience-icp/buyer-journey.md) | "Write the persona profiles" |
+| [Buyer Journey Designer](.claude/agents/buyer-journey-designer.md) | Map the buyer journey from first problem awareness to purchase and adoption. | [Buyer Journey](templates/03-audience-icp/buyer-journey.md) | "Map the buyer journey" |
+
+**04 · Positioning & Messaging**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Positioning Strategist](.claude/agents/positioning-strategist.md) | Write the positioning statement, the value proposition framework and the differentiation matrix: who it is for, the category, the value, and why we win. | [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) · [Value Proposition Framework](templates/04-positioning-messaging/value-proposition-framework.md) · [Differentiation Matrix](templates/04-positioning-messaging/differentiation-matrix.md) | "Draft the positioning statement" |
+| [Messaging Architect](.claude/agents/messaging-architect.md) | Build the messaging house and audience-specific narratives on approved positioning, and contribute message language to the value proposition framework. | [Messaging House](templates/04-positioning-messaging/messaging-house.md) · [Audience-Specific Narratives](templates/04-positioning-messaging/audience-specific-narratives.md)<br>Contributes: [Value Proposition Framework](templates/04-positioning-messaging/value-proposition-framework.md) | "Build the messaging house" |
+
+**05 · Pricing & Packaging**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Pricing Strategist](.claude/agents/pricing-strategist.md) | Write the value-based pricing rationale and the offer architecture: price approach, price points or ranges as decided by the PMM, why, and how tiers, add-ons and offers fit together. | [Pricing Rationale](templates/05-pricing-packaging/pricing-rationale.md) · [Offer Architecture](templates/05-pricing-packaging/offer-architecture.md)<br>Contributes: [Value Metric Analysis](templates/05-pricing-packaging/value-metric-analysis.md) | "Write the pricing rationale" |
+| [Packaging Analyst](.claude/agents/packaging-analyst.md) | Design packaging options: tiers, what is in each, who each serves, and the trade-offs; contribute tiers and add-ons to the offer architecture. | [Packaging Options](templates/05-pricing-packaging/packaging-options.md)<br>Contributes: [Offer Architecture](templates/05-pricing-packaging/offer-architecture.md) | "Lay out the packaging options" |
+| [Value Modeling Agent](.claude/agents/value-modeling-agent.md) | Find the value metric: the unit of customer value pricing should track. Writes the Value Metric Analysis. | [Value Metric Analysis](templates/05-pricing-packaging/value-metric-analysis.md)<br>Contributes: [Pricing Rationale](templates/05-pricing-packaging/pricing-rationale.md) | "Analyze the value metric" |
+
+**06 · GTM Strategy**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [GTM Strategist](.claude/agents/gtm-strategist.md) | Write the GTM Plan and Launch Tiering: market entry, motions, priorities and the size of the launch. | [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) · [Launch Tiering](templates/06-gtm-strategy/launch-tiering.md) | "Write the GTM plan" |
+| [Channel Planner](.claude/agents/channel-planner.md) | Write the Channel Strategy: which channels reach the ICP, their role, priority and owner. | [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md)<br>Contributes: [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) | "Plan the channels" |
+| [Campaign Architect](.claude/agents/campaign-architect.md) | Write the Campaign Framework: campaign themes, phases, audiences, offers and assets. | [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md)<br>Contributes: [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) · [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md) | "Design the campaign framework" |
+
+**07 · Sales Enablement**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | Audit enablement assets and write the Objection Handling Guide and Discovery Questions. | [Objection Handling Guide](templates/07-sales-enablement/objection-handling-guide.md) · [Discovery Questions](templates/07-sales-enablement/discovery-questions.md) | "Plan the sales enablement" |
+| [Battlecard Writer](.claude/agents/battlecard-writer.md) | Write competitive battlecards for sales: why we win, landmines, objection responses, proof points. | [Competitive Battlecards](templates/07-sales-enablement/competitive-battlecards.md)<br>Contributes: [Objection Handling Guide](templates/07-sales-enablement/objection-handling-guide.md) | "Write the battlecards" |
+| [Pitch Narrative Designer](.claude/agents/pitch-narrative-designer.md) | Write the pitch narrative: the story sellers tell, from problem to proof to next step. | [Pitch Narrative](templates/07-sales-enablement/pitch-narrative.md) | "Write the pitch narrative" |
+
+**08 · Launch & Activation**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Launch Manager](.claude/agents/launch-manager.md) | Plan and coordinate the launch: the execution timeline, owners and the launch go/no-go. | [Execution Timeline](templates/08-launch-activation/execution-timeline.md)<br>Contributes: [Launch Readiness Checklist](templates/08-launch-activation/launch-readiness-checklist.md) | "Plan the launch" |
+| [Readiness Assessor](.claude/agents/readiness-assessor.md) | Assess launch readiness across product, sales, support, marketing and legal; write the Launch Readiness Checklist. | [Launch Readiness Checklist](templates/08-launch-activation/launch-readiness-checklist.md) | "Check launch readiness" |
+| [Communications Lead](.claude/agents/communications-lead.md) | Write the internal launch comms and the external announcement draft. | [Internal Comms](templates/08-launch-activation/internal-comms.md) · [External Announcement Draft](templates/08-launch-activation/external-announcement-draft.md) | "Draft the launch comms" |
+
+**09 · Measure & Optimize**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Performance Analyst](.claude/agents/performance-analyst.md) | Write the KPI Framework, the Performance Dashboard Spec and the Results Readout: what to measure for adoption, pipeline influence and conversion, how to see it, and what the results say. | [KPI Framework](templates/09-measure-optimize/kpi-framework.md) · [Performance Dashboard Spec](templates/09-measure-optimize/performance-dashboard-spec.md) · [Results Readout](templates/09-measure-optimize/results-readout.md) | "Set up the KPI framework" |
+| [Experimentation Lead](.claude/agents/experimentation-lead.md) | Write the Experiment Plan: hypotheses, tests, success measures and decision rules to improve performance. | [Experiment Plan](templates/09-measure-optimize/experiment-plan.md)<br>Contributes: [Results Readout](templates/09-measure-optimize/results-readout.md) | "Plan an experiment" |
+| [Adoption Insights Agent](.claude/agents/adoption-insights-agent.md) | Bring adoption, pipeline influence and conversion insight to the KPI Framework, Performance Dashboard Spec and Results Readout that the Performance Analyst owns. | —Contributes: [KPI Framework](templates/09-measure-optimize/kpi-framework.md) · [Performance Dashboard Spec](templates/09-measure-optimize/performance-dashboard-spec.md) · [Results Readout](templates/09-measure-optimize/results-readout.md) | "Read the adoption results" |
+
+**10 · Learn & Refresh**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Retrospective Facilitator](.claude/agents/retrospective-facilitator.md) | Run the launch retrospective: what went well, what did not, what to change next cycle. | [Launch Retrospective](templates/10-learn-refresh/launch-retrospective.md) | "Run the retrospective" |
+| [Win/Loss Analyst](.claude/agents/win-loss-analyst.md) | Write the Win/Loss Synthesis: why deals were won or lost, patterns by segment and competitor. | [Win/Loss Synthesis](templates/10-learn-refresh/win-loss-synthesis.md)<br>Contributes: [Messaging Refresh Recommendations](templates/10-learn-refresh/messaging-refresh-recommendations.md) | "Synthesize the win/loss" |
+| [Knowledge Curator](.claude/agents/knowledge-curator.md) | Write the Messaging Refresh Recommendations and keep approved knowledge current for the next cycle. | [Messaging Refresh Recommendations](templates/10-learn-refresh/messaging-refresh-recommendations.md) | "Recommend messaging refreshes" |
+
+</details>
+
+### System agents
 
 They run across every stage. None owns a deliverable template.
 
-| Group | Agent | Does | Ask |
-|-------|-------|------|-----|
-| Run the OS | [Board Keeper](.claude/agents/board-keeper.md) | Keeps the PMM OS Board and task list current; mirrors the chat's current task and question. You answer in the chat | `board` |
-| Run the OS | [Workstream Coordinator](.claude/agents/workstream-coordinator.md) | Multi-chat workstreams, handovers, "status of <workstream>" | `workstreams`, `handover` |
-| Run the OS | [Doc Librarian](.claude/agents/doc-librarian.md) | Registry of every deliverable, link and publish location; cleanup to final state | `docs`, `cleanup` |
-| Run the OS | [Connector Setup Guide](.claude/agents/connector-setup-guide.md) | Checks Claude docs, Google Drive, Notion and Confluence connections and walks you through connecting one | `connectors` |
-| Tracking | [Decision & Open-Items Logger](.claude/agents/decision-logger.md) | Decisions, TBDs and assumptions with owner and stage; resurfaces them before Launch | `decisions` |
-| Tracking | [Risk Manager](.claude/agents/risk-manager.md) | Launch and GTM risks: owner, likelihood, impact, mitigation | `risks` |
-| Tracking | [Dependency Tracker](.claude/agents/dependency-tracker.md) | Cross-team dependencies (Product, Sales, CS, Legal) blocking a stage | `dependencies` |
-| Tracking | [Stakeholder Update Writer](.claude/agents/stakeholder-update-writer.md) | Short status updates to leadership from the board; not launch comms | `update` |
-| Producers | [Presentation Designer](.claude/agents/presentation-designer.md) | Pitch and launch decks as slides from the approved Pitch Narrative and Messaging House | `deck` |
-| Producers | [Dashboard Builder](.claude/agents/dashboard-builder.md) | The live performance dashboard as a Claude page; real data only, honest empty states | `dashboard` |
-| Producers | [Content & Asset Writer](.claude/agents/content-asset-writer.md) | Landing page copy, emails, one-pagers, social posts from the approved Messaging House and Campaign Brief | `assets` |
-| Producers | [Brand Voice Editor](.claude/agents/brand-voice-editor.md) | Checks customer-facing assets against the Messaging House voice before Governance Check | `voice` |
-| Review | [Independent Reviewer](.claude/agents/independent-reviewer.md) | A fresh-eyes critique of each draft before you review it | `critique` |
-| Review | [Governance Check](.claude/agents/governance-check.md) | Identifies the approval gates; checks every deliverable before approval and publishing. The final gate | `review` |
-| Review | [Publisher](.claude/agents/pmm-publisher.md) | Publishes approved deliverables to your chosen destination, after your yes | `publish` |
+<details open>
+<summary><b>All 15 system agents, by group</b></summary>
 
-Every agent by stage: [docs/guides/agents/README.md](docs/guides/agents/README.md). All templates: [templates/README.md](templates/README.md).
+**Run the OS**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Board Keeper](.claude/agents/board-keeper.md) | Keep the PMM OS Board and its task list current: mirror the chat's current task and question onto the board, and update statuses, counts, links, open items and workstreams after every action. The chat stays the place to answer. | The PMM OS Board | "Show me the board" |
+| [Workstream Coordinator](.claude/agents/workstream-coordinator.md) | Run multi-chat workstreams: name them with the PMM, write each handover on the board, give the one prompt that starts a new chat, and answer status of <workstream> with real counts. | Handovers on the board | "Status of <workstream>" |
+| [Doc Librarian](.claude/agents/doc-librarian.md) | Keep the registry of every deliverable, its link and where it is published; answer `docs` with each document under its stage, its status and where it lives; run cleanup so documents show the final state only. | The document registry | "Show me every document" |
+| [Connector Setup Guide](.claude/agents/connector-setup-guide.md) | Check which connectors this session has (Claude docs and artifacts, Google Drive, Notion, Confluence, web search) and walk a non-technical PMM through connecting one, step by step, in plain words. Says what happens without each. | Connector status | "Show my connectors" |
+
+**Tracking**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Decision & Open-Items Logger](.claude/agents/decision-logger.md) | Record every decision, TBD and assumption with an owner and a stage to revisit by; resurface the ones due at each stage, and put every open item to the PMM before Launch: resolve now or accept the risk. | The decision log and open items | "Show the open items" |
+| [Risk Manager](.claude/agents/risk-manager.md) | Keep the launch and GTM risk register: each risk with an owner, likelihood, impact and mitigation, reviewed at every stage gate and before the launch go/no-go. | The risk register | "List the launch risks" |
+| [Dependency Tracker](.claude/agents/dependency-tracker.md) | Track cross-team dependencies (Product, Sales, Customer Success, Legal and others) that block a stage or a deliverable: what is needed, from whom, by when, and its status. | The dependency list | "What do other teams owe us?" |
+| [Stakeholder Update Writer](.claude/agents/stakeholder-update-writer.md) | Write short status updates for leadership and stakeholders from the PMM OS Board: where the initiative stands, what was approved, the decisions needed and the top risks. Not launch comms. | A short status update | "Write a status update" |
+
+**Producers**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Presentation Designer](.claude/agents/presentation-designer.md) | Turn the approved Pitch Narrative and Messaging House into a pitch or launch deck as slides: one message per slide, speaker notes, and every claim from an approved source. | A pitch or launch deck (slides) | "Make the pitch deck" |
+| [Dashboard Builder](.claude/agents/dashboard-builder.md) | Build the live performance dashboard as a Claude page (artifact) from the approved Performance Dashboard Spec and KPI Framework, with real data only and an honest empty state for every metric that has no data yet. | The live performance dashboard (Claude page) | "Build the performance dashboard" |
+| [Content & Asset Writer](.claude/agents/content-asset-writer.md) | Write customer-facing marketing assets (landing page copy, emails, one-pagers, social posts) from the approved Messaging House and the Campaign Framework or Campaign Brief. | Landing page copy, emails, one-pagers, social posts | "Write the launch assets" |
+| [Brand Voice Editor](.claude/agents/brand-voice-editor.md) | Check customer-facing assets against the Messaging House tone, approved words and words to avoid, and return a marked-up edit list before Governance Check. | A marked-up edit list | "Check the brand voice" |
+
+**Review**
+
+| Agent | What it does | Writes | Say |
+|-------|--------------|--------|-----|
+| [Independent Reviewer](.claude/agents/independent-reviewer.md) | Give each draft a fresh-eyes critique before the PMM reviews it: read it cold against the deliverables it builds on and its template's quality bar, unsteered, and return findings by severity. Governance Check stays the final gate. | Findings by severity | "Critique this draft" |
+| [Governance Check](.claude/agents/governance-check.md) | Identify human review and approval gates, and check every deliverable before publish: each factual claim sourced or labeled as an assumption, consistent with approved positioning, no invented numbers, final state only. Returns pass or a fix list. | Pass, or a fix list | "Run the governance check" |
+| [Publisher](.claude/agents/pmm-publisher.md) | Publish approved PMM OS deliverables to the PMM's chosen destination: Claude docs and artifacts (default, no setup), Google Docs/Drive, Notion or Confluence. Checks the connector, says the fallback when one is missing, never publishes without explicit approval, and links the published URL back to progress and the board. | The published pages and their links | "Publish the approved documents" |
+
+</details>
+
+### PMM work agents
+
+Four agents that run the hands-on PMM work across stages. Each also has its own command.
+
+| Agent | Stages | What it does | Writes | Say |
+|-------|--------|--------------|--------|-----|
+| [Discovery Researcher](.claude/agents/discovery-researcher.md) | 02 | Plan and run customer discovery: customer interviews, surveys, win/loss calls and jobs-to-be-done discovery. Writes the Discovery Plan and the Interview Guide, and hands session notes to the Customer Insights Agent for the synthesis. | [Discovery Plan](templates/02-market-intelligence/discovery-plan.md) · [Interview Guide](templates/02-market-intelligence/interview-guide.md)<br>Contributes: [Customer Insight Synthesis](templates/02-market-intelligence/customer-insight-synthesis.md) | "Plan the customer discovery" |
+| [Campaign Manager](.claude/agents/campaign-manager.md) | 06 → 08 | Run each campaign end to end, from brief to go-live: write the Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its named decision maker. The Campaign Architect still designs the Campaign Framework. | [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md)<br>Contributes: [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) · [Content Calendar](templates/08-launch-activation/content-calendar.md) · [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Write the campaign brief" |
+| [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | 06 → 08 | Own social media marketing: the social strategy and per-channel plan, the content calendar, and posts drafted from the Messaging House. Writes the Social Media Plan and the Content Calendar. | [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) · [Content Calendar](templates/08-launch-activation/content-calendar.md)<br>Contributes: [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Plan the social media" |
+| [Campaign Tracker](.claude/agents/campaign-tracker.md) | 08 → 09 | Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Track the campaigns" |
+
+
+**Calling an agent directly:**
+
+1. **Claude, ChatGPT:** say its line, for example *"Build the messaging house"*, or "Act as the PMM OS Battlecard Writer".
+2. **Claude Code:** use its command, or "use the battlecard-writer agent".
+3. **Cursor:** "Read `.claude/agents/battlecard-writer.md` and write the battlecards."
+
+Every agent by stage, with its inputs and outputs: [Agent guide](docs/guides/agents/README.md).
 
 ---
 
@@ -391,20 +886,35 @@ Every agent by stage: [docs/guides/agents/README.md](docs/guides/agents/README.m
 ## The PMM OS Board
 
 <p align="center">
-  <img src="docs/images/pmm-os-board.png" alt="The PMM OS Board, empty: no initiative yet, the 10-stage progress bar, the next step, four numbers and the stage picker" width="100%">
+  <img src="docs/images/pmm-os-board.png" alt="The PMM OS Board on a new initiative, dark theme: Claude is waiting for you, in your chat; Task 0, Start, PMM Orchestrator, Question 1 of 6, What are you working on?, with its options; the steps every task runs; and the task list with Task 0, Start" width="100%">
 </p>
 
-In Claude, every initiative gets a live **PMM OS Board**: one page for the whole initiative.
+<p align="center"><i>A new board, dark theme. Screenshot of <code>artifact/pmm-os-board.html</code> with no data.</i></p>
 
-1. **Where you are**: Start and the 10 stages, your path, and a progress bar
-2. **The next step**: what Claude is waiting for from you
-3. **Four numbers**: deliverables approved (of 46), in progress, open items, stages done (of 10)
-4. **Every deliverable** with its status, link and where it is published
-5. **Open items, workstreams and connectors**, each with an owner
+In Claude, every initiative gets a live **PMM OS Board**: one page for the whole initiative, beside the chat. Claude asks every question in the chat and keeps the board in step. You answer in the chat; the board never takes answers.
 
-It follows your light or dark setting and fits a phone. See the [phone version](docs/images/pmm-os-board-phone.png) and the [light version](docs/images/pmm-os-board-light.png). Short replies work anywhere, on a phone too: `board`, `task <n>`, `docs`, `next`, `connectors`, `settings`.
+**What it shows, from the top**
 
-More: [artifact/README.md](artifact/README.md).
+1. **Claude is waiting for you, in your chat**: the question in hand with its place ("Task 0 · Start · PMM Orchestrator", "Question 1 of 6"), its numbered options, the recommended one marked, and "I don't know yet · becomes an open item"
+2. **Your tasks**: Task 0 Start, then every numbered task on your path with its agent, stage and status
+3. **Working on now**: the task in hand, what it is made as, who makes it, what it is and what it is for, and "Step n of 5"
+4. **The initiative**: its name, your path, "n of 10 stages done" and the 10-stage bar
+5. **To-dos for people**, **workstreams** with each handover and a Copy button, **four numbers** (deliverables approved of 46, in progress, open items, stages done of 10), and up to six notes from Claude: Going well, Gap, Risk
+6. **Six views, one at a time**: Tasks, Stages, Deliverables, Open items, Published and connected, Agents
+
+<p align="center">
+  <img src="docs/images/pmm-os-board-tasks.png" alt="The Tasks view of the PMM OS Board: Start, Task 0, open with its six questions, question 1 waiting for you, then the 10 stages, each with 0 deliverables done and Not started" width="100%">
+</p>
+
+<p align="center"><i>The Tasks view: Start opens into its six questions, then one row per stage. Screenshot of a new board.</i></p>
+
+It follows your light or dark setting, or your choice, and fits a phone.
+
+| Light theme | On a phone |
+|:-----------:|:----------:|
+| <img src="docs/images/pmm-os-board-light.png" alt="The PMM OS Board on a new initiative, light theme" width="560"> | <img src="docs/images/pmm-os-board-phone.png" alt="The PMM OS Board on a phone: Start question 1 of 6 with its options" width="240"> |
+
+The page only shows what Claude writes; it never runs the initiative and holds no sample data. In Claude Code and Cursor the same fields live in the board's `board-state` block, written from `progress.yaml`. More: [The PMM OS Board](artifact/README.md).
 
 ---
 
@@ -412,19 +922,17 @@ More: [artifact/README.md](artifact/README.md).
 
 The **PMM Orchestrator** runs guided mode. Say *"Start PMM OS"* (or `/pmm-os:guide` in Claude Code).
 
+| Platform | Start | Where am I? | Next step |
+|----------|-------|-------------|-----------|
+| Claude, ChatGPT | "Start PMM OS" | `board` | `next` |
+| Claude Code | `/pmm-os:guide` | `/pmm-os:status` | `/pmm-os:next` |
+| Cursor | "Read `.claude/agents/pmm-orchestrator.md` and start PMM OS" | `board` | `next` |
+
 1. **Start**: six short questions, one at a time, then a playback you accept
-2. **Your path**: the stages for your scenario, one deliverable at a time
+2. **Your path**: the stages for your scenario, one task at a time
 3. **Missing information never blocks**: reply `later` and it becomes an open item with an owner
 4. **Before Launch**: you decide each open item: resolve now, or accept the risk
-
-**Four starting scenarios**
-
-| Scenario | Recommended path |
-|----------|------------------|
-| **A. Launch a New B2B SaaS Product** | The full path, 01 → 10 |
-| **B. Reposition Against a New Competitor** | 02 → 04 → 07 |
-| **C. Improve Sales Enablement** | 07 → 03 → 04 → 07 (audit, personas, persona-specific messaging, battlecards) |
-| **D. Something else** | The Orchestrator recommends a path |
+5. **Already have documents?** Share them at Start question 3. Claude says what it found and what is missing
 
 **See how PMM OS thinks.** Each scenario turns a product marketing challenge into a connected, actionable workflow:
 
@@ -435,8 +943,8 @@ The **PMM Orchestrator** runs guided mode. Say *"Start PMM OS"* (or `/pmm-os:gui
 
 | # | Step | Agent | What happens |
 |---|------|-------|--------------|
-| 1 | Assess existing market and product context | PMM Orchestrator | Reviews the product brief and objectives. Context coverage: product ✓ · objectives ✓ · audience ◐ · competitors ✕ |
-| 2 | Identify missing ICP and competitive information | ICP Strategist | Flags gaps: primary buyer persona undefined; no competitor shortlist. Requests 3 inputs before proceeding |
+| 1 | Assess existing market and product context | PMM Orchestrator | Reviews the product brief and objectives, and marks which context is covered |
+| 2 | Identify missing ICP and competitive information | ICP Strategist | Flags the gaps and asks for the inputs it needs before proceeding |
 | 3 | Recommend AI agents | PMM Orchestrator | Activates Market Research Analyst, Competitive Intelligence Analyst, Positioning Strategist, GTM Strategist |
 | 4 | Generate a proposed positioning framework | Positioning Strategist | For [target segment] who need [job-to-be-done], [Product] is the [category] that [key differentiator]. Placeholders require PMM validation |
 | 5 | Map the required GTM deliverables | GTM Strategist | Messaging House · Launch Tiering · Pitch Narrative · External Announcement Draft · KPI Framework |
@@ -474,7 +982,7 @@ The **PMM Orchestrator** runs guided mode. Say *"Start PMM OS"* (or `/pmm-os:gui
 
 </details>
 
-Guide: [docs/guides/guided-workflow.md](docs/guides/guided-workflow.md).
+Each walkthrough step that produces a deliverable uses that deliverable's template, guided questions and approval. Full playbook: [Guided workflow](docs/guides/guided-workflow.md).
 
 ---
 
@@ -502,13 +1010,30 @@ Context → Intelligence → Strategy → Execution → Measurement → Learning
 
 An initiative can run in several chats, or with several people, without losing its place.
 
-1. Each chat or person owns one workstream you name: "Intelligence", "Positioning", "Enablement", "Launch"
-2. The handover lives on the PMM OS Board; a new chat starts from the board link and one prompt
-3. Every chat reads the board first and writes only its own part
-4. "Status of <workstream>" works in any chat
-5. Stages that run in parallel: 02 + 03 once 01 is done; 07 + 08 preparation once 06 is done
+| Situation | Example |
+|-----------|---------|
+| Stages that can run at the same time | 02 + 03 after 01; 07 + 08 preparation after 06 |
+| Several people on the team | One PMM owns positioning, another owns enablement |
+| A chat has run long | Start a fresh chat for the next stage, from the board |
 
-Guide: [docs/guides/multi-workstream.md](docs/guides/multi-workstream.md).
+**How it works**
+
+1. **The Orchestrator offers once** when parallel stages start: "Yes, two workstreams" or "No, one at a time"
+2. **You name each workstream** in plain words: "Intelligence", "Audience", "Positioning", "Enablement", "Launch"
+3. **Each workstream owns its stages.** The first chat leads: it owns Start, Stage 01, open items, Governance Check and publishing
+4. **The handover lives on the board**: the goal, the stages and deliverables, the inputs, the rules, the steps and the decisions
+5. **"Status of <workstream>"** works in any chat, with real counts
+
+**Starting a second chat.** Open a new chat in the same Claude project, paste the prompt the board gives you (it has a Copy button), and send it:
+
+```
+Continue the PMM OS workstream "Enablement" (enablement) from this board: <board link>
+Read the board first. Do the next step in the handover, and only that step. Then write your workstream and its handover back to the board, and report.
+```
+
+**Rules every chat follows:** read the board first and write your own part last; write only your own workstream; to change another workstream's part, say what should change and let its owner write it; never report the board as updated unless the write succeeded.
+
+A teammate can own a workstream instead of a chat; the handover is written for them. In Claude Code and Cursor, workstreams live in `progress.yaml` and handovers in `initiatives/<initiative>/HANDOVER.md`. Guide: [Multi-workstream](docs/guides/multi-workstream.md).
 
 ---
 
@@ -520,9 +1045,99 @@ Guide: [docs/guides/multi-workstream.md](docs/guides/multi-workstream.md).
 | **Guided questions** | It asks before it writes: one question at a time, short options, the recommended one marked, "I don't know yet" always allowed |
 | **Never fake data** | No invented numbers, customers, quotes, competitors or results. Every claim has a source or an assumption label |
 | **Approval gates** | You approve each deliverable. Governance Check runs first. Nothing publishes without your explicit yes |
-| **Current state only** | Deliverables show the final state, with no version banners or change history |
+| **Current state only** | Deliverables show the final state, with no version banners or change notes |
 
-Every deliverable opens with a standard header and TL;DR: [docs/reference/document-format.md](docs/reference/document-format.md).
+Every deliverable opens with a standard header and TL;DR: [Document format](docs/reference/document-format.md).
+
+---
+
+## Publishing Destinations
+
+After you approve, the [Publisher](.claude/agents/pmm-publisher.md) sends deliverables where you chose at Start question 5.
+
+| Destination | Setup | Without the connector |
+|-------------|-------|-----------------------|
+| Claude docs and artifacts | Default, no setup | — |
+| Google Docs / Drive | Google Drive connector | A file to import |
+| Notion | Notion connector | Markdown to paste |
+| Confluence | Confluence (Atlassian) connector | Each page to paste |
+
+1. **Governance Check runs first** on every deliverable in the plan.
+2. **The Publisher shows the exact plan**: which deliverables, where, under which page.
+3. **Nothing is written before your explicit yes.**
+4. **Published pages follow stage order**, under the Initiative Brief, and their links land on the board.
+5. **A missing connector never blocks**: the Publisher says what happens instead.
+
+Setup: [Connectors](docs/setup/connectors.md).
+
+---
+
+## Commands
+
+In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words, or use a [short reply](#short-replies). **36 commands**: 12 run the initiative, 6 keep it on track, 8 run PMM work, and 10 run one stage each.
+
+<details>
+<summary><b>All 36 commands, by group</b> (click to expand)</summary>
+
+**Run the initiative**
+
+| Command | What it does |
+|---------|--------------|
+| `/pmm-os:new-initiative` | Start a new initiative: Start questions, playback, then the recommended stage path |
+| `/pmm-os:guide` | Start or resume guided mode |
+| `/pmm-os:next` | Do the next recommended step |
+| `/pmm-os:status` | Where the initiative stands: stages, deliverables, open items, workstreams |
+| `/pmm-os:board` | Show the PMM OS Board, or open the live board page in Claude |
+| `/pmm-os:docs` | Every document under its stage, with its status and link |
+| `/pmm-os:review` | Governance Check: the approval gates, and the check before approval and publishing |
+| `/pmm-os:publish` | Publish approved deliverables, after your yes |
+| `/pmm-os:handover` | The handover for the next session or workstream |
+| `/pmm-os:cleanup` | Clean version notes out of deliverables and published pages |
+| `/pmm-os:connectors` | What is connected, and how to connect one |
+| `/pmm-os:settings` | Destination, approvers, stage path, workstreams |
+
+**Keep it on track**
+
+| Command | What it does |
+|---------|--------------|
+| `/pmm-os:workstreams` | Workstreams with owner, stage, status and next step, or split the work |
+| `/pmm-os:decisions` | The decision log and open items, with owners and the stage to revisit by |
+| `/pmm-os:risks` | The launch and GTM risk register |
+| `/pmm-os:dependencies` | What the initiative needs from other teams, by when, and what it blocks |
+| `/pmm-os:update` | A short status update for leadership from the board. Not launch comms |
+| `/pmm-os:critique` | A fresh-eyes critique of a draft before you review it |
+
+**PMM work**
+
+| Command | What it does |
+|---------|--------------|
+| `/pmm-os:discovery` | Plan customer discovery: the Discovery Plan and Interview Guide |
+| `/pmm-os:campaign` | Run one campaign end to end, from its Campaign Brief to go-live |
+| `/pmm-os:social` | The Social Media Plan and Content Calendar |
+| `/pmm-os:campaigns` | The live Campaign Tracker, from real data |
+| `/pmm-os:deck` | A pitch or launch deck as slides |
+| `/pmm-os:dashboard` | The live performance dashboard, real data only |
+| `/pmm-os:assets` | Landing page copy, emails, one-pagers, social posts |
+| `/pmm-os:voice` | The brand voice check, before Governance Check |
+
+**One stage at a time**
+
+| Command | Stage | What it does |
+|---------|-------|--------------|
+| `/pmm-os:intake` | 01 | Business objectives, product context, stakeholder alignment |
+| `/pmm-os:intelligence` | 02 | Competitive research, market trends, customer insights |
+| `/pmm-os:audience` | 03 | Segmentation, personas, buying committees, buyer journeys |
+| `/pmm-os:positioning` | 04 | Differentiation, value propositions, messaging architecture |
+| `/pmm-os:pricing` | 05 | Value-based pricing, offers, packaging strategy |
+| `/pmm-os:gtm` | 06 | Market entry, channels, campaigns, launch planning |
+| `/pmm-os:enablement` | 07 | Battlecards, pitch narratives, objection handling, commercial assets |
+| `/pmm-os:launch` | 08 | Readiness assessments, execution planning, communications |
+| `/pmm-os:measure` | 09 | Adoption, pipeline influence, conversion, performance insights |
+| `/pmm-os:learn` | 10 | Market feedback, lessons learned, continuous improvement |
+
+</details>
+
+Arguments (`--initiative`, `--deliverable`, `--stage`, `--compact`, `--workstream`, `--dry-run`, `--campaign`) and the agents behind each: [Command reference](docs/reference/commands.md).
 
 ---
 
@@ -537,65 +1152,80 @@ Every deliverable opens with a standard header and TL;DR: [docs/reference/docume
 | **Strengthen Cross-Functional Alignment** | Create structured deliverables and review points that make coordination more predictable. |
 | **Expand Strategic Capacity** | Help Product Marketing teams focus more attention on differentiation, customer value, and revenue outcomes. |
 
-*Intended benefits and design objectives — not measured commercial results.*
+*Intended benefits and design objectives, not measured commercial results.*
 
 ---
 
-## Publishing Destinations
+## FAQ and Troubleshooting
 
-After you approve, the Publisher sends deliverables where you chose:
+<details>
+<summary><b>Claude picked Product OS instead of PMM OS</b></summary>
 
-| Destination | Setup |
-|-------------|-------|
-| Claude docs and artifacts | Default, no setup |
-| Google Docs / Drive | Google Drive connector |
-| Notion | Notion connector |
-| Confluence | Confluence (Atlassian) connector |
+Product OS is a different plugin, for product management. If you have both:
 
-Without a connector, the Publisher says what happens instead (a file, or text to paste) and never blocks. Setup: [docs/setup/connectors.md](docs/setup/connectors.md).
+1. Check **Plugins**: **PMM OS** must be added (no **Add** button left on it). If it is missing, add the `hernancrist/PMM-OS` marketplace and click **Add**.
+2. Open a **new chat** and say exactly *"Start PMM OS."* The PMM OS skill is told to answer to "PMM OS", not Product OS.
+3. In Claude Code, use the `/pmm-os:` commands, such as `/pmm-os:guide`.
 
----
+</details>
 
-## Commands
+<details>
+<summary><b>The first reply did not ask Start question 1 of 6</b></summary>
 
-In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words. 36 commands in all.
+The instructions were not loaded. On the plugin path, check PMM OS is added and start a new chat. In a Claude or ChatGPT Project, re-check that everything below the line in the instructions file is in the project's **Instructions** and the files are uploaded. See [Installation](docs/setup/installation.md#check-it-works).
 
-| Run the initiative | What it does |
-|--------------------|--------------|
-| `/pmm-os:new-initiative` | Start a new initiative |
-| `/pmm-os:guide` | Start or resume guided mode |
-| `/pmm-os:next` | Do the next step |
-| `/pmm-os:status` | Where the initiative stands |
-| `/pmm-os:board` | The PMM OS Board |
-| `/pmm-os:docs` | Every document with its link |
-| `/pmm-os:review` | Governance Check |
-| `/pmm-os:critique` | A fresh-eyes critique of a draft |
-| `/pmm-os:publish` | Publish approved deliverables (after your yes) |
-| `/pmm-os:handover` | Hand over a session or workstream |
-| `/pmm-os:cleanup` | Remove version history from deliverables |
-| `/pmm-os:connectors` | What is connected, and how to connect one |
-| `/pmm-os:settings` | Destination, approvers, path, workstreams |
+</details>
 
-| Keep it on track | What it does |
-|------------------|--------------|
-| `/pmm-os:workstreams` | Workstreams and their status |
-| `/pmm-os:decisions` | Decisions and open items |
-| `/pmm-os:risks` | Launch and GTM risks |
-| `/pmm-os:dependencies` | What other teams owe the initiative |
-| `/pmm-os:update` | A status update for leadership |
+<details>
+<summary><b>I do not see the board</b></summary>
 
-| PMM work | What it does |
-|----------|--------------|
-| `/pmm-os:discovery` | Plan customer interviews, surveys and win/loss calls |
-| `/pmm-os:campaign` | Run one campaign from brief to go-live |
-| `/pmm-os:social` | The Social Media Plan and Content Calendar |
-| `/pmm-os:campaigns` | The live Campaign Tracker |
-| `/pmm-os:deck` | A pitch or launch deck |
-| `/pmm-os:dashboard` | The live performance dashboard |
-| `/pmm-os:assets` | Landing pages, emails, one-pagers, social posts |
-| `/pmm-os:voice` | The brand voice check |
+The live board is a Claude page. In Claude, Claude opens it beside the chat; on a phone, open it from the link Claude gives you. In Claude Code, Cursor and ChatGPT the board is text: reply `board`, or use `/pmm-os:board` in Claude Code.
 
-One command per stage: `intake`, `intelligence`, `audience`, `positioning`, `pricing`, `gtm`, `enablement`, `launch`, `measure`, `learn` (for example `/pmm-os:positioning`). Full list: [docs/reference/commands.md](docs/reference/commands.md).
+</details>
+
+<details>
+<summary><b>Can I answer on the board?</b></summary>
+
+No. The board mirrors the question Claude is waiting on; you answer in the chat. The one thing you change on the board is the tick on a to-do.
+
+</details>
+
+<details>
+<summary><b>I do not have the data an agent asks for</b></summary>
+
+Reply `later` or "I don't know yet". The deliverable is still written, with the gap as a named TBD, and the gap becomes an open item with an owner. Nothing is guessed.
+
+</details>
+
+<details>
+<summary><b>Publishing to Notion, Google Docs or Confluence does not work</b></summary>
+
+Turn on that connector in Claude (**Connectors**), then reply `connectors` to check it. Without it, the Publisher gives you a file or text to paste instead. See [Connectors](docs/setup/connectors.md).
+
+</details>
+
+<details>
+<summary><b>How do I update PMM OS?</b></summary>
+
+| Platform | How |
+|----------|-----|
+| Claude plugin | Plugins → PMM OS → **Sync** |
+| Claude Project | Download again; replace the Instructions and the knowledge files |
+| ChatGPT | Download again; replace the Instructions and the pack files |
+| Claude Code | `/plugin marketplace update pmm-os` |
+| Cursor | Download again; replace the copied folders |
+
+Your initiatives are never changed by an update.
+
+</details>
+
+<details>
+<summary><b>Where is my work saved?</b></summary>
+
+In Claude, as Claude docs and pages in your own account, with the board as your own artifact. In Claude Code and Cursor, in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml`. That folder stays on your machine. See [initiatives/README.md](initiatives/README.md).
+
+</details>
+
 ---
 
 ## Repo Map
@@ -604,8 +1234,8 @@ One command per stage: `intake`, `intelligence`, `audience`, `positioning`, `pri
 PMM-OS/
 ├── .claude/
 │   ├── agents/        # the 48 agents
-│   ├── commands/      # the /pmm-os: commands
-│   └── skills/        # playbooks: output style, guided questions, stages, publishing
+│   ├── commands/      # the 36 /pmm-os: commands
+│   └── skills/        # playbooks: output style, guided questions, the 10 stages, publishing
 ├── .cursor/           # Cursor agents and rule
 ├── templates/         # the 46 deliverable templates, one folder per stage
 ├── artifact/          # the PMM OS Board page
@@ -613,7 +1243,7 @@ PMM-OS/
 ├── chatgpt/           # setup for ChatGPT
 │   └── pack/          # the 10 files to upload (built by scripts/build-chatgpt-pack.py)
 ├── marketplace/
-│   └── pmm-os/        # the Claude Code plugin (built by scripts/build-plugin.py)
+│   └── pmm-os/        # the Claude and Claude Code plugin (built by scripts/build-plugin.py)
 ├── .claude-plugin/    # marketplace.json and the plugin icon
 ├── initiatives/       # your own work (stays on your machine, not committed)
 ├── scripts/           # builds, generators and checks (validate.sh runs them all)
@@ -622,13 +1252,35 @@ PMM-OS/
 │   ├── guides/        # concept, guided workflow, multi-workstream, platforms, pipeline, agents
 │   ├── reference/     # commands and document format
 │   ├── setup/         # installation and connectors
-│   └── images/        # the images in this README, and the plugin icon source
+│   └── images/        # the images in this README (SVGs from scripts/gen_svgs.py)
 ├── CLAUDE.md          # instructions every agent follows
 ├── NOTICE.md          # third-party attributions
 └── LICENSE            # MIT
 ```
 
-Your work is saved in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml` tracking where you are. See [initiatives/README.md](initiatives/README.md).
+### Documentation
+
+| Resource | Description |
+|----------|-------------|
+| [Installation](docs/setup/installation.md) | Claude, ChatGPT, Claude Code and Cursor setup, checking it works, updating |
+| [Connectors](docs/setup/connectors.md) | Google Drive, Notion and Confluence, and how publishing works |
+| [PMM OS in Claude](claude-ai/README.md) | The plugin, the live board, the phone, and the Claude Project setup |
+| [PMM OS in ChatGPT](chatgpt/README.md) | The Project, the pack, and one shared custom GPT |
+| [Guided workflow](docs/guides/guided-workflow.md) | Start, the stages, tasks, open items, the status board |
+| [Multi-workstream](docs/guides/multi-workstream.md) | Several chats or people on one initiative |
+| [Pipeline overview](docs/guides/pipeline-overview.md) | How the stages and deliverables connect |
+| [Agent guide](docs/guides/agents/README.md) | Every agent by stage |
+| [Command reference](docs/reference/commands.md) | Every command with its arguments and agents |
+| [Document format](docs/reference/document-format.md) | The header, TL;DR, Sources and Assumptions, Approval, page formats |
+| [Templates](templates/README.md) | The 46 templates with their owners |
+| [The PMM OS Board](artifact/README.md) | What the board shows and how Claude writes to it |
+| [Platform compatibility](docs/guides/platform-compatibility.md) | What differs by platform |
+| [Clear output style](docs/guides/clear-output-style.md) | How every deliverable is written |
+| [The concept](docs/guides/concept.md) | The full PMM OS concept, section by section |
+
+### What data it handles
+
+PMM OS is a set of instructions, templates and one board page. It has no server of its own, and it collects nothing. Your deliverables are written by Claude (or ChatGPT) in your own account, from what you share; the board keeps its state in your own Claude account; and the Publisher sends only what you approved, through your own connectors. More: [Connectors → Privacy](docs/setup/connectors.md#privacy).
 
 ---
 
@@ -667,15 +1319,15 @@ The full concept, section by section: [docs/guides/concept.md](docs/guides/conce
 
 ## Contributing
 
-Free and public: clone or fork it. The repo itself accepts changes only from the maintainers.
-
----
+PMM OS is free and public: clone it, fork it, and adapt it for your team. The repo itself accepts changes only from its maintainers, who review and merge them. Generated files (`marketplace/pmm-os/`, `chatgpt/pack/`, the board catalog and the SVGs) are rebuilt by the scripts in `scripts/`, and `bash scripts/validate.sh` checks everything before a change lands.
 
 ## Credits
 
-1. Concept and product strategy by **Hernán Cristaldi**, Product Marketing & GTM Leader, AI & Enterprise Technology ([LinkedIn](https://www.linkedin.com/in/hernanc-d182022/))
-2. Clear Output style adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT)
-3. Full attributions: [NOTICE.md](NOTICE.md)
+1. Concept and product strategy by **Hernán Cristaldi**, Product Marketing & GTM Leader, AI & Enterprise Technology ([LinkedIn](https://www.linkedin.com/in/hernanc-d182022/)). The board's visual style comes from his PMM OS concept.
+2. Structure, guided workflow and board modeled on [Product OS](https://github.com/johnedelatorre/product-os) by John De La Torre-Ugarte.
+3. Clear Output style adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT).
+4. Session handover adapted from [phuryn/product-engineering](https://github.com/phuryn/product-engineering) (MIT).
+5. Full attributions: [NOTICE.md](NOTICE.md).
 
 ## License
 
