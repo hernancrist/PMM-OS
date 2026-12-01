@@ -392,7 +392,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Contributors:** Campaign Manager (`campaign-manager`)
 
-**Builds on:** Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Execution Timeline (`templates/08-launch-activation/execution-timeline.md`) (08)
+**Builds on:** Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Storyboard & Cut-Down Plan (`templates/06-gtm-strategy/storyboard-cut-down-plan.md`) (06) · Execution Timeline (`templates/08-launch-activation/execution-timeline.md`) (08)
 
 **Informs:** Campaign Tracker (`templates/09-measure-optimize/campaign-tracker.md`) (09)
 
@@ -859,12 +859,12 @@ FILE: templates/09-measure-optimize/campaign-tracker.md
 > **TL;DR:** [2–3 sentences: how many campaigns are live, which need a decision, and which results are still missing data]
 
 ## Description
-[2–4 sentences: the tracker covers every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner); in Claude it is a live page with a shared database that the team updates; results come only from named data sources, and empty results say why.]
+[2–4 sentences: the tracker covers every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner); in Claude it is a live page with a shared database that the team updates; results come only from named data sources, and empty results say why.]
 Objectives and success criteria: see the Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`).
 
-**Contributors:** Campaign Manager (`campaign-manager`), Social Media Marketing Manager (`social-media-marketing-manager`)
+**Contributors:** Campaign Manager (`campaign-manager`), Social Media Marketing Manager (`social-media-marketing-manager`), Video Campaign Agent (`video-campaign-agent`)
 
-**Builds on:** Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Content Calendar (`templates/08-launch-activation/content-calendar.md`) (08) · KPI Framework (`templates/09-measure-optimize/kpi-framework.md`) (09)
+**Builds on:** Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Content Calendar (`templates/08-launch-activation/content-calendar.md`) (08) · KPI Framework (`templates/09-measure-optimize/kpi-framework.md`) (09)
 
 **Informs:** Results Readout (`templates/09-measure-optimize/results-readout.md`) (09)
 
@@ -884,6 +884,7 @@ In Claude this tracker is a live page (an artifact with a shared database): one 
 | Email | [newsletters, nurture flows, launch emails] |
 | Paid | [search, paid social, display] |
 | Social | [organic posts from the Content Calendar] |
+| Video | [TV and connected TV, YouTube pre-roll, paid social video, reels, shorts and TikTok, web hero video] |
 | Content | [blog posts, guides, reports] |
 | Events | [conferences, field events] |
 | Webinars | [live and on-demand] |

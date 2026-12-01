@@ -1,0 +1,7 @@
+interface:
+  display_name: "PMM OS"
+  short_description: "Product marketing OS: guided questions, 10 stages, 49 agents, a PMM OS Board"
+  default_prompt: "Start PMM OS"
+  brand_color: "#3B5BFD"
+policy:
+  allow_implicit_invocation: true

@@ -109,13 +109,15 @@ order=[("gtm-strategist", "Writes the GTM Plan, then sets the Launch Tiering wit
        ("channel-planner", "Writes the Channel Strategy from the GTM Plan and the Buyer Journey."),
        ("campaign-architect", "Writes the Campaign Framework on top of the channels and messaging."),
        ("campaign-manager", "Writes a Campaign Brief for each campaign in the framework and runs it to go-live."),
-       ("social-media-marketing-manager", "Writes the Social Media Plan from the channels, the campaigns and the Messaging House.")],
+       ("social-media-marketing-manager", "Writes the Social Media Plan from the channels, the campaigns and the Messaging House."),
+       ("video-campaign-agent", "Writes the Video Campaign Brief, the Video Reel Concept routes, the Video Reel Script and the Storyboard & Cut-Down Plan for each video campaign.")],
 parallel=["Launch Tiering and Channel Strategy run in parallel once the GTM Plan is in review.",
-          "Campaign Briefs and the Social Media Plan run in parallel once the Campaign Framework is in review.",
+          "Campaign Briefs, the Social Media Plan and the Video Campaign Brief run in parallel once the Campaign Framework is in review.",
           "Typical workstream name: \"GTM\"."],
 exit=["GTM Plan and Launch Tiering are approved by the PMM.",
       "Channel Strategy and Campaign Framework are approved, or marked deferred or skipped with a reason.",
       "Each Campaign Brief and the Social Media Plan are approved, or marked deferred or skipped with a reason.",
+      "Each video campaign's brief, concept, script and storyboard are approved, or marked deferred or skipped with a reason.",
       "The tier decision is recorded, so Stage 07 and Stage 08 know their scope."],
 )
 

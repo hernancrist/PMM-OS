@@ -28,7 +28,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 | Field | Value | Source |
 |-------|-------|--------|
 | Campaign name | [name] | — |
-| Campaign type | [Email / Paid / Social / Content / Event / Webinar / ABM / PR / Partner / Other] | — |
+| Campaign type | [Email / Paid / Social / Video / Content / Event / Webinar / ABM / PR / Partner / Other] | — |
 | From the Campaign Framework | [phase and theme] | [link] |
 | Objective and metric | [objective, metric] | [link to KPI Framework] |
 | Audience | [segment and personas] | [link] |

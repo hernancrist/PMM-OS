@@ -156,6 +156,7 @@ Next: schedule the posts against the launch dates.
 
 - **Brand Voice Editor** (`brand-voice-editor`): checks every post's voice
 - **Campaign Manager** (`campaign-manager`): fits social into each campaign's plan
+- **Video Campaign Agent** (`video-campaign-agent`): supplies the video cut-downs for the calendar's video slots
 - **Campaign Tracker** (`campaign-tracker`): records what went live and its results
 - **Governance Check** (`governance-check`): before publish
 - **PMM Orchestrator** (`pmm-orchestrator`): updates the board and recommends what comes after

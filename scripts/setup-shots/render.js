@@ -17,7 +17,7 @@ const PAGE = 'file://' + path.join(__dirname, 'shots.html');
   const page = await browser.newPage({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 2 });
   await page.goto(PAGE);
   let names = process.argv.slice(2);
-  if (!names.length) names = (await page.evaluate(() => window.SCENE_NAMES)).concat(['setup-overview']);
+  if (!names.length) names = (await page.evaluate(() => window.SCENE_NAMES)).concat(['setup-overview', 'setup-overview-chatgpt']);
   for (const name of names) {
     await page.goto(PAGE + '?s=' + name);
     await page.waitForSelector('body[data-ready="1"]');

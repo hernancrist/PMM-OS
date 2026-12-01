@@ -81,7 +81,7 @@ def hero():
     b.append(f'<text x="62" y="252" font-family="{SANS}" font-size="64" font-weight="700" letter-spacing="-2" fill="url(#brand)">Reimagined with AI.</text>')
     b.append(f'<text x="64" y="304" font-family="{SANS}" font-size="22" fill="{MUTED}">Less time building documents. More time driving market impact.</text>')
     # stats
-    stats = [("48", "AI agents"), ("46", "deliverable templates"), ("10", "connected stages")]
+    stats = [("49", "AI agents"), ("50", "deliverable templates"), ("10", "connected stages")]
     x = 64
     for n, label in stats:
         w = 64 + len(label) * 9.2 + 16
@@ -115,7 +115,7 @@ def hero():
     b.append(f'<text x="{px+pw/2}" y="{py+ph-16}" text-anchor="middle" font-family="{MONO}" font-size="11" letter-spacing="1.2" fill="{DIM}">EVERY OUTPUT INFORMS THE NEXT DECISION</text>')
     write("pmm-os-hero.svg", frame(W, H, "\n".join(b),
         "PMM OS: Product Marketing. Reimagined with AI.",
-        "PMM OS banner. Less time building documents, more time driving market impact. 48 AI agents, 46 deliverable templates, 10 connected stages in four layers: Intelligence, Strategy, Activation, Optimization."))
+        "PMM OS banner. Less time building documents, more time driving market impact. 49 AI agents, 50 deliverable templates, 10 connected stages in four layers: Intelligence, Strategy, Activation, Optimization."))
 
 
 # ---------------- lifecycle ----------------
@@ -167,7 +167,7 @@ def lifecycle():
             b.append(f'<text x="{sx+14:.1f}" y="{cy+48}" font-family="{SANS}" font-size="30" font-weight="700" fill="{col}">{num}</text>')
             for k, ln in enumerate(lines):
                 b.append(f'<text x="{sx+14:.1f}" y="{cy+92+k*20}" font-family="{SANS}" font-size="13.5" font-weight="600" fill="{PAPER}">{esc(ln)}</text>')
-    b.append(f'<text x="48" y="{H-30}" font-family="{SANS}" font-size="14" fill="{MUTED}">48 agents (29 stage · 4 PMM work · 15 system) · 46 deliverable templates · every output informs the next stage</text>')
+    b.append(f'<text x="48" y="{H-30}" font-family="{SANS}" font-size="14" fill="{MUTED}">49 agents (29 stage · 5 PMM work · 15 system) · 50 deliverable templates · every output informs the next stage</text>')
     write("lifecycle.svg", frame(W, H, "\n".join(b),
         "The PMM OS lifecycle: Start plus 10 stages in four layers",
         "Start, then 10 stages. Intelligence: 01 Intake and Alignment, 02 Market Intelligence, 03 Audience and ICP. Strategy: 04 Positioning and Messaging, 05 Pricing and Packaging, 06 GTM Strategy. Activation: 07 Sales Enablement, 08 Launch and Activation. Optimization: 09 Measure and Optimize, 10 Learn and Refresh."))
@@ -485,5 +485,38 @@ def task_steps():
         "4. Governance Check: claims, sources, approvals, brand rules. 5. Approved by you or a named approver. 6. Published by the Publisher after your yes. Deferred and skipped sit off the main line."))
 
 
-hero(); lifecycle(); how(); loop(); layers(); capabilities(); user_workflow(); task_steps(); icon()
+def video_flow():
+    W, H = 1440, 520
+    b = [f'<ellipse cx="1300" cy="30" rx="380" ry="200" fill="url(#glowViolet)"/>',
+         f'<text x="48" y="58" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{MUTED}">VIDEO CAMPAIGN AGENT · STAGE 06</text>',
+         f'<text x="48" y="92" font-family="{SANS}" font-size="28" font-weight="700" fill="{PAPER}">From the messaging house <tspan fill="url(#brand)">to scripts and cut-downs.</tspan></text>']
+    steps = [("Video Campaign Brief", "The goal, the audience, the one message from the messaging house, the offer, the CTA, where each video runs, KPIs. Budget TBD until you give it.", BLUE),
+             ("Video Reel Concept", "Two or three concept routes, each with its hook, big idea, visual style and tone, and why it fits the positioning. You pick one.", VIOLET),
+             ("Video Reel Script", "A timed script: the hook in the first 3 seconds, the beats, voice-over, on-screen text, shots, music notes, the end card. 15, 30 and 60 second versions.", PINK),
+             ("Storyboard & Cut-Down Plan", "Scene by scene, then every cut-down: 16:9 and 9:16, lengths, captions and safe zones for each channel.", TEAL)]
+    x0, gap = 48, 22
+    w = (W - 2 * x0 - 3 * gap) / 4
+    y, h = 132, 250
+    for i, (t, sub, col) in enumerate(steps):
+        x = x0 + i * (w + gap)
+        b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" rx="16" fill="{PANEL}" stroke="{LINE}"/>')
+        b.append(f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="4" rx="2" fill="{col}"/>')
+        b.append(f'<circle cx="{x+36:.1f}" cy="{y+44}" r="20" fill="{col}" fill-opacity="0.16" stroke="{col}"/>')
+        b.append(f'<text x="{x+36:.1f}" y="{y+50}" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="700" fill="{col}">{i+1}</text>')
+        b.append(f'<text x="{x+20:.1f}" y="{y+96}" font-family="{SANS}" font-size="19" font-weight="700" fill="{PAPER}">{esc(t)}</text>')
+        for k, ln in enumerate(wrap(sub, 36)[:5]):
+            b.append(f'<text x="{x+20:.1f}" y="{y+128+k*20}" font-family="{SANS}" font-size="13.5" fill="{MUTED}">{esc(ln)}</text>')
+        if i < 3:
+            b.append(f'<path d="M{x+w+4:.1f} {y+h/2-6} L{x+w+gap-4:.1f} {y+h/2} L{x+w+4:.1f} {y+h/2+6}" fill="none" stroke="{VIOLET}" stroke-width="2" stroke-linejoin="round"/>')
+    cy = y + h + 34
+    chip(b, 48, cy, "Each one: your answers, draft, your review, Governance Check, approved", BLUE, dash=False)
+    chip(b, 48, cy + 46, "Optional: a video tool connector (Adobe, Canva, YouTube, Vimeo) if you have one. Without it you get the documents", AMBER)
+    chip(b, 900, cy, "Results tracked by the Campaign Tracker, from real data only", TEAL, dash=False)
+    write("video-campaign-flow.svg", frame(W, H, "\n".join(b),
+        "The Video Campaign Agent's four deliverables",
+        "1. Video Campaign Brief. 2. Video Reel Concept: two or three routes, the PMM picks one. 3. Video Reel Script: timed, in 15, 30 and 60 second versions. "
+        "4. Storyboard and Cut-Down Plan: scenes and every platform version. Each runs the five task steps. A video tool connector is optional; the Campaign Tracker tracks results from real data."))
+
+
+hero(); lifecycle(); how(); loop(); layers(); capabilities(); user_workflow(); task_steps(); video_flow(); icon()
 print("ok")

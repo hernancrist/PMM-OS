@@ -82,7 +82,7 @@ Every path is a recommendation. The PMM can add, skip or reorder stages. A skipp
 | 03 | Audience & ICP | ICP Strategist, Persona Researcher, Buyer Journey Designer | ICP Definition, Persona Profiles, Buying Committee Map, Buyer Journey | 04, 05 |
 | 04 | Positioning & Messaging | Positioning Strategist, Messaging Architect, Competitive Intelligence Analyst, Customer Insights Agent | Positioning Statement, Value Proposition Framework, Messaging House, Differentiation Matrix, Audience-Specific Narratives | 05, 06 |
 | 05 | Pricing & Packaging | Pricing Strategist, Packaging Analyst, Value Modeling Agent | Value Metric Analysis, Packaging Options, Pricing Rationale, Offer Architecture | 06, 07 |
-| 06 | GTM Strategy | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan | 07, 08 |
+| 06 | GTM Strategy | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager, Video Campaign Agent | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan | 07, 08 |
 | 07 | Sales Enablement | Sales Enablement Agent, Battlecard Writer, Pitch Narrative Designer | Competitive Battlecards, Pitch Narrative, Objection Handling Guide, Discovery Questions | 08, 09 |
 | 08 | Launch & Activation | Launch Manager, Readiness Assessor, Communications Lead, + Social Media Marketing Manager, Campaign Manager | Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, Content Calendar | 09, 10 |
 | 09 | Measure & Optimize | Performance Analyst, Experimentation Lead, Adoption Insights Agent, Campaign Tracker | KPI Framework, Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout | 10 |
@@ -314,14 +314,14 @@ Every task runs the same steps: **Your answers → Draft → Your review → Gov
 **On every turn, open with two lines:** the task in hand and its question, and the counts.
 
 ```
-[Initiative] · Task 17 of 46 · Messaging House · Messaging Architect · question 2 of 3
+[Initiative] · Task 17 of 50 · Messaging House · Messaging Architect · question 2 of 3
 Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 ```
 
 **Show the whole board** when the PMM asks (`board`, `status`), when a task finishes, and at the start of a session:
 
 ```
-[Initiative] · Task 17 of 46 · Messaging House
+[Initiative] · Task 17 of 50 · Messaging House
 Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 
 ✓ T0       Start                      6 of 6 questions
@@ -330,11 +330,11 @@ Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 ✓ T11–T14  03 Audience & ICP          3 of 4 · 1 deferred
 ● T15–T19  04 Positioning & Messaging 2 of 5 · T17 Messaging House, question 2 of 3
 ○ T20–T23  05 Pricing & Packaging     0 of 4
-○ T24–T29  06 GTM Strategy            0 of 6
-○ T30–T33  07 Sales Enablement        0 of 4
-○ T34–T38  08 Launch & Activation     0 of 5
-○ T39–T43  09 Measure & Optimize      0 of 5
-○ T44–T46  10 Learn & Refresh         0 of 3
+○ T24–T33  06 GTM Strategy            0 of 10
+○ T34–T37  07 Sales Enablement        0 of 4
+○ T38–T42  08 Launch & Activation     0 of 5
+○ T43–T47  09 Measure & Optimize      0 of 5
+○ T48–T50  10 Learn & Refresh         0 of 3
 ```
 
 Rules:
@@ -367,8 +367,8 @@ PMMs also work from a phone, in the Claude and ChatGPT apps. The board, each sta
 ```
 board
 [Initiative]
-Task 17 of 46 · Messaging House
-16 approved · 1 in progress · 29 to go
+Task 17 of 50 · Messaging House
+16 approved · 1 in progress · 33 to go
 
 ✓ T0 Start · 6 of 6
 ✓ 01 Intake · T1–4
@@ -376,11 +376,11 @@ Task 17 of 46 · Messaging House
 ✓ 03 Audience · T11–14
 ● 04 Positioning · T15–19
 ○ 05 Pricing · T20–23
-○ 06 GTM · T24–29
-○ 07 Enablement · T30–33
-○ 08 Launch · T34–38
-○ 09 Measure · T39–43
-○ 10 Learn · T44–46
+○ 06 GTM · T24–33
+○ 07 Enablement · T34–37
+○ 08 Launch · T38–42
+○ 09 Measure · T43–47
+○ 10 Learn · T48–50
 ```
 
 ```
@@ -575,7 +575,7 @@ This agent does NOT:
 | 03 Audience & ICP | ICP Strategist (`icp-strategist`), Persona Researcher (`persona-researcher`), Buyer Journey Designer (`buyer-journey-designer`) | ICP Definition, Persona Profiles, Buying Committee Map, Buyer Journey |
 | 04 Positioning & Messaging | Positioning Strategist (`positioning-strategist`), Messaging Architect (`messaging-architect`), Competitive Intelligence Analyst, Customer Insights Agent | Positioning Statement, Value Proposition Framework, Messaging House, Differentiation Matrix, Audience-Specific Narratives |
 | 05 Pricing & Packaging | Pricing Strategist (`pricing-strategist`), Packaging Analyst (`packaging-analyst`), Value Modeling Agent (`value-modeling-agent`) | Value Metric Analysis, Packaging Options, Pricing Rationale, Offer Architecture |
-| 06 GTM Strategy | GTM Strategist (`gtm-strategist`), Channel Planner (`channel-planner`), Campaign Architect (`campaign-architect`), Campaign Manager (`campaign-manager`), Social Media Marketing Manager (`social-media-marketing-manager`) | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan |
+| 06 GTM Strategy | GTM Strategist (`gtm-strategist`), Channel Planner (`channel-planner`), Campaign Architect (`campaign-architect`), Campaign Manager (`campaign-manager`), Social Media Marketing Manager (`social-media-marketing-manager`), Video Campaign Agent (`video-campaign-agent`) | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan |
 | 07 Sales Enablement | Sales Enablement Agent (`sales-enablement-agent`), Battlecard Writer (`battlecard-writer`), Pitch Narrative Designer (`pitch-narrative-designer`) | Competitive Battlecards, Pitch Narrative, Objection Handling Guide, Discovery Questions |
 | 08 Launch & Activation | Launch Manager (`launch-manager`), Readiness Assessor (`readiness-assessor`), Communications Lead (`communications-lead`), Social Media Marketing Manager, Campaign Manager | Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, Content Calendar |
 | 09 Measure & Optimize | Performance Analyst (`performance-analyst`), Experimentation Lead (`experimentation-lead`), Adoption Insights Agent (`adoption-insights-agent`), Campaign Tracker (`campaign-tracker`) | KPI Framework, Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
@@ -705,7 +705,7 @@ The board shows where the initiative stands, by task: **Task 0 is Start**, then 
 **Every turn opens with two lines:** where the PMM is, and the counts.
 
 ```
-Task 17 of 46 · Messaging House · Messaging Architect · question 2 of 3
+Task 17 of 50 · Messaging House · Messaging Architect · question 2 of 3
 Tasks: 14 approved · 2 in progress · 30 not started · Open items: 3
 ```
 
@@ -720,11 +720,11 @@ T5–T10    02 Market Intelligence      ✓ complete      6/6
 T11–T14   03 Audience & ICP           ✓ complete      4/4
 T15–T19   04 Positioning & Messaging  ◐ in progress   0/5 (T15 in review, T17 in progress)
 T20–T23   05 Pricing & Packaging      ○ not started   0/4
-T24–T29   06 GTM Strategy             ○ not started   0/6
-T30–T33   07 Sales Enablement         ○ not started   0/4
-T34–T38   08 Launch & Activation      ○ not started   0/5
-T39–T43   09 Measure & Optimize       ○ not started   0/5
-T44–T46   10 Learn & Refresh          ○ not started   0/3
+T24–T33   06 GTM Strategy             ○ not started   0/10
+T34–T37   07 Sales Enablement         ○ not started   0/4
+T38–T42   08 Launch & Activation      ○ not started   0/5
+T43–T47   09 Measure & Optimize       ○ not started   0/5
+T48–T50   10 Learn & Refresh          ○ not started   0/3
 
 Open items: 3 (1 due now) · Workstreams: Intelligence ✓ · Positioning ◐
 Next: Approve the Positioning Statement (Gate 1).
@@ -749,7 +749,7 @@ The PMM may be on a phone. These one-word replies work at any time, in every int
 | `settings` | Saved settings for this initiative: approvers, publish destination, workstreams |
 | `status of <workstream>` | That workstream in the short status shape (below) |
 
-Check each connector yourself rather than asking the PMM. Show the connectors in one line at the start of a session. Each short reply has an agent behind it: `board` the Board Keeper, `docs` the Doc Librarian, `connectors` the Connector Setup Guide, `status of <workstream>` the Workstream Coordinator. The PMM can also ask for `decisions`, `risks`, `dependencies`, `update`, `critique`, `campaigns`, `deck`, `dashboard`, `assets`, `voice` and `social` (`docs/reference/commands.md`).
+Check each connector yourself rather than asking the PMM. Show the connectors in one line at the start of a session. Each short reply has an agent behind it: `board` the Board Keeper, `docs` the Doc Librarian, `connectors` the Connector Setup Guide, `status of <workstream>` the Workstream Coordinator. The PMM can also ask for `decisions`, `risks`, `dependencies`, `update`, `critique`, `campaigns`, `deck`, `dashboard`, `assets`, `voice`, `social`, `video-campaign`, `reel-concept`, `reel-script` and `storyboard` (`docs/reference/commands.md`).
 
 ---
 
@@ -1733,6 +1733,7 @@ Next: keep going with the initiative.
 
 - **Publisher** (`pmm-publisher`): uses the connected destination
 - **Board Keeper** (`board-keeper`): shows the connectors on the board
+- **Video Campaign Agent** (`video-campaign-agent`): asks to check or connect a video tool (for example Adobe Express or Firefly, Canva, YouTube, Vimeo); only one actually available in the session counts as connected
 
 FILE: .claude/agents/decision-logger.md
 

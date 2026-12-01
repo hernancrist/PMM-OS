@@ -14,7 +14,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 
 **Contributors:** Campaign Manager (`campaign-manager`)
 
-**Builds on:** [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Execution Timeline](execution-timeline.md) (08)
+**Builds on:** [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Storyboard & Cut-Down Plan](../06-gtm-strategy/storyboard-cut-down-plan.md) (06) · [Execution Timeline](execution-timeline.md) (08)
 
 **Informs:** [Campaign Tracker](../09-measure-optimize/campaign-tracker.md) (09)
 

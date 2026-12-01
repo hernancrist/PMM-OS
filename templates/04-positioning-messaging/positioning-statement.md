@@ -16,7 +16,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 
 **Builds on:** [ICP Definition](../03-audience-icp/icp-definition.md) (03) · [Competitor Profiles](../02-market-intelligence/competitor-profiles.md) (02) · [Customer Insight Synthesis](../02-market-intelligence/customer-insight-synthesis.md) (02) · [Market Landscape](../02-market-intelligence/market-landscape.md) (02) · [Trend Brief](../02-market-intelligence/trend-brief.md) (02)
 
-**Informs:** [Value Proposition Framework](../04-positioning-messaging/value-proposition-framework.md) (04) · [Differentiation Matrix](../04-positioning-messaging/differentiation-matrix.md) (04) · [Messaging House](../04-positioning-messaging/messaging-house.md) (04) · [Pricing Rationale](../05-pricing-packaging/pricing-rationale.md) (05) · [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06) · [Competitive Battlecards](../07-sales-enablement/competitive-battlecards.md) (07) · [External Announcement Draft](../08-launch-activation/external-announcement-draft.md) (08)
+**Informs:** [Value Proposition Framework](../04-positioning-messaging/value-proposition-framework.md) (04) · [Differentiation Matrix](../04-positioning-messaging/differentiation-matrix.md) (04) · [Messaging House](../04-positioning-messaging/messaging-house.md) (04) · [Pricing Rationale](../05-pricing-packaging/pricing-rationale.md) (05) · [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06) · [Video Reel Concept](../06-gtm-strategy/video-reel-concept.md) (06) · [Competitive Battlecards](../07-sales-enablement/competitive-battlecards.md) (07) · [External Announcement Draft](../08-launch-activation/external-announcement-draft.md) (08)
 
 ## Next Action
 [One action, one owner.]

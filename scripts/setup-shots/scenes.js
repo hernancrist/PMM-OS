@@ -1,7 +1,8 @@
 // PMM OS setup illustrations. Each scene draws a Claude-like screen (an illustration, not a
 // screenshot) and puts one numbered callout on the thing to click. No real user data: the
 // account is "You", there are no real chats, names or emails.
-// Wording follows README.md (Quick Start, Path A and Path B), claude-ai/README.md and
+// The gpt-* scenes draw a ChatGPT-like screen the same way, for Path D (the ChatGPT plugin).
+// Wording follows README.md (Quick Start, Path A, Path B and Path D), chatgpt/README.md, claude-ai/README.md and
 // .claude/skills/guided-workflow.md (Start question 1 and 2).
 
 var Q1 = 'What are you working on?';
@@ -56,13 +57,13 @@ function chatQ1(picked) {
     '<div class="note">Tap a choice, or type your own words.</div></div>';
 }
 
-function boardQ2() {
+function boardQ2(host) {
   return '<div class="board"><div class="bh"><span class="lg"></span>PMM OS <span class="k">BOARD</span></div>' +
     '<div class="card" data-t="board2"><div class="eye"><span>Task 0 · Start · PMM Orchestrator</span>' +
     '<span class="qn">Question 2 of 6<span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></span></div>' +
     '<div class="bq">' + Q2 + '</div>' +
     '<div class="ans">Your answer goes here, in your own words.</div>' +
-    '<div class="hint">Answer in your Claude chat. This board follows along.</div>' +
+    '<div class="hint">Answer in your ' + (host || 'Claude') + ' chat. This board follows along.</div>' +
     '<div class="done"><span class="ck"></span>Question 1 · What are you working on? · Launch a New B2B SaaS Product</div>' +
     '</div></div>';
 }
@@ -74,6 +75,38 @@ function panel(inner, title) {
 function term(lines) {
   return '<div class="term"><div class="bar"><i></i><i></i><i></i><span class="tt">Terminal · claude · your-initiatives-folder</span></div>' +
     '<div class="tbody">' + lines + '</div></div>';
+}
+
+function gptSide(on) {
+  function nav(label, id) {
+    return '<div class="nav' + (on === label ? ' on' : '') + '"' + (id ? ' data-t="' + id + '"' : '') + '><span class="ic"></span>' + label + '</div>';
+  }
+  return '<div class="side"><div class="brand">ChatGPT</div>' +
+    nav('New chat', 'newchat') + nav('Search chats') + nav('Library') + nav('Plugins', 'plugins') + nav('Projects') +
+    '<div class="sec">Chats</div><div class="ph" style="width:70%"></div><div class="ph" style="width:55%"></div><div class="ph" style="width:62%"></div>' +
+    '<div class="grow"></div><div class="you"><span class="av">Y</span>You</div></div>';
+}
+
+function gptWindow(on, main, url) {
+  return '<div class="window gpt"><div class="bar"><i></i><i></i><i></i><span class="url">' + (url || 'chatgpt.com') + '</span></div>' +
+    '<div class="app">' + gptSide(on) + '<div class="main">' + main + '</div></div></div>';
+}
+
+function gptComposer(text, sendId) {
+  return '<div class="composer"><div class="ta' + (text ? ' typed' : '') + '">' + (text || 'Ask anything') + '</div>' +
+    '<div class="row"><span class="plus"></span><span class="send' + (text ? '' : ' dim') + '"' + (sendId ? ' data-t="' + sendId + '"' : '') + '></span></div></div>';
+}
+
+function gptPlugins(extra) {
+  return '<div class="page"><h1>Plugins</h1><div class="sub">Plugins add skills, apps and tools to ChatGPT.</div>' +
+    '<div class="tabs"><span class="on">Plugins</span><span>Skills</span></div>' +
+    '<div class="toolbar"><div class="search">Search plugins</div><span class="btn dark" data-t="add">+ Add</span></div>' + (extra || '') + '</div>';
+}
+
+function numbered() {
+  return '<ol class="nums">' + CHOICES.map(function (c) {
+    return '<li>' + c[0] + (c[1] ? ' <span class="r">Recommended</span>' : '') + '</li>';
+  }).join('') + '</ol>';
 }
 
 var SCENES = {
@@ -135,6 +168,60 @@ var SCENES = {
       panel(boardQ2()) + '</div>'),
     call: { t: 'reply', n: 8, at: 'l', tip: 'Board updates by itself', tipFor: 'board2', tipAt: 'below' }
   },
+  'gpt-1-download-plugin': {
+    no: 'Step 1', cap: 'Download <b>pmm-os-chatgpt-plugin.zip</b> from GitHub',
+    html: '<div class="window gpt"><div class="bar"><i></i><i></i><i></i><span class="url">github.com/hernancrist/PMM-OS</span></div>' +
+      '<div class="gh"><div class="crumbs">PMM-OS / chatgpt / <b>pmm-os-chatgpt-plugin.zip</b></div>' +
+      '<div class="file"><div class="fh"><span>415 KB</span><span class="btn small" data-t="dl">Download raw file</span></div>' +
+      '<div class="fb">View raw<br><span>This file is the PMM OS plugin for ChatGPT.</span></div></div></div></div>',
+    call: { t: 'dl', n: 1, at: 'l', tip: 'Keep it as a .zip file', tipFor: 'dl', tipAt: 'below' }
+  },
+  'gpt-2-open-plugins': {
+    no: 'Step 2', cap: 'In ChatGPT, open <b>Plugins</b> in the left sidebar',
+    html: gptWindow('', '<div class="hello"><h2>What can I help with?</h2>' + gptComposer('') + '</div>'),
+    call: { t: 'plugins', n: 2, at: 'r', tip: 'Not there? Open Settings, then Plugins', tipAt: 'right' }
+  },
+  'gpt-3-upload-archive': {
+    no: 'Step 3', cap: 'Choose <b>Add</b>, then <b>Upload plugin archive</b>',
+    html: gptWindow('Plugins', gptPlugins('<div class="empty">Your plugins show here</div>') +
+      '<div class="menu"><div class="hi" data-t="upload">Upload plugin archive</div><div>Browse plugins</div></div>'),
+    call: { t: 'upload', n: 3, at: 'l' }
+  },
+  'gpt-4-install': {
+    no: 'Step 4', cap: 'Pick the file, then <b>Add plugin</b> and <b>Install plugin</b>',
+    html: gptWindow('Plugins', gptPlugins('<div class="empty"></div>') + '<div class="shade"></div>' +
+      '<div class="dialog"><h3>Upload plugin archive</h3><p>A ZIP file with a plugin inside.</p>' +
+      '<div class="opt"><span class="oi zip"></span><div><b>pmm-os-chatgpt-plugin.zip</b><span>PMM OS · skills: pmm-os</span></div></div>' +
+      '<div class="actions"><span class="btn small">Cancel</span><span class="btn small dark" data-t="addplug">Add plugin</span></div></div>'),
+    call: { t: 'addplug', n: 4, at: 'r', tip: 'Then Install plugin', tipFor: 'addplug', tipAt: 'below' }
+  },
+  'gpt-5-start-pmm-os': {
+    no: 'Step 5', cap: 'Open a <b>new chat</b> and type <b>"Start PMM OS"</b>',
+    html: gptWindow('New chat', '<div class="hello"><h2>What can I help with?</h2>' + gptComposer('Start PMM OS', 'send') + '</div>'),
+    call: { t: 'send', n: 5, at: 'r', tip: 'First: New chat', tipFor: 'newchat' }
+  },
+  'gpt-6-question-and-board': {
+    no: 'Step 6', cap: 'ChatGPT asks Question 1 of 6 and gives you the <b>board file</b>',
+    html: gptWindow('', '<div class="chat"><div class="title">Start PMM OS</div><div class="msgs">' +
+      '<div class="um">Start PMM OS</div>' +
+      '<div class="cm"><div class="filecard" data-t="boardfile"><span class="fi"></span><div><b>pmm-os-board.html</b><span>PMM OS Board · open it in a new browser tab</span></div></div>' +
+      '<div class="meta">Task 0 · Start · Question 1 of 6</div>' +
+      '<div class="q">' + Q1 + '</div>' + numbered() +
+      '<div class="note" data-t="nums">Reply with a number, or type your own words.</div></div></div>' +
+      '<div class="mini">Message ChatGPT<span class="send dim"></span></div></div>'),
+    call: { t: 'boardfile', n: 6, at: 'l', tip: 'Reply with a number', tipFor: 'nums' }
+  },
+  'gpt-7-board-beside-chat': {
+    no: 'Step 7', cap: 'Open the board beside ChatGPT. Reply <b>1</b>: you are on Question 2',
+    html: gptWindow('', '<div class="app" style="height:100%"><div class="chat"><div class="title">Start PMM OS</div><div class="msgs">' +
+      '<div class="um" data-t="reply">1</div>' +
+      '<div class="cm"><div class="meta">Task 0 · Start · Question 2 of 6</div>' +
+      '<div style="color:#6f6b63;margin-bottom:6px">Got it: launching a new B2B SaaS product.</div>' +
+      '<div class="q">' + Q2 + '</div><div class="note">Type your answer, or "I don\'t know yet". Say <b>board</b> for a fresh board file.</div></div></div>' +
+      '<div class="mini">Message ChatGPT<span class="send dim"></span></div></div>' +
+      panel(boardQ2('ChatGPT'), 'pmm-os-board.html').replace('>Artifact<', '>Browser tab<') + '</div>'),
+    call: { t: 'reply', n: 7, at: 'l', tip: 'Fresh copy at every step', tipFor: 'board2', tipAt: 'below' }
+  },
   'cc-1-marketplace-add': {
     no: 'Claude Code 1', cap: 'Add the marketplace',
     html: term('<div class="dim">Open Claude Code in the folder where your initiatives will live, then type:</div><br>' +
@@ -146,7 +233,7 @@ var SCENES = {
     no: 'Claude Code 2', cap: 'Install the plugin',
     html: term('<div class="dim">Then type:</div><br>' +
       '<div class="box"><span class="pr">&gt;</span> <span class="cmd" data-t="cmd">/plugin install pmm-os@pmm-os</span><span class="curs"></span></div>' +
-      '<div class="dim">Press Enter. All 48 agents and 36 commands are now /pmm-os:&lt;command&gt;.</div>'),
+      '<div class="dim">Press Enter. All 49 agents and 40 commands are now /pmm-os:&lt;command&gt;.</div>'),
     call: { t: 'cmd', n: 2, at: 'tl' }
   },
   'cc-3-guide': {
@@ -160,6 +247,7 @@ var SCENES = {
   }
 };
 
+var OVERVIEWS = {};
 var OVERVIEW = [
   ['step-1-open-plugins', 'Open Plugins'],
   ['step-2-add-marketplace', 'Add, then Add marketplace'],
@@ -170,6 +258,16 @@ var OVERVIEW = [
   ['step-7-board-beside-chat', 'The board opens beside the chat'],
   ['step-8-answer', 'Tap a choice to answer']
 ];
+OVERVIEWS['setup-overview'] = { no: '8 steps', cap: 'Add PMM OS to Claude, then say <b>"Start PMM OS"</b>', list: OVERVIEW };
+OVERVIEWS['setup-overview-chatgpt'] = { no: '7 steps', cap: 'Add PMM OS to ChatGPT, then say <b>"Start PMM OS"</b>', list: [
+  ['gpt-1-download-plugin', 'Download the plugin file'],
+  ['gpt-2-open-plugins', 'Open Plugins'],
+  ['gpt-3-upload-archive', 'Add, then Upload plugin archive'],
+  ['gpt-4-install', 'Add plugin, then Install'],
+  ['gpt-5-start-pmm-os', 'New chat: "Start PMM OS"'],
+  ['gpt-6-question-and-board', 'Question 1 and the board file'],
+  ['gpt-7-board-beside-chat', 'Board beside the chat']
+] };
 
 function place(call) {
   var frame = document.getElementById('frame').getBoundingClientRect();
@@ -207,14 +305,15 @@ function place(call) {
 function render() {
   var name = new URLSearchParams(location.search).get('s') || 'step-1-open-plugins';
   var frame = document.getElementById('frame'), stage = document.getElementById('stage');
-  if (name === 'setup-overview') {
+  if (OVERVIEWS[name]) {
+    var ov = OVERVIEWS[name];
     frame.className = 'frame wide';
-    document.getElementById('stepno').textContent = '8 steps';
-    document.getElementById('cap').innerHTML = 'Add PMM OS to Claude, then say <b>"Start PMM OS"</b>';
-    stage.innerHTML = '<div class="ov">' + OVERVIEW.map(function (o, i) {
+    document.getElementById('stepno').textContent = ov.no;
+    document.getElementById('cap').innerHTML = ov.cap;
+    stage.innerHTML = '<div class="ov">' + ov.list.map(function (o, i) {
       return '<div class="cell"><img class="thumb" src="../../docs/images/setup/' + o[0] + '.png" alt="">' +
         '<div class="lbl"><span class="n">' + (i + 1) + '</span>' + o[1] + '</div>' +
-        (i % 4 !== 3 ? '<div class="arrow">→</div>' : '') + '</div>';
+        (i % 4 !== 3 && i < ov.list.length - 1 ? '<div class="arrow">→</div>' : '') + '</div>';
     }).join('') + '</div>';
     return;
   }

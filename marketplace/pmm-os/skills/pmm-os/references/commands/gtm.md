@@ -23,7 +23,7 @@ In a chat, "start gtm strategy" or "do stage 6" is the same request.
 | Argument | Required | Description |
 |----------|----------|-------------|
 | `--initiative` | No | Initiative slug (defaults to the current one) |
-| `--deliverable` | No | Do one deliverable only: `gtm-plan`, `channel-strategy`, `campaign-framework`, `launch-tiering`, `campaign-brief`, `social-media-plan` |
+| `--deliverable` | No | Do one deliverable only: `gtm-plan`, `channel-strategy`, `campaign-framework`, `launch-tiering`, `campaign-brief`, `social-media-plan`, `video-campaign-brief`, `video-reel-concept`, `video-reel-script`, `storyboard-cut-down-plan` |
 
 ## Deliverables
 
@@ -35,6 +35,10 @@ In a chat, "start gtm strategy" or "do stage 6" is the same request.
 | Launch Tiering | `references/templates/06-gtm-strategy/launch-tiering.md` | `initiatives/<slug>/06-gtm-strategy/launch-tiering.md` |
 | Campaign Brief | `references/templates/06-gtm-strategy/campaign-brief.md` | `initiatives/<slug>/06-gtm-strategy/campaign-brief.md` |
 | Social Media Plan | `references/templates/06-gtm-strategy/social-media-plan.md` | `initiatives/<slug>/06-gtm-strategy/social-media-plan.md` |
+| Video Campaign Brief | `references/templates/06-gtm-strategy/video-campaign-brief.md` | `initiatives/<slug>/06-gtm-strategy/video-campaign-brief.md` |
+| Video Reel Concept | `references/templates/06-gtm-strategy/video-reel-concept.md` | `initiatives/<slug>/06-gtm-strategy/video-reel-concept.md` |
+| Video Reel Script | `references/templates/06-gtm-strategy/video-reel-script.md` | `initiatives/<slug>/06-gtm-strategy/video-reel-script.md` |
+| Storyboard & Cut-Down Plan | `references/templates/06-gtm-strategy/storyboard-cut-down-plan.md` | `initiatives/<slug>/06-gtm-strategy/storyboard-cut-down-plan.md` |
 
 **Output:** An orchestrated plan that sets the scope for enablement and launch.
 
@@ -57,6 +61,7 @@ After this stage, 07 Sales Enablement and 08 Launch & Activation preparation can
 - `references/agents/campaign-architect.md` (Campaign Architect): Campaign Framework
 - `references/agents/campaign-manager.md` (Campaign Manager): a Campaign Brief per campaign (also `/pmm-os:campaign`)
 - `references/agents/social-media-marketing-manager.md` (Social Media Marketing Manager): Social Media Plan (also `/pmm-os:social`)
+- `references/agents/video-campaign-agent.md` (Video Campaign Agent): Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan (also `/pmm-os:video-campaign`, `/pmm-os:reel-concept`, `/pmm-os:reel-script`, `/pmm-os:storyboard`)
 - `references/agents/governance-check.md` (Governance Check): checks each deliverable before approval
 
 ## Approval

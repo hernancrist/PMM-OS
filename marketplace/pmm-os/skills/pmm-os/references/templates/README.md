@@ -1,6 +1,6 @@
 # PMM OS Templates
 
-**The 46 deliverable templates, one folder per stage, with the AI agent that owns each.**
+**The 50 deliverable templates, one folder per stage, with the AI agent that owns each.**
 
 ## Description
 Each template is the skeleton an agent fills in with the PMM. Every one follows `references/docs/document-format.md`: Title, Subtitle, the header table (Initiative, Stage, Owner, Status, Last updated), TL;DR, Description (with contributors, what it builds on and what it informs) and Next Action; then the template's own sections and Open Items; then Sources and Assumptions and the Approval table. Templates use bracketed placeholders and short prompts instead of sample content, and every fact cites a source or is labeled an assumption. The stage playbooks in `references/playbooks/stage-*.md` say who works on what, in which order.
@@ -38,6 +38,10 @@ Each template is the skeleton an agent fills in with the PMM. Every one follows 
 | 06 GTM Strategy | Launch Tiering | GTM Strategist | — | [06-gtm-strategy/launch-tiering.md](06-gtm-strategy/launch-tiering.md) |
 | 06 GTM Strategy | Campaign Brief | Campaign Manager | Campaign Architect | [06-gtm-strategy/campaign-brief.md](06-gtm-strategy/campaign-brief.md) |
 | 06 GTM Strategy | Social Media Plan | Social Media Marketing Manager | Campaign Manager | [06-gtm-strategy/social-media-plan.md](06-gtm-strategy/social-media-plan.md) |
+| 06 GTM Strategy | Video Campaign Brief | Video Campaign Agent | Campaign Manager | [06-gtm-strategy/video-campaign-brief.md](06-gtm-strategy/video-campaign-brief.md) |
+| 06 GTM Strategy | Video Reel Concept | Video Campaign Agent | — | [06-gtm-strategy/video-reel-concept.md](06-gtm-strategy/video-reel-concept.md) |
+| 06 GTM Strategy | Video Reel Script | Video Campaign Agent | — | [06-gtm-strategy/video-reel-script.md](06-gtm-strategy/video-reel-script.md) |
+| 06 GTM Strategy | Storyboard & Cut-Down Plan | Video Campaign Agent | Social Media Marketing Manager | [06-gtm-strategy/storyboard-cut-down-plan.md](06-gtm-strategy/storyboard-cut-down-plan.md) |
 | 07 Sales Enablement | Competitive Battlecards | Battlecard Writer | Competitive Intelligence Analyst | [07-sales-enablement/competitive-battlecards.md](07-sales-enablement/competitive-battlecards.md) |
 | 07 Sales Enablement | Pitch Narrative | Pitch Narrative Designer | — | [07-sales-enablement/pitch-narrative.md](07-sales-enablement/pitch-narrative.md) |
 | 07 Sales Enablement | Objection Handling Guide | Sales Enablement Agent | Battlecard Writer | [07-sales-enablement/objection-handling-guide.md](07-sales-enablement/objection-handling-guide.md) |
@@ -50,7 +54,7 @@ Each template is the skeleton an agent fills in with the PMM. Every one follows 
 | 09 Measure & Optimize | KPI Framework | Performance Analyst | Adoption Insights Agent | [09-measure-optimize/kpi-framework.md](09-measure-optimize/kpi-framework.md) |
 | 09 Measure & Optimize | Performance Dashboard Spec | Performance Analyst | Adoption Insights Agent | [09-measure-optimize/performance-dashboard-spec.md](09-measure-optimize/performance-dashboard-spec.md) |
 | 09 Measure & Optimize | Experiment Plan | Experimentation Lead | — | [09-measure-optimize/experiment-plan.md](09-measure-optimize/experiment-plan.md) |
-| 09 Measure & Optimize | Campaign Tracker | Campaign Tracker | Campaign Manager, Social Media Marketing Manager | [09-measure-optimize/campaign-tracker.md](09-measure-optimize/campaign-tracker.md) |
+| 09 Measure & Optimize | Campaign Tracker | Campaign Tracker | Campaign Manager, Social Media Marketing Manager, Video Campaign Agent | [09-measure-optimize/campaign-tracker.md](09-measure-optimize/campaign-tracker.md) |
 | 09 Measure & Optimize | Results Readout | Performance Analyst | Adoption Insights Agent, Experimentation Lead | [09-measure-optimize/results-readout.md](09-measure-optimize/results-readout.md) |
 | 10 Learn & Refresh | Launch Retrospective | Retrospective Facilitator | — | [10-learn-refresh/launch-retrospective.md](10-learn-refresh/launch-retrospective.md) |
 | 10 Learn & Refresh | Win/Loss Synthesis | Win/Loss Analyst | — | [10-learn-refresh/win-loss-synthesis.md](10-learn-refresh/win-loss-synthesis.md) |

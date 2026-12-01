@@ -10,8 +10,8 @@ installs it. The layout mirrors Product OS:
 
     marketplace/pmm-os/
       .claude-plugin/plugin.json, icon.png
-      agents/<name>.md            the 48 agents, installed as subagents
-      commands/<name>.md          the 36 commands, run as /pmm-os:<name>
+      agents/<name>.md            the 49 agents, installed as subagents
+      commands/<name>.md          the 40 commands, run as /pmm-os:<name>
       skills/pmm-os/SKILL.md      one skill that carries all of PMM OS
       skills/pmm-os/references/   agents, playbooks, commands, templates, docs, index.md
       skills/pmm-os/assets/       the PMM OS Board page, carried as pmm-os-board.txt (plugin
@@ -55,14 +55,14 @@ MARKETPLACE = os.path.join(ROOT, ".claude-plugin", "marketplace.json")
 ICON = os.path.join(ROOT, ".claude-plugin", "icon.png")
 REPO = "https://github.com/hernancrist/PMM-OS"
 BLOB = REPO + "/blob/main/"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 NAME = "pmm-os"
 TITLE = "PMM OS"
 AUTHOR = {"name": "Hernán Cristaldi", "url": "https://github.com/hernancrist"}
 SKILL = "skills/pmm-os/"
 PLUGIN_ROOT = "${CLAUDE_PLUGIN_ROOT}/"
 
-EXPECTED = {"agents": 48, "commands": 36, "templates": 46, "stages": 10}
+EXPECTED = {"agents": 49, "commands": 40, "templates": 50, "stages": 10}
 
 # (repo prefix, path inside the skill). A prefix ending in "/" maps a folder.
 MAP = [

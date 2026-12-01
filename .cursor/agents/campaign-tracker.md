@@ -1,6 +1,6 @@
 ---
 name: campaign-tracker
-description: "Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`."
+description: "Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`."
 model: inherit
 ---
 
@@ -18,7 +18,7 @@ Read these canonical files:
 
 ## Your Responsibilities
 
-- Builds and keeps the Campaign Tracker: one row per campaign across email, paid, social, content, events, webinars, ABM, PR and partner
+- Builds and keeps the Campaign Tracker: one row per campaign across email, paid, social, video, content, events, webinars, ABM, PR and partner
 - In Claude, makes the tracker a live page with a shared database the team updates; elsewhere, keeps the markdown file
 - Reads results from connected tools or the exports the PMM shares, with the source and the date read
 - Lists the decisions campaigns need (extend, pause, shift budget) with an owner

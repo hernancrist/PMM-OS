@@ -42,6 +42,7 @@ This agent does NOT:
 - Choose channels (hand off to Channel Planner (`channel-planner`))
 - Write the asset copy (hand off to Content & Asset Writer (`content-asset-writer`))
 - Plan social media or build the content calendar (hand off to Social Media Marketing Manager (`social-media-marketing-manager`))
+- Plan video: concepts, scripts and storyboards (hand off to Video Campaign Agent (`video-campaign-agent`))
 - Set dates or budgets (the PMM and the named budget owner do)
 - Publish anything (hand off to Governance Check (`governance-check`), then Publisher (`pmm-publisher`))
 
@@ -159,6 +160,7 @@ Next: write the assets on the brief's list.
 
 - **Content & Asset Writer** (`content-asset-writer`): writes the assets on the brief
 - **Social Media Marketing Manager** (`social-media-marketing-manager`): plans and drafts the social side
+- **Video Campaign Agent** (`video-campaign-agent`): plans the video side: brief, concept, script and storyboard
 - **Brand Voice Editor** (`brand-voice-editor`): checks every asset's voice
 - **Campaign Tracker** (`campaign-tracker`): adds the campaign to the live tracker
 - **Launch Manager** (`launch-manager`): fits go-live dates into the Execution Timeline

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that each of the 46 templates has exactly one owner agent, and that the agent's
+"""Check that each of the 50 templates has exactly one owner agent, and that the agent's
 Outputs section agrees with its stage table. Exit 1 on any problem.
 
 Usage:
@@ -36,7 +36,7 @@ for t in sorted(names):
     if len(own[t])!=1: bad.append('BAD outputs %s %s'%(t,own[t]))
     if len(own2[t])!=1: bad.append('BAD stage-table %s %s'%(t,own2[t]))
     if own[t]!=own2[t]: bad.append('MISMATCH %s %s %s'%(t,own[t],own2[t]))
-if len(names)!=46: bad.append('expected 46 templates, found %d'%len(names))
+if len(names)!=50: bad.append('expected 50 templates, found %d'%len(names))
 for b in bad: print(b)
 print('owners: %d templates, %s'%(len(names),'%d problems'%len(bad) if bad else 'each has one owner'))
 sys.exit(1 if bad else 0)

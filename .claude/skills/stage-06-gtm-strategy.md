@@ -35,6 +35,7 @@ When an entry criterion is not met, the PMM Orchestrator names what is missing a
 3. **Campaign Architect** (`campaign-architect`): Writes the Campaign Framework on top of the channels and messaging.
 4. **Campaign Manager** (`campaign-manager`): Writes a Campaign Brief for each campaign in the framework and runs it to go-live.
 5. **Social Media Marketing Manager** (`social-media-marketing-manager`): Writes the Social Media Plan from the channels, the campaigns and the Messaging House.
+6. **Video Campaign Agent** (`video-campaign-agent`): Writes the Video Campaign Brief, the Video Reel Concept routes, the Video Reel Script and the Storyboard & Cut-Down Plan for each video campaign.
 
 Independent Reviewer (`independent-reviewer`) gives each draft a fresh-eyes critique before the PMM reviews it. Governance Check (`governance-check`) reviews every deliverable before the PMM approves it and stays the final gate (`.claude/skills/governance-review.md`). The Publisher (`pmm-publisher`) publishes only approved deliverables.
 
@@ -48,6 +49,10 @@ Independent Reviewer (`independent-reviewer`) gives each draft a fresh-eyes crit
 | 4 | Launch Tiering | GTM Strategist (`gtm-strategist`) | — | `templates/06-gtm-strategy/launch-tiering.md` |
 | 5 | Campaign Brief | Campaign Manager (`campaign-manager`) | Campaign Architect | `templates/06-gtm-strategy/campaign-brief.md` |
 | 6 | Social Media Plan | Social Media Marketing Manager (`social-media-marketing-manager`) | Campaign Manager | `templates/06-gtm-strategy/social-media-plan.md` |
+| 7 | Video Campaign Brief | Video Campaign Agent (`video-campaign-agent`) | Campaign Manager | `templates/06-gtm-strategy/video-campaign-brief.md` |
+| 8 | Video Reel Concept | Video Campaign Agent (`video-campaign-agent`) | — | `templates/06-gtm-strategy/video-reel-concept.md` |
+| 9 | Video Reel Script | Video Campaign Agent (`video-campaign-agent`) | — | `templates/06-gtm-strategy/video-reel-script.md` |
+| 10 | Storyboard & Cut-Down Plan | Video Campaign Agent (`video-campaign-agent`) | Social Media Marketing Manager | `templates/06-gtm-strategy/storyboard-cut-down-plan.md` |
 
 ## How the Stage Runs
 
@@ -62,7 +67,7 @@ Independent Reviewer (`independent-reviewer`) gives each draft a fresh-eyes crit
 ## Parallel Work and Workstreams
 
 - Launch Tiering and Channel Strategy run in parallel once the GTM Plan is in review.
-- Campaign Briefs and the Social Media Plan run in parallel once the Campaign Framework is in review.
+- Campaign Briefs, the Social Media Plan and the Video Campaign Brief run in parallel once the Campaign Framework is in review.
 - Typical workstream name: "GTM".
 - Each chat or person owns one named workstream, reads the board first, and writes only its own part. "Status of <workstream>" works from any chat.
 
@@ -71,6 +76,7 @@ Independent Reviewer (`independent-reviewer`) gives each draft a fresh-eyes crit
 - [ ] GTM Plan and Launch Tiering are approved by the PMM.
 - [ ] Channel Strategy and Campaign Framework are approved, or marked deferred or skipped with a reason.
 - [ ] Each Campaign Brief and the Social Media Plan are approved, or marked deferred or skipped with a reason.
+- [ ] Each video campaign's brief, concept, script and storyboard are approved, or marked deferred or skipped with a reason.
 - [ ] The tier decision is recorded, so Stage 07 and Stage 08 know their scope.
 - [ ] Open items for this stage are on the board with owners.
 

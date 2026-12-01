@@ -38,7 +38,7 @@ run() {
 echo "PMM OS Static Validation"
 echo "========================"
 
-# 1. Counts: 48 agents, 36 commands, 46 templates, 10 stage playbooks
+# 1. Counts: 49 agents, 40 commands, 50 templates, 10 stage playbooks
 log_check "Counts"
 count() { find "$1" -maxdepth "$2" -name "$3" -type f | wc -l | tr -d ' '; }
 AGENTS=$(count .claude/agents 1 '*.md')
@@ -47,10 +47,10 @@ TEMPLATES=$(find templates -mindepth 2 -name '*.md' -type f | wc -l | tr -d ' ')
 STAGES=$(count .claude/skills 1 'stage-*.md')
 CURSOR=$(count .cursor/agents 1 '*.md')
 echo "agents=$AGENTS commands=$COMMANDS templates=$TEMPLATES stage playbooks=$STAGES cursor agents=$CURSOR"
-if [[ "$AGENTS" == 48 && "$COMMANDS" == 36 && "$TEMPLATES" == 46 && "$STAGES" == 10 && "$CURSOR" == 48 ]]; then
-    log_pass "48 agents, 36 commands, 46 templates, 10 stages, 48 Cursor agents"
+if [[ "$AGENTS" == 49 && "$COMMANDS" == 40 && "$TEMPLATES" == 50 && "$STAGES" == 10 && "$CURSOR" == 49 ]]; then
+    log_pass "49 agents, 40 commands, 50 templates, 10 stages, 49 Cursor agents"
 else
-    log_fail "counts differ from 48 / 36 / 46 / 10 / 48"
+    log_fail "counts differ from 49 / 40 / 50 / 10 / 49"
 fi
 
 # 2. No wrong counts anywhere (39, 24 or 35 roles, skills, templates ...)
@@ -125,6 +125,7 @@ print("%d SVG files well-formed" % len(files))
 log_check "Built outputs"
 run "plugin marketplace/pmm-os/ is up to date" python3 scripts/build-plugin.py --check
 run "ChatGPT pack chatgpt/pack/ is up to date" python3 scripts/build-chatgpt-pack.py --check
+run "ChatGPT plugin chatgpt/plugin/ and its zips are up to date" python3 scripts/build-chatgpt-plugin.py --check
 
 # 11. Generators reproduce what is on disk
 log_check "Generators reproduce the content"

@@ -24,7 +24,7 @@ STAGE_AGENTS = {
     "03": ["icp-strategist", "persona-researcher", "buyer-journey-designer"],
     "04": ["positioning-strategist", "messaging-architect"],
     "05": ["pricing-strategist", "packaging-analyst", "value-modeling-agent"],
-    "06": ["gtm-strategist", "channel-planner", "campaign-architect", "campaign-manager", "social-media-marketing-manager"],
+    "06": ["gtm-strategist", "channel-planner", "campaign-architect", "campaign-manager", "social-media-marketing-manager", "video-campaign-agent"],
     "07": ["sales-enablement-agent", "battlecard-writer", "pitch-narrative-designer"],
     "08": ["launch-manager", "readiness-assessor", "communications-lead"],
     "09": ["performance-analyst", "experimentation-lead", "adoption-insights-agent", "campaign-tracker"],

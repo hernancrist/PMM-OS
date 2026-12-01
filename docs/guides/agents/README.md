@@ -1,6 +1,6 @@
 # Agents
 
-> **TL;DR:** PMM OS has 48 agents: 29 stage agents, 4 PMM work agents and 15 system agents. The PMM Orchestrator guides you and activates the right agents for each stage. Each agent asks its questions before it writes, and every deliverable waits for your approval.
+> **TL;DR:** PMM OS has 49 agents: 29 stage agents, 5 PMM work agents and 15 system agents. The PMM Orchestrator guides you and activates the right agents for each stage. Each agent asks its questions before it writes, and every deliverable waits for your approval.
 
 Every deliverable has exactly one owner, listed here and in the template header. Agent files: `.claude/agents/<slug>.md` (Claude Code), `.cursor/agents/<slug>.md` (Cursor). In Claude and ChatGPT, ask for an agent by name: "Act as the Battlecard Writer."
 
@@ -57,6 +57,7 @@ Also in this stage: Competitive Intelligence Analyst and Customer Insights Agent
 | Campaign Architect | `campaign-architect` | Campaign Framework; contributes to each Campaign Brief |
 | Campaign Manager (PMM work agent, 06 to 08) | `campaign-manager` | Campaign Brief: runs each campaign from brief to go-live; contributes to the Social Media Plan, Content Calendar and Campaign Tracker |
 | Social Media Marketing Manager (PMM work agent, 06 to 08) | `social-media-marketing-manager` | Social Media Plan (06), Content Calendar (08), posts drafted from the Messaging House; contributes to the Campaign Tracker |
+| Video Campaign Agent (PMM work agent, 06) | `video-campaign-agent` | Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan: commercial video campaigns for TV and connected TV, YouTube, paid social, reels, shorts and TikTok, and the web hero video; uses a video tool connector only when one is connected; contributes to the Campaign Tracker |
 
 ### 07 Sales Enablement
 
@@ -137,6 +138,6 @@ They run across every stage. None owns a deliverable template.
 | | Count |
 |---|-------|
 | Stage agents (the 10 stages' agents, the PMM Orchestrator included) | 29 |
-| PMM work agents (Discovery Researcher, Campaign Manager, Social Media Marketing Manager, Campaign Tracker) | 4 |
+| PMM work agents (Discovery Researcher, Campaign Manager, Social Media Marketing Manager, Video Campaign Agent, Campaign Tracker) | 5 |
 | System agents (Run the OS 4, Tracking 4, Producers 4, Review 3) | 15 |
-| **Total** | **48** |
+| **Total** | **49** |

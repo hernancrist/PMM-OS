@@ -92,7 +92,7 @@ Upload a stage's agents and templates when you reach it. If you ask for an agent
 | 03 Audience & ICP | `icp-strategist`, `persona-researcher`, `buyer-journey-designer` | `templates/03-audience-icp/` |
 | 04 Positioning & Messaging | `positioning-strategist`, `messaging-architect` | `templates/04-positioning-messaging/` |
 | 05 Pricing & Packaging | `pricing-strategist`, `packaging-analyst`, `value-modeling-agent` | `templates/05-pricing-packaging/` |
-| 06 GTM Strategy | `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager` | `templates/06-gtm-strategy/` |
+| 06 GTM Strategy | `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`, `video-campaign-agent` | `templates/06-gtm-strategy/` |
 | 07 Sales Enablement | `sales-enablement-agent`, `battlecard-writer`, `pitch-narrative-designer` | `templates/07-sales-enablement/` |
 | 08 Launch & Activation | `launch-manager`, `readiness-assessor`, `communications-lead`, `content-asset-writer`, `brand-voice-editor`, `presentation-designer` | `templates/08-launch-activation/` |
 | 09 Measure & Optimize | `performance-analyst`, `experimentation-lead`, `adoption-insights-agent`, `campaign-tracker`, `dashboard-builder` | `templates/09-measure-optimize/` |

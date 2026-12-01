@@ -16,7 +16,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 
 **Builds on:** [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06) · [Channel Strategy](../06-gtm-strategy/channel-strategy.md) (06) · [Messaging House](../04-positioning-messaging/messaging-house.md) (04) · [Audience-Specific Narratives](../04-positioning-messaging/audience-specific-narratives.md) (04)
 
-**Informs:** [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [Execution Timeline](../08-launch-activation/execution-timeline.md) (08) · [Experiment Plan](../09-measure-optimize/experiment-plan.md) (09)
+**Informs:** [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [Video Campaign Brief](../06-gtm-strategy/video-campaign-brief.md) (06) · [Execution Timeline](../08-launch-activation/execution-timeline.md) (08) · [Experiment Plan](../09-measure-optimize/experiment-plan.md) (09)
 
 ## Next Action
 [One action, one owner.]

@@ -1,6 +1,6 @@
 # Commands
 
-> **TL;DR:** In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words ("start positioning", "publish the messaging house") or use a short reply (`board`, `next`, `later`). 36 commands: 12 run the initiative, 6 keep it on track, 8 run PMM work, and 10 run one stage each.
+> **TL;DR:** In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words ("start positioning", "publish the messaging house") or use a short reply (`board`, `next`, `later`). 40 commands: 12 run the initiative, 6 keep it on track, 12 run PMM work, and 10 run one stage each.
 
 ## Short Replies (every platform)
 
@@ -17,7 +17,7 @@
 | `settings` | `/pmm-os:settings` |
 | `status of <workstream>` | `/pmm-os:workstreams --workstream <name>` |
 | `decisions`, `risks`, `dependencies`, `update`, `critique` | The command of the same name |
-| `discovery`, `campaign`, `social`, `campaigns`, `deck`, `dashboard`, `assets`, `voice` | The command of the same name |
+| `discovery`, `campaign`, `social`, `video-campaign`, `reel-concept`, `reel-script`, `storyboard`, `campaigns`, `deck`, `dashboard`, `assets`, `voice` | The command of the same name |
 
 ## Running the Initiative
 
@@ -54,6 +54,10 @@
 | `/pmm-os:discovery` | Plan customer discovery: interviews, surveys, win/loss calls and jobs-to-be-done research. Writes the Discovery Plan and the Interview Guide. | `discovery-researcher` |
 | `/pmm-os:campaign` | Run one campaign end to end: write its Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its decision maker. | `campaign-manager` |
 | `/pmm-os:social` | Plan social media: the Social Media Plan (objectives, channels, pillars, cadence) and the Content Calendar, with posts drafted from the Messaging House. | `social-media-marketing-manager` |
+| `/pmm-os:video-campaign` | Plan a commercial video campaign: the Video Campaign Brief (objective, audience, core message, offer, CTA, channels and formats, budget, KPIs, claims check), then the concept, script and storyboard. | `video-campaign-agent` |
+| `/pmm-os:reel-concept` | Write the Video Reel Concept: two or three creative routes with hook, big idea, visual style, tone, mood and reference notes, and why each fits the positioning. The PMM picks one. | `video-campaign-agent` |
+| `/pmm-os:reel-script` | Write the Video Reel Script for the chosen route: timed hook, beats, voice-over, supers, b-roll, music and end card, in 15s, 30s and 60s versions and 9:16 and 16:9 cuts. | `video-campaign-agent` |
+| `/pmm-os:storyboard` | Lay out the Storyboard & Cut-Down Plan: the scene-by-scene storyboard and shot list, then every cut-down with its platform, aspect ratio, length, captions and safe zones. | `video-campaign-agent` |
 | `/pmm-os:campaigns` | Show and update the live Campaign Tracker: every campaign of every type with its status, owner, dates, budget and results from real data. | `campaign-tracker` |
 | `/pmm-os:deck` | Build a pitch or launch deck as slides from the approved Pitch Narrative and Messaging House. | `presentation-designer` |
 | `/pmm-os:dashboard` | Build or refresh the live performance dashboard from the approved Performance Dashboard Spec and KPI Framework, with real data only. | `dashboard-builder` |
@@ -69,7 +73,7 @@
 | `/pmm-os:audience` | 03 | Segmentation, personas, buying committees, buyer journeys. | `icp-strategist`, `persona-researcher`, `buyer-journey-designer`, `governance-check` |
 | `/pmm-os:positioning` | 04 | Differentiation, value propositions, messaging architecture. | `positioning-strategist`, `messaging-architect`, `competitive-intelligence-analyst`, `customer-insights-agent`, `governance-check` |
 | `/pmm-os:pricing` | 05 | Value-based pricing, offers, packaging strategy. | `pricing-strategist`, `packaging-analyst`, `value-modeling-agent`, `governance-check` |
-| `/pmm-os:gtm` | 06 | Market entry, channels, campaigns, launch planning. | `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`, `governance-check` |
+| `/pmm-os:gtm` | 06 | Market entry, channels, campaigns, launch planning. | `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`, `video-campaign-agent`, `governance-check` |
 | `/pmm-os:enablement` | 07 | Battlecards, pitch narratives, objection handling, commercial assets. | `sales-enablement-agent`, `battlecard-writer`, `pitch-narrative-designer`, `governance-check` |
 | `/pmm-os:launch` | 08 | Readiness assessments, execution planning, communications. | `launch-manager`, `readiness-assessor`, `communications-lead`, `social-media-marketing-manager`, `campaign-manager`, `governance-check` |
 | `/pmm-os:measure` | 09 | Adoption, pipeline influence, conversion, performance insights. | `performance-analyst`, `experimentation-lead`, `adoption-insights-agent`, `campaign-tracker`, `governance-check` |
@@ -82,12 +86,12 @@ Every stage command accepts `--initiative <slug>` and `--deliverable <slug>` (on
 | Argument | Used by | Meaning |
 |----------|---------|---------|
 | `--initiative <slug>` | All | Which initiative (defaults to the current one) |
-| `--deliverable <slug>` | Stage commands, `review`, `publish`, `critique`, `discovery`, `social` | One deliverable, by template slug |
+| `--deliverable <slug>` | Stage commands, `review`, `publish`, `critique`, `discovery`, `social`, `video-campaign` | One deliverable, by template slug |
 | `--stage <nn>` | `docs`, `review`, `publish`, `critique` | One stage, by number |
 | `--compact` | `status`, `board` | The short board for a phone |
 | `--workstream <name>` | `status`, `handover`, `workstreams` | One workstream |
 | `--dry-run` | `publish`, `cleanup` | Show the plan only; change nothing |
-| `--campaign <name>` | `campaign`, `assets` | One campaign, by name |
+| `--campaign <name>` | `campaign`, `assets`, `video-campaign` | One campaign, by name |
 
 ## Rules for Every Command
 

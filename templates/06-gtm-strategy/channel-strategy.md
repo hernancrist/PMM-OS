@@ -16,7 +16,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 
 **Builds on:** [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06) · [Buyer Journey](../03-audience-icp/buyer-journey.md) (03) · [Persona Profiles](../03-audience-icp/persona-profiles.md) (03)
 
-**Informs:** [Campaign Framework](../06-gtm-strategy/campaign-framework.md) (06) · [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [KPI Framework](../09-measure-optimize/kpi-framework.md) (09)
+**Informs:** [Campaign Framework](../06-gtm-strategy/campaign-framework.md) (06) · [Campaign Brief](../06-gtm-strategy/campaign-brief.md) (06) · [Social Media Plan](../06-gtm-strategy/social-media-plan.md) (06) · [Video Campaign Brief](../06-gtm-strategy/video-campaign-brief.md) (06) · [Storyboard & Cut-Down Plan](../06-gtm-strategy/storyboard-cut-down-plan.md) (06) · [KPI Framework](../09-measure-optimize/kpi-framework.md) (09)
 
 ## Next Action
 [One action, one owner.]

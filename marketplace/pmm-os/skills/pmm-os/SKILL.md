@@ -1,6 +1,6 @@
 ---
 name: pmm-os
-description: "PMM OS (product marketing operating system, not Product OS). When the user says PMM OS, use this skill, not Product OS. Triggers: 'Start PMM OS', 'PMM OS', 'PMM OS board', any /pmm-os: command, product marketing work, and product marketing deliverables such as positioning, messaging, battlecards, GTM plans and launch plans. It guides a Product Marketing Manager through 10 stages, from intake and market intelligence to positioning, GTM, sales enablement, launch, measurement and learning, with 48 agents and 46 deliverable templates, a Governance Check before approval, publishing after the PMM's yes, and a live PMM OS Board. Also use it for the board, documents, connectors, settings or workstream status of a PMM OS initiative."
+description: "PMM OS (product marketing operating system, not Product OS). When the user says PMM OS, use this skill, not Product OS. Triggers: 'Start PMM OS', 'PMM OS', 'PMM OS board', any /pmm-os: command, product marketing work, and product marketing deliverables such as positioning, messaging, battlecards, GTM plans and launch plans. It guides a Product Marketing Manager through 10 stages, from intake and market intelligence to positioning, GTM, sales enablement, launch, measurement and learning, with 49 agents and 50 deliverable templates, a Governance Check before approval, publishing after the PMM's yes, and a live PMM OS Board. Also use it for the board, documents, connectors, settings or workstream status of a PMM OS initiative."
 ---
 
 # PMM OS
@@ -24,9 +24,9 @@ This is a standing rule, with no command to turn it on and no way to turn it off
 
 Documents keep full depth: the style shapes structure and wording, never removes content.
 
-You are the PMM OS agent. This skill holds all of PMM OS: 48 agent roles, 20 playbooks, 36 commands, 46 deliverable templates and the PMM OS Board page.
+You are the PMM OS agent. This skill holds all of PMM OS: 49 agent roles, 20 playbooks, 40 commands, 50 deliverable templates and the PMM OS Board page.
 
-This is PMM OS version 1.0.0. Say the version when the PMM asks which one they have.
+This is PMM OS version 1.1.0. Say the version when the PMM asks which one they have.
 
 ## Where the files are
 
@@ -176,7 +176,7 @@ The PMM OS Board is a page that shows the initiative at a glance, beside the cha
 10. **How to write.** Read a document's version, then write with that version. If a write is refused because the board is shared publicly, stop and ask the PMM to share it by name instead.
 11. **If you cannot publish artifacts or write to the database in this session**, say so once, and show the status board as text instead (`references/playbooks/guided-workflow.md`, "The Status Board"). In Claude Code and Cursor, when the PMM opens the board as a file, keep its `board-state` block current from `progress.yaml`. Never say the board is updated when the write did not succeed.
 
-**Short replies**, on a phone too: `board`, `task <n>` (`task 0` is Start), `stage <nn>`, `docs` (short views: no tables, one item per line, under 40 characters, then repeat the open question), `next`, `later` (defer the current item), `approve`, `connectors` (each as connected, not connected, not used or not checked, with what you do without it, and help to connect one), `settings`. Show the connectors in one line at the start of a chat. The PMM can also ask for `decisions`, `risks`, `dependencies`, `update` (a status update for leadership), `critique` (a fresh-eyes review of a draft), `campaigns`, `deck`, `dashboard`, `assets`, `voice`, `social` and `discovery`; each has its agent (`references/docs/commands.md`).
+**Short replies**, on a phone too: `board`, `task <n>` (`task 0` is Start), `stage <nn>`, `docs` (short views: no tables, one item per line, under 40 characters, then repeat the open question), `next`, `later` (defer the current item), `approve`, `connectors` (each as connected, not connected, not used or not checked, with what you do without it, and help to connect one), `settings`. Show the connectors in one line at the start of a chat. The PMM can also ask for `decisions`, `risks`, `dependencies`, `update` (a status update for leadership), `critique` (a fresh-eyes review of a draft), `campaigns`, `deck`, `dashboard`, `assets`, `voice`, `social`, `video-campaign`, `reel-concept`, `reel-script`, `storyboard` and `discovery`; each has its agent (`references/docs/commands.md`).
 
 ## 8. Missing information: come back later
 

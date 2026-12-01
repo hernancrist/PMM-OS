@@ -35,7 +35,7 @@ SAY = {
     "discovery-researcher": "Plan the customer discovery", "icp-strategist": "Define the ICP", "persona-researcher": "Write the persona profiles", "buyer-journey-designer": "Map the buyer journey",
     "positioning-strategist": "Draft the positioning statement", "messaging-architect": "Build the messaging house", "pricing-strategist": "Write the pricing rationale",
     "packaging-analyst": "Lay out the packaging options", "value-modeling-agent": "Analyze the value metric", "gtm-strategist": "Write the GTM plan", "channel-planner": "Plan the channels",
-    "campaign-architect": "Design the campaign framework", "campaign-manager": "Write the campaign brief", "social-media-marketing-manager": "Plan the social media",
+    "campaign-architect": "Design the campaign framework", "campaign-manager": "Write the campaign brief", "social-media-marketing-manager": "Plan the social media", "video-campaign-agent": "Plan the video campaign",
     "sales-enablement-agent": "Plan the sales enablement", "battlecard-writer": "Write the battlecards", "pitch-narrative-designer": "Write the pitch narrative",
     "launch-manager": "Plan the launch", "readiness-assessor": "Check launch readiness", "communications-lead": "Draft the launch comms",
     "performance-analyst": "Set up the KPI framework", "experimentation-lead": "Plan an experiment", "adoption-insights-agent": "Read the adoption results", "campaign-tracker": "Track the campaigns",

@@ -125,4 +125,5 @@ Next: check the claims.
 
 - **Content & Asset Writer** (`content-asset-writer`): applies the edits
 - **Social Media Marketing Manager** (`social-media-marketing-manager`): applies edits to posts
+- **Video Campaign Agent** (`video-campaign-agent`): applies edits to the voice-over, supers and end cards
 - **Governance Check** (`governance-check`): runs next

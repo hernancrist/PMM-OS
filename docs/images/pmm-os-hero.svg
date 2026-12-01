@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="t d">
 <title id="t">PMM OS: Product Marketing. Reimagined with AI.</title>
-<desc id="d">PMM OS banner. Less time building documents, more time driving market impact. 48 AI agents, 46 deliverable templates, 10 connected stages in four layers: Intelligence, Strategy, Activation, Optimization.</desc>
+<desc id="d">PMM OS banner. Less time building documents, more time driving market impact. 49 AI agents, 50 deliverable templates, 10 connected stages in four layers: Intelligence, Strategy, Activation, Optimization.</desc>
 <defs>
   <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
@@ -30,10 +30,10 @@
 <text x="62" y="252" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="url(#brand)">Reimagined with AI.</text>
 <text x="64" y="304" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#a3abbf">Less time building documents. More time driving market impact.</text>
 <rect x="64" y="344" width="163" height="64" rx="14" fill="#161c2b" stroke="#2a3350"/>
-<text x="82" y="388" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#brand)">48</text>
+<text x="82" y="388" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#brand)">49</text>
 <text x="126" y="383" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f4f6fa">AI agents</text>
 <rect x="240.8" y="344" width="273" height="64" rx="14" fill="#161c2b" stroke="#2a3350"/>
-<text x="258.8" y="388" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#brand)">46</text>
+<text x="258.8" y="388" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#brand)">50</text>
 <text x="302.8" y="383" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f4f6fa">deliverable templates</text>
 <rect x="528.0" y="344" width="227" height="64" rx="14" fill="#161c2b" stroke="#2a3350"/>
 <text x="546.0" y="388" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#brand)">10</text>

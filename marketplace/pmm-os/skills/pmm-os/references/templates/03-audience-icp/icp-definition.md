@@ -16,7 +16,7 @@ Objectives and success criteria: see the [Initiative Brief](../01-intake-alignme
 
 **Builds on:** [Initiative Brief](../01-intake-alignment/initiative-brief.md) (01) · [Objectives & Success Criteria](../01-intake-alignment/objectives-success-criteria.md) (01) · [Context Gap Assessment](../01-intake-alignment/context-gap-assessment.md) (01) · [Market Landscape](../02-market-intelligence/market-landscape.md) (02) · [Customer Insight Synthesis](../02-market-intelligence/customer-insight-synthesis.md) (02)
 
-**Informs:** [Persona Profiles](persona-profiles.md) (03) · [Buying Committee Map](buying-committee-map.md) (03) · [Positioning Statement](../04-positioning-messaging/positioning-statement.md) (04) · [Value Metric Analysis](../05-pricing-packaging/value-metric-analysis.md) (05) · [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06)
+**Informs:** [Persona Profiles](persona-profiles.md) (03) · [Buying Committee Map](buying-committee-map.md) (03) · [Positioning Statement](../04-positioning-messaging/positioning-statement.md) (04) · [Value Metric Analysis](../05-pricing-packaging/value-metric-analysis.md) (05) · [GTM Plan](../06-gtm-strategy/gtm-plan.md) (06) · [Video Campaign Brief](../06-gtm-strategy/video-campaign-brief.md) (06)
 
 ## Next Action
 [One action, one owner.]

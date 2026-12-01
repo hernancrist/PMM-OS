@@ -7,7 +7,7 @@ argument-hint: "[--initiative <slug>] [--type <type>] [--update]"
 
 # /pmm-os:campaigns
 
-Show the Campaign Tracker, or update it with new results. It covers every campaign type: email, paid, social, content, events, webinars, ABM, PR and partner.
+Show the Campaign Tracker, or update it with new results. It covers every campaign type: email, paid, social, video, content, events, webinars, ABM, PR and partner.
 
 **Output Style:** Follow `${CLAUDE_PLUGIN_ROOT}/skills/pmm-os/references/playbooks/clear-output.md`. **Guided Questions:** Follow `${CLAUDE_PLUGIN_ROOT}/skills/pmm-os/references/playbooks/guided-questions.md`.
 
@@ -26,7 +26,7 @@ In a chat, "how are the campaigns doing?" or "update the tracker" is the same re
 | Argument | Required | Description |
 |----------|----------|-------------|
 | `--initiative` | No | Initiative slug (defaults to the current one) |
-| `--type` | No | One campaign type only: `email`, `paid`, `social`, `content`, `event`, `webinar`, `abm`, `pr`, `partner` |
+| `--type` | No | One campaign type only: `email`, `paid`, `social`, `video`, `content`, `event`, `webinar`, `abm`, `pr`, `partner` |
 | `--update` | No | Read new results from connected tools or the exports you share |
 
 ## What It Does

@@ -2,7 +2,7 @@
 
 > **TL;DR:** Every PMM OS document opens the same way: Title, Subtitle, header table, TL;DR, Description and Next Action. The Initiative Brief also carries Objective, Audience and Success Criteria; every other document links back to it instead of repeating them. Every document ends with Sources and Assumptions and an Approval block. A reader gets the point in 30 seconds; the detail follows below.
 
-Agents apply this format to every deliverable they write or publish. The 46 templates in `references/templates/` follow it.
+Agents apply this format to every deliverable they write or publish. The 50 templates in `references/templates/` follow it.
 
 ## 1. The Standard Header (every deliverable)
 

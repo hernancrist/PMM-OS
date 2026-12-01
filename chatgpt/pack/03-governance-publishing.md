@@ -1017,6 +1017,7 @@ Next: check the voice.
 
 - **Brand Voice Editor** (`brand-voice-editor`): checks the voice
 - **Campaign Manager** (`campaign-manager`): tracks the assets on the brief
+- **Video Campaign Agent** (`video-campaign-agent`): owns the video scripts; asks for the landing page and posts the video points to
 - **Governance Check** (`governance-check`): before approval and publishing
 
 FILE: .claude/agents/brand-voice-editor.md
@@ -1145,6 +1146,7 @@ Next: check the claims.
 
 - **Content & Asset Writer** (`content-asset-writer`): applies the edits
 - **Social Media Marketing Manager** (`social-media-marketing-manager`): applies edits to posts
+- **Video Campaign Agent** (`video-campaign-agent`): applies edits to the voice-over, supers and end cards
 - **Governance Check** (`governance-check`): runs next
 
 FILE: docs/reference/document-format.md
@@ -1153,7 +1155,7 @@ FILE: docs/reference/document-format.md
 
 > **TL;DR:** Every PMM OS document opens the same way: Title, Subtitle, header table, TL;DR, Description and Next Action. The Initiative Brief also carries Objective, Audience and Success Criteria; every other document links back to it instead of repeating them. Every document ends with Sources and Assumptions and an Approval block. A reader gets the point in 30 seconds; the detail follows below.
 
-Agents apply this format to every deliverable they write or publish. The 46 templates in `templates/` follow it.
+Agents apply this format to every deliverable they write or publish. The 50 templates in `templates/` follow it.
 
 ## 1. The Standard Header (every deliverable)
 

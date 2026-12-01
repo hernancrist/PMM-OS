@@ -47,6 +47,7 @@ AGENTS = {
     "campaign-manager": "Campaign Manager",
     "social-media-marketing-manager": "Social Media Marketing Manager",
     "campaign-tracker": "Campaign Tracker",
+    "video-campaign-agent": "Video Campaign Agent",
 }
 
 # slug: (name, stage, owner, contributors, upstream, previous-cycle upstream)
@@ -106,6 +107,14 @@ t("campaign-brief", "Campaign Brief", "06", "campaign-manager", ["campaign-archi
   ["campaign-framework", "channel-strategy", "messaging-house", "launch-tiering"])
 t("social-media-plan", "Social Media Plan", "06", "social-media-marketing-manager", ["campaign-manager"],
   ["channel-strategy", "campaign-framework", "messaging-house", "persona-profiles"])
+t("video-campaign-brief", "Video Campaign Brief", "06", "video-campaign-agent", ["campaign-manager"],
+  ["campaign-framework", "channel-strategy", "messaging-house", "icp-definition"])
+t("video-reel-concept", "Video Reel Concept", "06", "video-campaign-agent", [],
+  ["video-campaign-brief", "positioning-statement", "messaging-house"])
+t("video-reel-script", "Video Reel Script", "06", "video-campaign-agent", [],
+  ["video-reel-concept", "video-campaign-brief", "messaging-house"])
+t("storyboard-cut-down-plan", "Storyboard & Cut-Down Plan", "06", "video-campaign-agent", ["social-media-marketing-manager"],
+  ["video-reel-script", "video-campaign-brief", "channel-strategy"])
 
 t("competitive-battlecards", "Competitive Battlecards", "07", "battlecard-writer", ["competitive-intelligence-analyst"],
   ["competitor-profiles", "differentiation-matrix", "positioning-statement", "pricing-rationale"])
@@ -125,14 +134,14 @@ t("internal-comms", "Internal Comms", "08", "communications-lead", [],
 t("external-announcement-draft", "External Announcement Draft", "08", "communications-lead", [],
   ["messaging-house", "positioning-statement", "launch-tiering", "execution-timeline"])
 t("content-calendar", "Content Calendar", "08", "social-media-marketing-manager", ["campaign-manager"],
-  ["social-media-plan", "campaign-brief", "execution-timeline"])
+  ["social-media-plan", "campaign-brief", "storyboard-cut-down-plan", "execution-timeline"])
 
 t("kpi-framework", "KPI Framework", "09", "performance-analyst", ["adoption-insights-agent"],
   ["objectives-success-criteria", "gtm-plan", "channel-strategy", "launch-tiering"])
 t("performance-dashboard-spec", "Performance Dashboard Spec", "09", "performance-analyst", ["adoption-insights-agent"], ["kpi-framework"])
 t("experiment-plan", "Experiment Plan", "09", "experimentation-lead", [], ["kpi-framework", "campaign-framework", "messaging-house"])
-t("campaign-tracker", "Campaign Tracker", "09", "campaign-tracker", ["campaign-manager", "social-media-marketing-manager"],
-  ["campaign-brief", "content-calendar", "kpi-framework"])
+t("campaign-tracker", "Campaign Tracker", "09", "campaign-tracker", ["campaign-manager", "social-media-marketing-manager", "video-campaign-agent"],
+  ["campaign-brief", "video-campaign-brief", "content-calendar", "kpi-framework"])
 t("results-readout", "Results Readout", "09", "performance-analyst", ["adoption-insights-agent", "experimentation-lead"],
   ["kpi-framework", "performance-dashboard-spec", "experiment-plan", "campaign-tracker", "execution-timeline"])
 

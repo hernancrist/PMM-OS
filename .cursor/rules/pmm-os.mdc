@@ -15,10 +15,10 @@ The PMM makes every decision, owns every factual claim, approves every deliverab
 
 ## Canonical Content Location
 
-- **Agents:** `.claude/agents/*.md` (48 agents; Cursor adapters in `.cursor/agents/`)
+- **Agents:** `.claude/agents/*.md` (49 agents; Cursor adapters in `.cursor/agents/`)
 - **Skills:** `.claude/skills/*.md` (playbooks read by path)
 - **Commands:** `.claude/commands/*.md` (in Cursor, ask for the same thing in plain words)
-- **Templates:** `templates/<stage-folder>/<deliverable>.md` (46)
+- **Templates:** `templates/<stage-folder>/<deliverable>.md` (50)
 - **Format:** `docs/reference/document-format.md`
 
 Also read `CLAUDE.md` for the stages, rules and quality bar.
@@ -59,7 +59,7 @@ Start (six questions and a playback), then the 10 stages (`.claude/skills/guided
 3. **03 Audience & ICP** → `icp-strategist`, `persona-researcher`, `buyer-journey-designer`
 4. **04 Positioning & Messaging** → `positioning-strategist`, `messaging-architect` (+ `competitive-intelligence-analyst`, `customer-insights-agent`)
 5. **05 Pricing & Packaging** → `pricing-strategist`, `packaging-analyst`, `value-modeling-agent`
-6. **06 GTM Strategy** → `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`
+6. **06 GTM Strategy** → `gtm-strategist`, `channel-planner`, `campaign-architect`, `campaign-manager`, `social-media-marketing-manager`, `video-campaign-agent`
 7. **07 Sales Enablement** → `sales-enablement-agent`, `battlecard-writer`, `pitch-narrative-designer`
 8. **08 Launch & Activation** → `launch-manager`, `readiness-assessor`, `communications-lead` (+ `social-media-marketing-manager`, `campaign-manager`)
 9. **09 Measure & Optimize** → `performance-analyst`, `experimentation-lead`, `adoption-insights-agent`, `campaign-tracker`

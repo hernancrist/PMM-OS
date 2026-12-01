@@ -8,9 +8,9 @@ Less time building documents. More time driving market impact.
 
 | As built in this repo | Count |
 |-----------------------|-------|
-| AI agents | 48 (29 stage agents, 4 PMM work agents, 15 system agents) |
+| AI agents | 49 (29 stage agents, 5 PMM work agents, 15 system agents) |
 | Reusable skills and playbooks | 20 |
-| Deliverable templates | 46 |
+| Deliverable templates | 50 |
 | Connected workflow stages | 10, plus Start |
 
 Concept and product strategy by **Hernán Cristaldi**, Product Marketing & GTM Leader, AI & Enterprise Technology ([LinkedIn](https://www.linkedin.com/in/hernanc-d182022/)).
@@ -139,8 +139,8 @@ Market entry, channels, campaigns, launch planning.
 |---|---|
 | **Output** | An orchestrated plan that sets the scope for enablement and launch. |
 | **Informs** | 07 Sales Enablement · 08 Launch & Activation |
-| **Agents** | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager |
-| **Deliverables** | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan |
+| **Agents** | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager, Video Campaign Agent |
+| **Deliverables** | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan |
 
 ### 07 · Sales Enablement
 

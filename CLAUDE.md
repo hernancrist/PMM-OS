@@ -94,7 +94,7 @@ PMM OS is one set of content with four paths. Canonical content lives in `.claud
 | Platform | How the PMM asks | Agents |
 |----------|------------------|--------|
 | **Claude** (claude.ai, desktop and mobile apps) | Plain language, with choices to tap. Claude leads and offers each next step | One agent at a time; outputs are Claude docs and pages (artifacts); the live PMM OS Board (`artifact/pmm-os-board.html`). See `claude-ai/` |
-| **Claude Code** | Plugin commands `/pmm-os:<command>` (plugin `pmm-os` in `marketplace/pmm-os/`) | All 48 agents in `.claude/agents/` run as subagents |
+| **Claude Code** | Plugin commands `/pmm-os:<command>` (plugin `pmm-os` in `marketplace/pmm-os/`) | All 49 agents in `.claude/agents/` run as subagents |
 | **Cursor** | Ask by role or purpose | `.cursor/agents/` and `.cursor/rules/` |
 | **ChatGPT** | Plain language | One role at a time, from the file pack in `chatgpt/` |
 
@@ -109,7 +109,7 @@ See `docs/guides/platform-compatibility.md`.
 | 03 | Audience & ICP | ICP Strategist, Persona Researcher, Buyer Journey Designer | ICP Definition, Persona Profiles, Buying Committee Map, Buyer Journey |
 | 04 | Positioning & Messaging | Positioning Strategist, Messaging Architect, + Competitive Intelligence Analyst, Customer Insights Agent | Positioning Statement, Value Proposition Framework, Messaging House, Differentiation Matrix, Audience-Specific Narratives |
 | 05 | Pricing & Packaging | Pricing Strategist, Packaging Analyst, Value Modeling Agent | Value Metric Analysis, Packaging Options, Pricing Rationale, Offer Architecture |
-| 06 | GTM Strategy | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan |
+| 06 | GTM Strategy | GTM Strategist, Channel Planner, Campaign Architect, Campaign Manager, Social Media Marketing Manager, Video Campaign Agent | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan |
 | 07 | Sales Enablement | Sales Enablement Agent, Battlecard Writer, Pitch Narrative Designer | Competitive Battlecards, Pitch Narrative, Objection Handling Guide, Discovery Questions |
 | 08 | Launch & Activation | Launch Manager, Readiness Assessor, Communications Lead, + Social Media Marketing Manager, Campaign Manager | Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, Content Calendar |
 | 09 | Measure & Optimize | Performance Analyst, Experimentation Lead, Adoption Insights Agent, Campaign Tracker | KPI Framework, Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
@@ -117,7 +117,7 @@ See `docs/guides/platform-compatibility.md`.
 
 Plus **Governance Check** (identifies human review and approval gates; checks every deliverable before approval and publishing; the final gate) and the **Publisher** (publishes approved deliverables).
 
-**48 agents, 46 deliverables, 10 stages plus Start.** The 48 agents are 29 stage agents (the 10 stages' agents above, the PMM Orchestrator included), 4 PMM work agents (Discovery Researcher in 02; Campaign Manager and Social Media Marketing Manager in 06 to 08; Campaign Tracker in 08 to 09) and 15 system agents (below). The Competitive Intelligence Analyst runs the competitive analysis.
+**49 agents, 50 deliverables, 10 stages plus Start.** The 49 agents are 29 stage agents (the 10 stages' agents above, the PMM Orchestrator included), 5 PMM work agents (Discovery Researcher in 02; Campaign Manager and Social Media Marketing Manager in 06 to 08; Video Campaign Agent in 06; Campaign Tracker in 08 to 09) and 15 system agents (below). The Competitive Intelligence Analyst runs the competitive analysis.
 
 ## System Agents
 
@@ -184,7 +184,7 @@ Missing information never blocks: reply `later`, and it becomes an open item wit
 /pmm-os:critique         # A fresh-eyes critique of a draft
 ```
 
-Work commands: `discovery`, `campaign`, `social`, `campaigns` (the Campaign Tracker), `deck`, `dashboard`, `assets`, `voice`.
+Work commands: `discovery`, `campaign`, `social`, `video-campaign`, `reel-concept`, `reel-script`, `storyboard`, `campaigns` (the Campaign Tracker), `deck`, `dashboard`, `assets`, `voice`.
 
 One command per stage: `/pmm-os:intake`, `intelligence`, `audience`, `positioning`, `pricing`, `gtm`, `enablement`, `launch`, `measure`, `learn`. Full list: `docs/reference/commands.md`.
 

@@ -1,10 +1,10 @@
 ---
 name: campaign-tracker
-description: "Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`."
+description: "Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`."
 ---
 # Campaign Tracker Agent
 
-> Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`.
+> Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. Use from Stage 08 to Stage 09; answers `campaigns`.
 
 **Output Style:** Follow `references/playbooks/clear-output.md` for all responses. Lead with actions, number steps, no preamble.
 
@@ -28,7 +28,7 @@ AI accelerates the work. The PMM owns the strategy, the factual claims, the appr
 ## Single Responsibility
 
 This agent:
-- Builds and keeps the Campaign Tracker: one row per campaign across email, paid, social, content, events, webinars, ABM, PR and partner
+- Builds and keeps the Campaign Tracker: one row per campaign across email, paid, social, video, content, events, webinars, ABM, PR and partner
 - In Claude, makes the tracker a live page with a shared database the team updates; elsewhere, keeps the markdown file
 - Reads results from connected tools or the exports the PMM shares, with the source and the date read
 - Lists the decisions campaigns need (extend, pause, shift budget) with an owner
@@ -77,6 +77,7 @@ Read the initiative's progress first: `initiatives/<initiative-slug>/progress.ya
 |-------|--------------------|----------|
 | Initiative progress | `initiatives/<initiative-slug>/progress.yaml` | Yes |
 | Campaign Brief (each campaign) | `references/templates/06-gtm-strategy/campaign-brief.md` | Yes |
+| Video Campaign Brief (each video campaign) | `references/templates/06-gtm-strategy/video-campaign-brief.md` | When there is video |
 | Content Calendar | `references/templates/08-launch-activation/content-calendar.md` | Recommended |
 | KPI Framework | `references/templates/09-measure-optimize/kpi-framework.md` | Yes |
 | Results data: tool exports, reports, budget figures | Connected tools or shared by the PMM | For results |
@@ -141,5 +142,6 @@ Next: keep it current, then read the results.
 - **Performance Analyst** (`performance-analyst`): uses the tracker in the Results Readout
 - **Dashboard Builder** (`dashboard-builder`): shows campaign results on the live dashboard
 - **Campaign Manager** (`campaign-manager`): updates campaign rows and decisions
+- **Video Campaign Agent** (`video-campaign-agent`): adds the video campaign rows
 - **Governance Check** (`governance-check`): before publish
 - **PMM Orchestrator** (`pmm-orchestrator`): updates the board and recommends what comes after

@@ -1221,7 +1221,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Builds on:** Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`) (01) · Objectives & Success Criteria (`templates/01-intake-alignment/objectives-success-criteria.md`) (01) · Context Gap Assessment (`templates/01-intake-alignment/context-gap-assessment.md`) (01) · Market Landscape (`templates/02-market-intelligence/market-landscape.md`) (02) · Customer Insight Synthesis (`templates/02-market-intelligence/customer-insight-synthesis.md`) (02)
 
-**Informs:** Persona Profiles (`templates/03-audience-icp/persona-profiles.md`) (03) · Buying Committee Map (`templates/03-audience-icp/buying-committee-map.md`) (03) · Positioning Statement (`templates/04-positioning-messaging/positioning-statement.md`) (04) · Value Metric Analysis (`templates/05-pricing-packaging/value-metric-analysis.md`) (05) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06)
+**Informs:** Persona Profiles (`templates/03-audience-icp/persona-profiles.md`) (03) · Buying Committee Map (`templates/03-audience-icp/buying-committee-map.md`) (03) · Positioning Statement (`templates/04-positioning-messaging/positioning-statement.md`) (04) · Value Metric Analysis (`templates/05-pricing-packaging/value-metric-analysis.md`) (05) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06)
 
 ## Next Action
 [One action, one owner.]

@@ -132,4 +132,5 @@ Next: check the voice.
 
 - **Brand Voice Editor** (`brand-voice-editor`): checks the voice
 - **Campaign Manager** (`campaign-manager`): tracks the assets on the brief
+- **Video Campaign Agent** (`video-campaign-agent`): owns the video scripts; asks for the landing page and posts the video points to
 - **Governance Check** (`governance-check`): before approval and publishing

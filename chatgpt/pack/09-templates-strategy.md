@@ -196,7 +196,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Builds on:** Positioning Statement (`templates/04-positioning-messaging/positioning-statement.md`) (04) · Value Proposition Framework (`templates/04-positioning-messaging/value-proposition-framework.md`) (04) · Differentiation Matrix (`templates/04-positioning-messaging/differentiation-matrix.md`) (04)
 
-**Informs:** Audience-Specific Narratives (`templates/04-positioning-messaging/audience-specific-narratives.md`) (04) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Campaign Framework (`templates/06-gtm-strategy/campaign-framework.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Pitch Narrative (`templates/07-sales-enablement/pitch-narrative.md`) (07) · Internal Comms (`templates/08-launch-activation/internal-comms.md`) (08) · External Announcement Draft (`templates/08-launch-activation/external-announcement-draft.md`) (08) · Experiment Plan (`templates/09-measure-optimize/experiment-plan.md`) (09) · Messaging Refresh Recommendations (`templates/10-learn-refresh/messaging-refresh-recommendations.md`) (10)
+**Informs:** Audience-Specific Narratives (`templates/04-positioning-messaging/audience-specific-narratives.md`) (04) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Campaign Framework (`templates/06-gtm-strategy/campaign-framework.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Video Reel Concept (`templates/06-gtm-strategy/video-reel-concept.md`) (06) · Video Reel Script (`templates/06-gtm-strategy/video-reel-script.md`) (06) · Pitch Narrative (`templates/07-sales-enablement/pitch-narrative.md`) (07) · Internal Comms (`templates/08-launch-activation/internal-comms.md`) (08) · External Announcement Draft (`templates/08-launch-activation/external-announcement-draft.md`) (08) · Experiment Plan (`templates/09-measure-optimize/experiment-plan.md`) (09) · Messaging Refresh Recommendations (`templates/10-learn-refresh/messaging-refresh-recommendations.md`) (10)
 
 ## Next Action
 [One action, one owner.]
@@ -298,7 +298,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Builds on:** ICP Definition (`templates/03-audience-icp/icp-definition.md`) (03) · Competitor Profiles (`templates/02-market-intelligence/competitor-profiles.md`) (02) · Customer Insight Synthesis (`templates/02-market-intelligence/customer-insight-synthesis.md`) (02) · Market Landscape (`templates/02-market-intelligence/market-landscape.md`) (02) · Trend Brief (`templates/02-market-intelligence/trend-brief.md`) (02)
 
-**Informs:** Value Proposition Framework (`templates/04-positioning-messaging/value-proposition-framework.md`) (04) · Differentiation Matrix (`templates/04-positioning-messaging/differentiation-matrix.md`) (04) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04) · Pricing Rationale (`templates/05-pricing-packaging/pricing-rationale.md`) (05) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Competitive Battlecards (`templates/07-sales-enablement/competitive-battlecards.md`) (07) · External Announcement Draft (`templates/08-launch-activation/external-announcement-draft.md`) (08)
+**Informs:** Value Proposition Framework (`templates/04-positioning-messaging/value-proposition-framework.md`) (04) · Differentiation Matrix (`templates/04-positioning-messaging/differentiation-matrix.md`) (04) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04) · Pricing Rationale (`templates/05-pricing-packaging/pricing-rationale.md`) (05) · GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Video Reel Concept (`templates/06-gtm-strategy/video-reel-concept.md`) (06) · Competitive Battlecards (`templates/07-sales-enablement/competitive-battlecards.md`) (07) · External Announcement Draft (`templates/08-launch-activation/external-announcement-draft.md`) (08)
 
 ## Next Action
 [One action, one owner.]
@@ -898,7 +898,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 | Field | Value | Source |
 |-------|-------|--------|
 | Campaign name | [name] | — |
-| Campaign type | [Email / Paid / Social / Content / Event / Webinar / ABM / PR / Partner / Other] | — |
+| Campaign type | [Email / Paid / Social / Video / Content / Event / Webinar / ABM / PR / Partner / Other] | — |
 | From the Campaign Framework | [phase and theme] | [link] |
 | Objective and metric | [objective, metric] | [link to KPI Framework] |
 | Audience | [segment and personas] | [link] |
@@ -991,7 +991,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Builds on:** GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Channel Strategy (`templates/06-gtm-strategy/channel-strategy.md`) (06) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04) · Audience-Specific Narratives (`templates/04-positioning-messaging/audience-specific-narratives.md`) (04)
 
-**Informs:** Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Execution Timeline (`templates/08-launch-activation/execution-timeline.md`) (08) · Experiment Plan (`templates/09-measure-optimize/experiment-plan.md`) (09)
+**Informs:** Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Execution Timeline (`templates/08-launch-activation/execution-timeline.md`) (08) · Experiment Plan (`templates/09-measure-optimize/experiment-plan.md`) (09)
 
 ## Next Action
 [One action, one owner.]
@@ -1097,7 +1097,7 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 
 **Builds on:** GTM Plan (`templates/06-gtm-strategy/gtm-plan.md`) (06) · Buyer Journey (`templates/03-audience-icp/buyer-journey.md`) (03) · Persona Profiles (`templates/03-audience-icp/persona-profiles.md`) (03)
 
-**Informs:** Campaign Framework (`templates/06-gtm-strategy/campaign-framework.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · KPI Framework (`templates/09-measure-optimize/kpi-framework.md`) (09)
+**Informs:** Campaign Framework (`templates/06-gtm-strategy/campaign-framework.md`) (06) · Campaign Brief (`templates/06-gtm-strategy/campaign-brief.md`) (06) · Social Media Plan (`templates/06-gtm-strategy/social-media-plan.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Storyboard & Cut-Down Plan (`templates/06-gtm-strategy/storyboard-cut-down-plan.md`) (06) · KPI Framework (`templates/09-measure-optimize/kpi-framework.md`) (09)
 
 ## Next Action
 [One action, one owner.]
@@ -1458,6 +1458,362 @@ Objectives and success criteria: see the Initiative Brief (`templates/01-intake-
 | Metric | Tool | Reported in | Cadence |
 |--------|------|-------------|---------|
 | [metric] | [tool] | Campaign Tracker | [weekly] |
+
+## Open Items
+| # | Named TBD | What is missing | Who provides it | Blocks |
+|---|-----------|-----------------|-----------------|--------|
+| 1 | [TBD: short name] | [what is missing] | [name, role] | [section or downstream deliverable, or Nothing] |
+
+---
+
+## Sources and Assumptions
+| # | Claim | Source or assumption | Confidence |
+|---|-------|----------------------|------------|
+| S1 | [Claim used in this document] | [Source: name, link, date] or [Assumption: why we believe it, who validates it] | High / Medium / Low |
+
+Every factual claim above cites its row here (S1, S2 …) in its Source / Assumption column. Nothing is invented: a missing fact is a named TBD.
+
+## Approval
+| Reviewer | Role | Decision | Date |
+|----------|------|----------|------|
+| Governance Check (`governance-check`) | Check before approval and publishing | Pass / Changes needed: [list them] | [YYYY-MM-DD] |
+| [PMM name] | PMM, owner | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+| [Other approver named in the Stakeholder Map, if any] | [Role] | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+
+Nothing in this document is published until the Governance Check has passed and the PMM has approved it. The Publisher (`pmm-publisher`) then publishes it to [Claude docs / Google Docs / Notion / Confluence].
+
+FILE: templates/06-gtm-strategy/storyboard-cut-down-plan.md
+
+# [Initiative name] — Storyboard & Cut-Down Plan
+
+**[Subtitle: one line on the scene-by-scene storyboard and shot list, and every cut-down with its platform specs]**
+
+| Initiative | Stage | Owner | Status | Last updated |
+|------------|-------|-------|--------|--------------|
+| [Initiative name] | 06 GTM Strategy | [PMM name] · Video Campaign Agent (`video-campaign-agent`) | In progress / In review / Approved / Published | [YYYY-MM-DD] |
+
+> **TL;DR:** [2–3 sentences: how many scenes and shots, which cut-downs go to which platforms, and what production still needs]
+
+## Description
+[2–4 sentences: the storyboard and shot list built from the approved Video Reel Script, the cut-down plan for each platform in the Video Campaign Brief (aspect ratio, length, captions, safe zones), and how the Content Calendar and Campaign Tracker use it.]
+Objectives and success criteria: see the Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`).
+
+**Contributors:** Social Media Marketing Manager (`social-media-marketing-manager`)
+
+**Builds on:** Video Reel Script (`templates/06-gtm-strategy/video-reel-script.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Channel Strategy (`templates/06-gtm-strategy/channel-strategy.md`) (06)
+
+**Informs:** Content Calendar (`templates/08-launch-activation/content-calendar.md`) (08)
+
+## Next Action
+[One action, one owner.]
+
+---
+
+## Real Form
+
+In Claude this is a Claude page (an artifact): one card per scene, then the shot list and the cut-down table. It is also kept as a Claude doc. In Claude Code and Cursor it is this file. When a video tool is connected and the PMM says yes, the approved storyboard can be sent there as a draft; otherwise it is handed over as this document.
+
+## Storyboard
+
+| Scene | Time | Frame description | Camera and movement | Voice-over | On-screen text | Music and sound | Versions it appears in |
+|-------|------|-------------------|---------------------|------------|----------------|-----------------|------------------------|
+| 1 | [0–3s] | [what is in the frame] | [e.g. close-up, push in] | [line] | [super] | [cue] | [60s / 30s / 15s] |
+
+## Shot List
+
+| Shot | Scene | Description | Location or source | Talent | Props or assets | Owner | Status |
+|------|-------|-------------|--------------------|--------|-----------------|-------|--------|
+| [1A] | [1] | [shot] | [studio, location, stock or generated] | [who, release status] | [items] | [name] | [Not started / Shot / Approved] |
+
+## Cut-Down and Platform Spec Plan
+
+| Cut-down | Platform | Placement | Aspect ratio | Length | Captions | Safe zones | Spec source |
+|----------|----------|-----------|--------------|--------|----------|------------|-------------|
+| [15s vertical] | [platform] | [feed / stories / reels / pre-roll / TV] | [9:16] | [15s] | [burned-in / file / none] | [keep text clear of the platform's interface areas] | [platform guidance, link and date, or TBD] |
+
+Specs come from each platform's own published guidance, with its link and date. A spec without a source is a named TBD.
+
+## Delivery
+
+| Item | Where it goes | Owner | Status |
+|------|---------------|-------|--------|
+| Video tool draft | [tool name, or Not connected: handed over as documents] | [name] | [Created: link / Not created] |
+| Final files | [where the team stores them] | [name] | [status] |
+| Content Calendar slots | [link] | Social Media Marketing Manager (`social-media-marketing-manager`) | [status] |
+| Campaign Tracker rows | [link] | Campaign Tracker (`campaign-tracker`) | [status] |
+
+## Open Items
+| # | Named TBD | What is missing | Who provides it | Blocks |
+|---|-----------|-----------------|-----------------|--------|
+| 1 | [TBD: short name] | [what is missing] | [name, role] | [section or downstream deliverable, or Nothing] |
+
+---
+
+## Sources and Assumptions
+| # | Claim | Source or assumption | Confidence |
+|---|-------|----------------------|------------|
+| S1 | [Claim used in this document] | [Source: name, link, date] or [Assumption: why we believe it, who validates it] | High / Medium / Low |
+
+Every factual claim above cites its row here (S1, S2 …) in its Source / Assumption column. Nothing is invented: a missing fact is a named TBD.
+
+## Approval
+| Reviewer | Role | Decision | Date |
+|----------|------|----------|------|
+| Governance Check (`governance-check`) | Check before approval and publishing | Pass / Changes needed: [list them] | [YYYY-MM-DD] |
+| [PMM name] | PMM, owner | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+| [Other approver named in the Stakeholder Map, if any] | [Role] | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+
+Nothing in this document is published until the Governance Check has passed and the PMM has approved it. The Publisher (`pmm-publisher`) then publishes it to [Claude docs / Google Docs / Notion / Confluence].
+
+FILE: templates/06-gtm-strategy/video-campaign-brief.md
+
+# [Initiative name] — Video Campaign Brief
+
+**[Subtitle: one line on the commercial video campaign: its goal, its audience, the one message it carries and where each video runs]**
+
+| Initiative | Stage | Owner | Status | Last updated |
+|------------|-------|-------|--------|--------------|
+| [Initiative name] | 06 GTM Strategy | [PMM name] · Video Campaign Agent (`video-campaign-agent`) | In progress / In review / Approved / Published | [YYYY-MM-DD] |
+
+> **TL;DR:** [2–3 sentences: the video campaign, the audience and objective, the core message and call to action, and the decisions it still needs]
+
+## Description
+[2–4 sentences: which campaign from the Campaign Framework this video work serves, the channels and formats it runs in (TV and connected TV, YouTube pre-roll, paid social, organic reels, shorts and TikTok, web hero video), and how the Video Reel Concept, Video Reel Script and Storyboard & Cut-Down Plan use it.]
+Objectives and success criteria: see the Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`).
+
+**Contributors:** Campaign Manager (`campaign-manager`)
+
+**Builds on:** Campaign Framework (`templates/06-gtm-strategy/campaign-framework.md`) (06) · Channel Strategy (`templates/06-gtm-strategy/channel-strategy.md`) (06) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04) · ICP Definition (`templates/03-audience-icp/icp-definition.md`) (03)
+
+**Informs:** Video Reel Concept (`templates/06-gtm-strategy/video-reel-concept.md`) (06) · Video Reel Script (`templates/06-gtm-strategy/video-reel-script.md`) (06) · Storyboard & Cut-Down Plan (`templates/06-gtm-strategy/storyboard-cut-down-plan.md`) (06) · Campaign Tracker (`templates/09-measure-optimize/campaign-tracker.md`) (09)
+
+## Next Action
+[One action, one owner.]
+
+---
+
+## Video Campaign Summary
+
+| Field | Value | Source |
+|-------|-------|--------|
+| Video campaign name | [name] | — |
+| From the Campaign Framework | [phase and theme] | [link] |
+| Objective and metric | [objective, metric] | [link to KPI Framework] |
+| Audience and ICP | [segment and personas] | [link to ICP Definition] |
+| Core message | [one line from the Messaging House] | [link] |
+| Offer | [offer from the Offer Architecture, or None] | [link] |
+| Call to action | [CTA on the end card] | — |
+| Go-live | [YYYY-MM-DD or TBD: who sets it] | — |
+| Production budget | [amount from the budget owner, or TBD: who provides it] | [S#] |
+
+## Channels and Formats
+
+| Channel | Format | Lengths | Aspect ratio | Role in this campaign | Owner | Spec source |
+|---------|--------|---------|--------------|-----------------------|-------|-------------|
+| [TV / Connected TV] | [spot] | [15s / 30s] | [16:9] | [role] | [name] | [platform guidance, link and date, or TBD] |
+| [YouTube pre-roll] | [skippable / bumper] | [6s / 15s / 30s] | [16:9] | [role] | [name] | [link or TBD] |
+| [Paid social] | [in-feed / stories / reels] | [lengths] | [9:16 / 1:1 / 4:5] | [role] | [name] | [link or TBD] |
+| [Organic reels, shorts, TikTok] | [short vertical] | [lengths] | [9:16] | [role] | [name] | [link or TBD] |
+| [Web hero video] | [autoplay loop or explainer] | [length] | [16:9] | [role] | [name] | — |
+
+Remove the rows this campaign does not use.
+
+## Message Lines the Videos May Use
+
+| Line | Messaging House pillar | Proof point | Source |
+|------|------------------------|-------------|--------|
+| [line] | [1/2/3] | [proof, or None] | [S#] |
+
+Only these lines appear in voice-over, supers and end cards.
+
+## KPIs
+
+| KPI | Channel | Target | Where it is measured | Source |
+|-----|---------|--------|----------------------|--------|
+| [e.g. view-through rate, click-through, sign-ups] | [channel] | [target from the KPI Framework, or TBD: who sets it] | [system] | [link] |
+
+No benchmark or view number appears without a named source.
+
+## Production
+
+| Item | Decision | Owner | Status |
+|------|----------|-------|--------|
+| Made by | [in-house / agency / video tool / TBD] | [name] | [status] |
+| Video tool connector | [Connected: tool name / Not connected] | [PMM] | [checked YYYY-MM-DD] |
+| Footage, talent and music | [licensed / to clear / TBD: who clears it] | [name] | [status] |
+
+## Governance and Claims Check
+
+| Check | Reviewer | Status |
+|-------|----------|--------|
+| Every claim sourced in the Messaging House | Governance Check (`governance-check`) | [Pass / Changes needed] |
+| Voice and tone | Brand Voice Editor (`brand-voice-editor`) | [Pass / Changes needed] |
+| Rights: footage, talent, logos, music | [named person] | [Cleared / Pending] |
+| Ad disclosures and platform policies | [named person] | [Cleared / Pending] |
+
+## Open Items
+| # | Named TBD | What is missing | Who provides it | Blocks |
+|---|-----------|-----------------|-----------------|--------|
+| 1 | [TBD: short name] | [what is missing] | [name, role] | [section or downstream deliverable, or Nothing] |
+
+---
+
+## Sources and Assumptions
+| # | Claim | Source or assumption | Confidence |
+|---|-------|----------------------|------------|
+| S1 | [Claim used in this document] | [Source: name, link, date] or [Assumption: why we believe it, who validates it] | High / Medium / Low |
+
+Every factual claim above cites its row here (S1, S2 …) in its Source / Assumption column. Nothing is invented: a missing fact is a named TBD.
+
+## Approval
+| Reviewer | Role | Decision | Date |
+|----------|------|----------|------|
+| Governance Check (`governance-check`) | Check before approval and publishing | Pass / Changes needed: [list them] | [YYYY-MM-DD] |
+| [PMM name] | PMM, owner | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+| [Other approver named in the Stakeholder Map, if any] | [Role] | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+
+Nothing in this document is published until the Governance Check has passed and the PMM has approved it. The Publisher (`pmm-publisher`) then publishes it to [Claude docs / Google Docs / Notion / Confluence].
+
+FILE: templates/06-gtm-strategy/video-reel-concept.md
+
+# [Initiative name] — Video Reel Concept
+
+**[Subtitle: one line on the creative routes for the video, side by side, and the one the PMM picks]**
+
+| Initiative | Stage | Owner | Status | Last updated |
+|------------|-------|-------|--------|--------------|
+| [Initiative name] | 06 GTM Strategy | [PMM name] · Video Campaign Agent (`video-campaign-agent`) | In progress / In review / Approved / Published | [YYYY-MM-DD] |
+
+> **TL;DR:** [2–3 sentences: the routes offered, the route the PMM picked and why it fits the positioning]
+
+## Description
+[2–4 sentences: the two or three concept routes built from the approved Video Campaign Brief and Positioning Statement, how each would open and feel, and how the Video Reel Script uses the chosen route.]
+Objectives and success criteria: see the Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`).
+
+**Contributors:** None
+
+**Builds on:** Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Positioning Statement (`templates/04-positioning-messaging/positioning-statement.md`) (04) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04)
+
+**Informs:** Video Reel Script (`templates/06-gtm-strategy/video-reel-script.md`) (06)
+
+## Next Action
+[One action, one owner.]
+
+---
+
+## Routes
+
+| | Route 1 | Route 2 | Route 3 (optional) |
+|---|---------|---------|--------------------|
+| Name | [route name] | [route name] | [route name] |
+| Hook (first 3 seconds) | [what the viewer sees and hears] | [hook] | [hook] |
+| Big idea | [one sentence] | [one sentence] | [one sentence] |
+| Visual style | [e.g. product close-ups, people at work, motion graphics] | [style] | [style] |
+| Tone | [from the Messaging House voice] | [tone] | [tone] |
+| Mood and reference notes | [references the PMM shared or approved, with links] | [notes] | [notes] |
+| Why it fits the positioning | [link to the Positioning Statement line it carries] | [why] | [why] |
+| What it needs | [footage, talent, animation, music] | [needs] | [needs] |
+| Risk | [one line] | [risk] | [risk] |
+
+## Recommendation
+
+[The route the agent recommends and why, in two sentences. The PMM decides.]
+
+## Decision
+
+| Route picked | Picked by | Date | Notes |
+|--------------|-----------|------|-------|
+| [Route name, or TBD: who decides] | [PMM name] | [YYYY-MM-DD] | [changes asked for the script] |
+
+## Open Items
+| # | Named TBD | What is missing | Who provides it | Blocks |
+|---|-----------|-----------------|-----------------|--------|
+| 1 | [TBD: short name] | [what is missing] | [name, role] | [section or downstream deliverable, or Nothing] |
+
+---
+
+## Sources and Assumptions
+| # | Claim | Source or assumption | Confidence |
+|---|-------|----------------------|------------|
+| S1 | [Claim used in this document] | [Source: name, link, date] or [Assumption: why we believe it, who validates it] | High / Medium / Low |
+
+Every factual claim above cites its row here (S1, S2 …) in its Source / Assumption column. Nothing is invented: a missing fact is a named TBD.
+
+## Approval
+| Reviewer | Role | Decision | Date |
+|----------|------|----------|------|
+| Governance Check (`governance-check`) | Check before approval and publishing | Pass / Changes needed: [list them] | [YYYY-MM-DD] |
+| [PMM name] | PMM, owner | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+| [Other approver named in the Stakeholder Map, if any] | [Role] | Approved / Changes requested / Pending | [YYYY-MM-DD] |
+
+Nothing in this document is published until the Governance Check has passed and the PMM has approved it. The Publisher (`pmm-publisher`) then publishes it to [Claude docs / Google Docs / Notion / Confluence].
+
+FILE: templates/06-gtm-strategy/video-reel-script.md
+
+# [Initiative name] — Video Reel Script
+
+**[Subtitle: one line on the timed script for the chosen route, in every length and aspect ratio the campaign needs]**
+
+| Initiative | Stage | Owner | Status | Last updated |
+|------------|-------|-------|--------|--------------|
+| [Initiative name] | 06 GTM Strategy | [PMM name] · Video Campaign Agent (`video-campaign-agent`) | In progress / In review / Approved / Published | [YYYY-MM-DD] |
+
+> **TL;DR:** [2–3 sentences: the route, the versions written (15s, 30s, 60s; 9:16 and 16:9), and what still needs a decision]
+
+## Description
+[2–4 sentences: the script for the route picked in the Video Reel Concept, second by second, using only the message lines approved in the Video Campaign Brief, and how the Storyboard & Cut-Down Plan turns it into scenes and cut-downs.]
+Objectives and success criteria: see the Initiative Brief (`templates/01-intake-alignment/initiative-brief.md`).
+
+**Contributors:** None
+
+**Builds on:** Video Reel Concept (`templates/06-gtm-strategy/video-reel-concept.md`) (06) · Video Campaign Brief (`templates/06-gtm-strategy/video-campaign-brief.md`) (06) · Messaging House (`templates/04-positioning-messaging/messaging-house.md`) (04)
+
+**Informs:** Storyboard & Cut-Down Plan (`templates/06-gtm-strategy/storyboard-cut-down-plan.md`) (06)
+
+## Next Action
+[One action, one owner.]
+
+---
+
+## Versions
+
+| Version | Length | Aspect ratio | Channel | Status |
+|---------|--------|--------------|---------|--------|
+| Master | [60s] | [16:9] | [channel] | [Draft / In review / Approved] |
+| Cut-down | [30s] | [16:9 and 9:16] | [channel] | [status] |
+| Cut-down | [15s] | [9:16] | [channel] | [status] |
+
+## Script: [length] [aspect ratio]
+
+| Time | Beat | Visual (b-roll and shots) | Voice-over | On-screen text and supers | Music and sound | Source |
+|------|------|---------------------------|------------|---------------------------|-----------------|--------|
+| 0–3s | Hook | [what the viewer sees first] | [line, or none] | [super] | [cue] | [S#] |
+| [3–10s] | [Problem] | [shots] | [line] | [super] | [cue] | [S#] |
+| [10–20s] | [Product or proof] | [shots] | [line] | [super] | [cue] | [S#] |
+| [20–27s] | [Payoff] | [shots] | [line] | [super] | [cue] | [S#] |
+| [27–30s] | End card | [logo, CTA, URL] | [CTA line] | [CTA text] | [sting] | — |
+
+Repeat this table for each version. Every voice-over line and super cites a Messaging House line (S#).
+
+## 9:16 and 16:9 Notes
+
+| Version | What changes in vertical | What changes in horizontal |
+|---------|--------------------------|----------------------------|
+| [version] | [reframing, text position, larger supers] | [wider shots, lower-third supers] |
+
+## Captions and Accessibility
+
+1. Burned-in captions on every social version: [Yes / No / TBD].
+2. Caption file for every platform that takes one: [Yes / No / TBD].
+3. The message reads with the sound off: [Yes / Changes needed].
+
+## Music, Voice and Rights
+
+| Item | Choice | Licence or release | Cleared by |
+|------|--------|--------------------|------------|
+| Music | [track or brief for a track] | [licence, or TBD] | [name] |
+| Voice-over | [voice or brief] | [release, or TBD] | [name] |
+| Talent and footage | [who and what] | [release, or TBD] | [name] |
 
 ## Open Items
 | # | Named TBD | What is missing | Who provides it | Blocks |

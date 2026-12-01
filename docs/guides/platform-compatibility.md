@@ -8,7 +8,7 @@
 |---|------------------------------|-------------|--------|---------|
 | **Best for** | Most PMMs; works on a phone | PMMs comfortable in a terminal | PMMs already using Cursor | Teams on ChatGPT |
 | **How you ask** | Plain language; tap choices | `/pmm-os:<command>` or plain language | Plain language, by role | Plain language |
-| **Agents** | One agent at a time | All 48, as subagents | All 48, from `.cursor/agents/` | One role at a time |
+| **Agents** | One agent at a time | All 49, as subagents | All 49, from `.cursor/agents/` | One role at a time |
 | **Deliverables** | Claude docs and pages | Markdown files in `initiatives/` | Markdown files in `initiatives/` | Files in the chat or canvas |
 | **Progress** | The live PMM OS Board page | `progress.yaml` | `progress.yaml` | A handover you paste into the next chat |
 | **Publishing** | Claude docs (default), Google, Notion, Confluence | Through connected tools; otherwise files | Files to upload or paste | Through connected apps; otherwise text to paste |
@@ -17,7 +17,7 @@
 ## What Stays the Same Everywhere
 
 1. Start: six questions, then a playback you accept
-2. The 10 stages, 48 agents and 46 deliverables
+2. The 10 stages, 49 agents and 50 deliverables
 3. Guided questions before every deliverable, one at a time, with a recommended answer
 4. Every claim sourced or labeled an assumption; no invented data
 5. Governance Check before approval; nothing published without your yes
@@ -29,7 +29,7 @@ Claude leads the conversation and keeps the PMM OS Board up to date as a live pa
 
 ## Claude Code
 
-The `pmm-os` plugin adds the `/pmm-os:*` commands, and the 48 agents run as subagents with their own context. Deliverables are Markdown files in `initiatives/<initiative>/<stage-folder>/`. Progress is in `progress.yaml`. Command list: [commands.md](../reference/commands.md).
+The `pmm-os` plugin adds the `/pmm-os:*` commands, and the 49 agents run as subagents with their own context. Deliverables are Markdown files in `initiatives/<initiative>/<stage-folder>/`. Progress is in `progress.yaml`. Command list: [commands.md](../reference/commands.md).
 
 ## Cursor
 

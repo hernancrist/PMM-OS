@@ -22,7 +22,7 @@ for f in sorted(set(files)):
         top=p.split('/')[0]
         if kind=='bt' and not (top in roots or p in ('CLAUDE.md','README.md','NOTICE.md','LICENSE')): continue
         if kind=='bt' and p.startswith('initiatives/'): continue
-        ok=os.path.exists(os.path.join(os.path.dirname(f),p)) if kind=='ln' else os.path.exists(p)
+        ok=os.path.exists(os.path.join(os.path.dirname(f),p)) if kind=='ln' else (os.path.exists(p) or os.path.exists(os.path.join(os.path.dirname(f),p)))  # a skill names its own files from its folder
         if kind=='ln' and not ok and not p.startswith('..') and os.path.exists(p): ok=False
         if not ok: bad[p].add(f)
 for p,fs in sorted(bad.items()): print(p,'<-',', '.join(sorted(fs))[:200])

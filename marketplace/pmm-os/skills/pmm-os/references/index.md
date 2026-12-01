@@ -11,7 +11,7 @@ Every agent, command and playbook in this skill, with one line each.
 - `references/agents/buyer-journey-designer.md`: Map the buyer journey from first problem awareness to purchase and adoption. Use in Stage 03 Audience & ICP.
 - `references/agents/campaign-architect.md`: Write the Campaign Framework: campaign themes, phases, audiences, offers and assets. Use in Stage 06 GTM Strategy.
 - `references/agents/campaign-manager.md`: Run each campaign end to end, from brief to go-live: write the Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its named decision maker. The…
-- `references/agents/campaign-tracker.md`: Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live…
+- `references/agents/campaign-tracker.md`: Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is…
 - `references/agents/channel-planner.md`: Write the Channel Strategy: which channels reach the ICP, their role, priority and owner. Use in Stage 06 GTM Strategy.
 - `references/agents/communications-lead.md`: Write the internal launch comms and the external announcement draft. Use in Stage 08 Launch & Activation.
 - `references/agents/competitive-intelligence-analyst.md`: Run the competitive analysis: profile competitors and capture competitive signals; supply the competitor evidence for differentiation in positioning. Shared role: Stage 02 Market Intelligence and…
@@ -50,6 +50,7 @@ Every agent, command and playbook in this skill, with one line each.
 - `references/agents/stakeholder-alignment-lead.md`: Map who has a stake in the initiative and agree the business objectives and success criteria with them. Use in Stage 01 Intake & Alignment.
 - `references/agents/stakeholder-update-writer.md`: Write short status updates for leadership and stakeholders from the PMM OS Board: where the initiative stands, what was approved, the decisions needed and the top risks. Not launch comms. Answers…
 - `references/agents/value-modeling-agent.md`: Find the value metric: the unit of customer value pricing should track. Writes the Value Metric Analysis. Use in Stage 05 Pricing & Packaging.
+- `references/agents/video-campaign-agent.md`: Plan commercial marketing video campaigns: the Video Campaign Brief, two or three Video Reel Concept routes for the PMM to pick from, the timed Video Reel Script in 15s, 30s and 60s versions, and…
 - `references/agents/win-loss-analyst.md`: Write the Win/Loss Synthesis: why deals were won or lost, patterns by segment and competitor. Use in Stage 10 Learn & Refresh.
 - `references/agents/workstream-coordinator.md`: Run multi-chat workstreams: name them with the PMM, write each handover on the board, give the one prompt that starts a new chat, and answer status of <workstream> with real counts. Use when an…
 
@@ -83,12 +84,16 @@ Every agent, command and playbook in this skill, with one line each.
 - `references/commands/positioning.md`: Stage 04 Positioning & Messaging: differentiation, value propositions, messaging architecture.
 - `references/commands/pricing.md`: Stage 05 Pricing & Packaging: value-based pricing, offers, packaging strategy.
 - `references/commands/publish.md`: Publish approved deliverables to Claude docs, Google Docs/Drive, Notion or Confluence, after your approval.
+- `references/commands/reel-concept.md`: Write the Video Reel Concept: two or three creative routes with hook, big idea, visual style, tone, mood and reference notes, and why each fits the positioning. The PMM picks one.
+- `references/commands/reel-script.md`: Write the Video Reel Script for the chosen route: hook in 0 to 3 seconds, beats, voice-over, on-screen text and supers, b-roll, music and sound, end card; 15s, 30s and 60s versions, 9:16 and 16:9…
 - `references/commands/review.md`: Run Governance Check: map the approval gates, and check a deliverable before approval and publishing.
 - `references/commands/risks.md`: Show and update the launch and GTM risk register: each risk with owner, likelihood, impact and mitigation.
 - `references/commands/settings.md`: Show and change the initiative's settings: publishing destination, approvers, stage path, workstreams.
 - `references/commands/social.md`: Plan social media: the Social Media Plan (objectives, channels, pillars, cadence) and the Content Calendar, with posts drafted from the Messaging House.
 - `references/commands/status.md`: Show where the initiative stands: the stages, the deliverables, open items and workstreams.
+- `references/commands/storyboard.md`: Lay out the Storyboard & Cut-Down Plan: the scene-by-scene storyboard and shot list, then every cut-down with its platform, aspect ratio, length, captions and safe zones.
 - `references/commands/update.md`: Write a short status update for leadership or stakeholders from the PMM OS Board: status, approvals, decisions needed, top risks. Not launch comms.
+- `references/commands/video-campaign.md`: Plan a commercial video campaign: the Video Campaign Brief (objective, audience, core message, offer, CTA, channels and formats, budget, KPIs, claims check), then the concept, script and storyboard.
 - `references/commands/voice.md`: Check customer-facing assets against the Messaging House tone, approved words and words to avoid, before Governance Check.
 - `references/commands/workstreams.md`: List the initiative's workstreams with owner, stage, status and next step, or split the work into named workstreams across chats or people.
 

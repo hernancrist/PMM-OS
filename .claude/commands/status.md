@@ -34,7 +34,7 @@ In a chat, reply `board`, `task <n>` or `docs`. "Status of Enablement" works in 
 ### Standard
 
 ```
-[Initiative] · Task 17 of 46 · Messaging House · Messaging Architect · question 2 of 3
+[Initiative] · Task 17 of 50 · Messaging House · Messaging Architect · question 2 of 3
 Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 
 Open items
@@ -47,11 +47,11 @@ Open items
 ✓ T11–T14  03 Audience & ICP          3 of 4 · 1 deferred
 ● T15–T19  04 Positioning & Messaging 2 of 5 · T17 Messaging House
 ○ T20–T23  05 Pricing & Packaging     0 of 4
-○ T24–T29  06 GTM Strategy            0 of 6
-○ T30–T33  07 Sales Enablement        0 of 4
-○ T34–T38  08 Launch & Activation     0 of 5
-○ T39–T43  09 Measure & Optimize      0 of 5
-○ T44–T46  10 Learn & Refresh         0 of 3
+○ T24–T33  06 GTM Strategy            0 of 10
+○ T34–T37  07 Sales Enablement        0 of 4
+○ T38–T42  08 Launch & Activation     0 of 5
+○ T43–T47  09 Measure & Optimize      0 of 5
+○ T48–T50  10 Learn & Refresh         0 of 3
 
 Next: answer question 2 of 3 for the Messaging House.
 ```

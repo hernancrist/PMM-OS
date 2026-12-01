@@ -2,7 +2,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one column of numbered setup steps, then image grids; every image opens in a zoomable overlay. */
+/* Layout: a Claude / ChatGPT tab switch, one column of numbered setup steps per tab, then shared image grids; every image opens in a zoomable overlay. */
 :root {
   --bg: oklch(97.5% .004 250); --surface: oklch(100% 0 0); --fg: oklch(18% .022 265); --muted: oklch(45% .02 260);
   --line: oklch(18% .022 265 / .1); --electric: oklch(53% .21 264); --violet: oklch(53% .19 295); --soft: oklch(53% .21 264 / .08);
@@ -47,6 +47,16 @@ figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 
 figcaption { font-size: .9375rem; color: var(--muted); }
 figcaption b { color: var(--fg); font-weight: 500; }
 .wide { grid-column: 1 / -1; }
+.tabs { display: flex; gap: 6px; padding: 5px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); width: fit-content; max-width: 100%; position: sticky; top: 10px; z-index: 5; box-shadow: 0 8px 24px -16px oklch(18% .022 265 / .35); }
+.tabs button { font: 600 1rem/1 var(--sans); color: var(--muted); background: none; border: 0; border-radius: 999px; min-height: 44px; padding: 0 22px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.tabs button[aria-selected="true"] { color: #fff; background: linear-gradient(135deg, var(--electric), var(--violet)); }
+.tabs button:focus-visible { outline: 2px solid var(--electric); outline-offset: 2px; }
+.tabs .sub { font: 500 .75rem/1 var(--mono); letter-spacing: .06em; opacity: .8; }
+.panel { display: flex; flex-direction: column; gap: 56px; }
+.panel[hidden], .lb[hidden] { display: none; }
+.note { margin: 0; padding: 14px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: .9375rem; max-width: 72ch; }
+.note b { color: var(--fg); font-weight: 600; }
+.note a, .step a { color: var(--electric); }
 .foot { color: var(--muted); font-size: .875rem; font-family: var(--mono); }
 .foot a { color: var(--electric); }
 
@@ -72,11 +82,17 @@ figcaption b { color: var(--fg); font-weight: 500; }
   <header>
     <span class="mark" aria-hidden="true"></span>
     <p class="eyebrow">PMM OS · Visual guide</p>
-    <h1>Set up PMM OS in Claude, step by step</h1>
-    <p class="lede">Eight steps, about three minutes, once. Then you type “Start PMM OS” in any new chat and the PMM OS Board opens beside it.</p>
+    <h1>Set up PMM OS in Claude or ChatGPT, step by step</h1>
+    <p class="lede">Pick the app you use. Set it up once, in about five minutes. Then you type “Start PMM OS” in any new chat: the same questions, agents and PMM OS Board in both.</p>
     <p class="tip">🔍 Click any image to open it large. Scroll or pinch to zoom, drag to move, arrow keys for next.</p>
   </header>
 
+  <div class="tabs" role="tablist" aria-label="Which app you use">
+    <button type="button" role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="true">Claude <span class="sub">8 steps</span></button>
+    <button type="button" role="tab" id="tab-chatgpt" aria-controls="panel-chatgpt" aria-selected="false" tabindex="-1">ChatGPT <span class="sub">7 steps</span></button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude">
   <section aria-labelledby="claude">
     <div class="sec-h"><p class="eyebrow">Claude · web, desktop or phone app</p><h2 id="claude">Add PMM OS to Claude</h2></div>
     <button class="shot" type="button" data-cap="All eight steps at a glance"><img src="images/setup/setup-overview.png" alt="The eight setup steps as thumbnails with arrows" loading="lazy" width="2880" height="1180"><span class="zoom">Zoom</span></button>
@@ -109,12 +125,39 @@ figcaption b { color: var(--fg); font-weight: 500; }
     </div>
   </section>
 
+  </div>
+
+  <div class="panel" role="tabpanel" id="panel-chatgpt" aria-labelledby="tab-chatgpt" hidden>
+  <section aria-labelledby="chatgpt">
+    <div class="sec-h"><p class="eyebrow">ChatGPT · web, desktop or phone app</p><h2 id="chatgpt">Add PMM OS to ChatGPT, as a plugin</h2><p>The same PMM OS as in Claude. ChatGPT gives you the PMM OS Board as a page to open in a browser tab beside the chat, and a fresh copy when you say “board”.</p></div>
+    <button class="shot" type="button" data-cap="All seven ChatGPT steps at a glance"><img src="images/setup/setup-overview-chatgpt.png" alt="The seven ChatGPT setup steps as thumbnails with arrows" loading="lazy" width="2880" height="1180"><span class="zoom">Zoom</span></button>
+    <ol class="steps">
+      <li class="step"><span class="num">1</span><h3>Download the plugin file</h3><p class="see">Open <a href="https://github.com/hernancrist/PMM-OS/blob/main/chatgpt/pmm-os-chatgpt-plugin.zip" target="_blank" rel="noopener">pmm-os-chatgpt-plugin.zip</a> on GitHub and click <b>Download raw file</b>. Keep it as a .zip file.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 1 · Download the plugin file"><img src="images/setup/gpt-1-download-plugin.png" alt="Illustration: the GitHub file page with Download raw file marked 1" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">2</span><h3>Open Plugins in ChatGPT</h3><p class="see">It is in the left sidebar. <b>Not there?</b> Open Settings, then Plugins.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 2 · Open Plugins"><img src="images/setup/gpt-2-open-plugins.png" alt="Illustration: the ChatGPT sidebar with Plugins marked 2" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">3</span><h3>Click Add, then Upload plugin archive</h3><p class="see">Pick <code>pmm-os-chatgpt-plugin.zip</code>.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 3 · Add, then Upload plugin archive"><img src="images/setup/gpt-3-upload-archive.png" alt="Illustration: the Add menu with Upload plugin archive marked 3" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">4</span><h3>Click Add plugin, then Install plugin</h3><p class="see"><b>You should see:</b> PMM OS in your plugins. <b>Only a Skills tab?</b> Click Add, Upload from your computer, and pick <a href="https://github.com/hernancrist/PMM-OS/blob/main/chatgpt/pmm-os-chatgpt-skill.zip" target="_blank" rel="noopener">pmm-os-chatgpt-skill.zip</a> instead.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 4 · Add plugin, then Install plugin"><img src="images/setup/gpt-4-install.png" alt="Illustration: the upload window with Add plugin marked 4" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">5</span><h3>Open a new chat and type “Start PMM OS”</h3><p class="see">Say <b>PMM OS</b>, so ChatGPT uses this plugin.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 5 · Type Start PMM OS in a new chat"><img src="images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with Start PMM OS typed, marked 5" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">6</span><h3>Open the board file ChatGPT gives you</h3><p class="see"><b>You should see:</b> <code>pmm-os-board.html</code> and Task 0 · Start · Question 1 of 6, “What are you working on?”, with numbered choices. Open the file in a new browser tab.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 6 · Question 1 of 6 and the board file"><img src="images/setup/gpt-6-question-and-board.png" alt="Illustration: the board file marked 6 above question 1 with numbered choices" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">7</span><h3>Put the board beside the chat and reply with a number</h3><p class="see"><b>You should see:</b> Question 2 of 6. Say <b>board</b> any time for a fresh copy of the board.</p>
+        <button class="shot" type="button" data-cap="ChatGPT step 7 · The board beside the chat, on question 2"><img src="images/setup/gpt-7-board-beside-chat.png" alt="Illustration: the reply 1 marked 7 and the board in a browser tab on question 2 of 6" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+    </ol>
+    <p class="note"><b>No Plugins in your ChatGPT?</b> It depends on your plan and your workspace's settings. Use a ChatGPT Project instead: paste the instructions and upload the pack, as in <a href="https://github.com/hernancrist/PMM-OS/blob/main/chatgpt/README.md" target="_blank" rel="noopener">PMM OS in ChatGPT</a>.</p>
+  </section>
+  </div>
+
   <section aria-labelledby="flow">
     <div class="sec-h"><p class="eyebrow">How it works</p><h2 id="flow">The workflow, from Start to published</h2><p>You answer in the chat. Each deliverable is a numbered task with the same five steps, and nothing is published without your yes.</p></div>
     <div class="grid">
       <figure class="wide"><button class="shot" type="button" data-cap="User workflow: Start PMM OS → questions → tasks → reviews → publish → next task"><img src="images/user-workflow.svg" alt="User workflow diagram" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>User workflow.</b> From “Start PMM OS” to each published deliverable.</figcaption></figure>
       <figure class="wide"><button class="shot" type="button" data-cap="Every task's steps: Your answers → Draft → Your review → Governance Check → Approved → Published"><img src="images/task-steps.svg" alt="Task steps diagram" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>Every task's steps.</b> What happens at each one.</figcaption></figure>
       <figure class="wide"><button class="shot" type="button" data-cap="Three ways to run it: Claude Code, a Claude chat, and the board"><img src="images/pmm-os-paths.png" alt="Three ways to run PMM OS" loading="lazy" width="2700" height="1620"><span class="zoom">Zoom</span></button><figcaption><b>Three ways to run it.</b> Claude Code, a Claude chat, and the board.</figcaption></figure>
+      <figure class="wide"><button class="shot" type="button" data-cap="Video campaigns: brief → concept routes → timed script → storyboard and cut-downs"><img src="images/video-campaign-flow.svg" alt="The Video Campaign Agent's four deliverables: brief, concept, script, storyboard and cut-down plan" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>Video campaigns.</b> Say “Plan the video campaign”: the brief, two or three concept routes, the timed script, then the storyboard and every cut-down.</figcaption></figure>
       <figure><button class="shot" type="button" data-cap="The 10 connected stages"><img src="images/lifecycle.svg" alt="The 10 stages" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>The 10 stages,</b> in four layers.</figcaption></figure>
       <figure><button class="shot" type="button" data-cap="How it works in three steps"><img src="images/how-it-works.svg" alt="How it works" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>How it works:</b> context, agents, review.</figcaption></figure>
       <figure><button class="shot" type="button" data-cap="The four layers"><img src="images/layers.svg" alt="The four layers" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>The four layers:</b> intelligence, strategy, activation, optimization.</figcaption></figure>
@@ -158,7 +201,28 @@ figcaption b { color: var(--fg); font-weight: 500; }
 
 <script>
 (function () {
-  var shots = Array.prototype.slice.call(document.querySelectorAll(".shot"));
+  // Tabs: Claude or ChatGPT. The choice is remembered for this viewer when the browser allows it.
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function pick(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+    try { localStorage.setItem("pmm-os-guide-tab", tab.id); } catch (e) { /* remembered for this visit only */ }
+  }
+  tabs.forEach(function (t, k) {
+    t.addEventListener("click", function () { pick(t); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); pick(tabs[(k + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length], true); }
+    });
+  });
+  var want = /chatgpt/i.test(location.hash) ? "tab-chatgpt" : null;
+  try { want = want || localStorage.getItem("pmm-os-guide-tab"); } catch (e) { /* no stored choice */ }
+  if (want && document.getElementById(want)) pick(document.getElementById(want));
+
+  var all = Array.prototype.slice.call(document.querySelectorAll(".shot")), shots = all;
   var lb = document.getElementById("lb"), stage = document.getElementById("lbStage"), img = document.getElementById("lbImg");
   var cap = document.getElementById("lbCap"), count = document.getElementById("lbCount");
   var i = 0, s = 1, fit = 1, x = 0, y = 0, last = null;
@@ -185,10 +249,10 @@ figcaption b { color: var(--fg); font-weight: 500; }
     count.textContent = (i + 1) + " / " + shots.length;
     if (img.complete) doFit(false);
   }
-  function open(k) { last = document.activeElement; lb.hidden = false; document.body.style.overflow = "hidden"; show(k); document.getElementById("lbClose").focus(); }
+  function open(k) { last = document.activeElement; shots = all.filter(function (b) { return b.offsetParent !== null; }); lb.hidden = false; document.body.style.overflow = "hidden"; show(k); document.getElementById("lbClose").focus(); }
   function close() { lb.hidden = true; document.body.style.overflow = ""; img.removeAttribute("src"); if (last) last.focus(); }
 
-  shots.forEach(function (b, k) { b.addEventListener("click", function () { open(k); }); });
+  all.forEach(function (b) { b.addEventListener("click", function () { open(all.filter(function (v) { return v.offsetParent !== null; }).indexOf(b)); }); });
   document.getElementById("lbClose").onclick = close;
   document.getElementById("lbIn").onclick = function () { zoomAt(1.4, null, null, true); };
   document.getElementById("lbOut").onclick = function () { zoomAt(1 / 1.4, null, null, true); };

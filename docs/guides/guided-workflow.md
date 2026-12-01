@@ -72,7 +72,7 @@ Every path is a recommendation. Add, skip or reorder stages in the playback, or 
 | 03 | Audience & ICP | A clear target audience | ICP Definition, Persona Profiles, Buying Committee Map, Buyer Journey |
 | 04 | Positioning & Messaging | A consistent market narrative | Positioning Statement, Value Proposition Framework, Messaging House, Differentiation Matrix, Audience-Specific Narratives |
 | 05 | Pricing & Packaging | Commercial structure aligned to value | Value Metric Analysis, Packaging Options, Pricing Rationale, Offer Architecture |
-| 06 | GTM Strategy | An orchestrated plan | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan |
+| 06 | GTM Strategy | An orchestrated plan | GTM Plan, Channel Strategy, Campaign Framework, Launch Tiering, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan |
 | 07 | Sales Enablement | Field-ready materials | Competitive Battlecards, Pitch Narrative, Objection Handling Guide, Discovery Questions |
 | 08 | Launch & Activation | A coordinated market moment | Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, Content Calendar |
 | 09 | Measure & Optimize | Evidence of what is working | KPI Framework, Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
@@ -108,7 +108,7 @@ The Orchestrator offers once to split them into named workstreams. See [multi-wo
 PMM OS is task based. Task 0 is Start; then each deliverable on your path is one task, numbered in path order and grouped under its stage. Every task runs the same steps: Your answers → Draft → Your review → Governance Check → Approved.
 
 ```
-[Initiative] · Task 17 of 46 · Messaging House · question 2 of 3
+[Initiative] · Task 17 of 50 · Messaging House · question 2 of 3
 Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 
 ✓ T0       Start                      6 of 6 questions

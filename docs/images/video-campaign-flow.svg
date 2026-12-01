@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="t d">
+<title id="t">The Video Campaign Agent's four deliverables</title>
+<desc id="d">1. Video Campaign Brief. 2. Video Reel Concept: two or three routes, the PMM picks one. 3. Video Reel Script: timed, in 15, 30 and 60 second versions. 4. Storyboard and Cut-Down Plan: scenes and every platform version. Each runs the five task steps. A video tool connector is optional; the Campaign Tracker tracks results from real data.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <linearGradient id="brandDiag" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f6ff0"/><stop offset="1" stop-color="#9b7af0"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4f6ff0" stop-opacity="0.45"/><stop offset="1" stop-color="#4f6ff0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#9b7af0" stop-opacity="0.40"/><stop offset="1" stop-color="#9b7af0" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  
+</defs>
+<rect width="1440" height="520" rx="20" fill="#0f1420"/>
+<rect width="1440" height="520" rx="20" fill="url(#grid)"/>
+<ellipse cx="1300" cy="30" rx="380" ry="200" fill="url(#glowViolet)"/>
+<text x="48" y="58" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#a3abbf">VIDEO CAMPAIGN AGENT · STAGE 06</text>
+<text x="48" y="92" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f4f6fa">From the messaging house <tspan fill="url(#brand)">to scripts and cut-downs.</tspan></text>
+<rect x="48.0" y="132" width="319.5" height="250" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="48.0" y="132" width="319.5" height="4" rx="2" fill="#4f6ff0"/>
+<circle cx="84.0" cy="176" r="20" fill="#4f6ff0" fill-opacity="0.16" stroke="#4f6ff0"/>
+<text x="84.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#4f6ff0">1</text>
+<text x="68.0" y="228" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Video Campaign Brief</text>
+<text x="68.0" y="260" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">The goal, the audience, the one</text>
+<text x="68.0" y="280" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">message from the messaging house,</text>
+<text x="68.0" y="300" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">the offer, the CTA, where each video</text>
+<text x="68.0" y="320" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">runs, KPIs. Budget TBD until you</text>
+<text x="68.0" y="340" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">give it.</text>
+<path d="M371.5 251.0 L385.5 257.0 L371.5 263.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="389.5" y="132" width="319.5" height="250" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="389.5" y="132" width="319.5" height="4" rx="2" fill="#9b7af0"/>
+<circle cx="425.5" cy="176" r="20" fill="#9b7af0" fill-opacity="0.16" stroke="#9b7af0"/>
+<text x="425.5" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#9b7af0">2</text>
+<text x="409.5" y="228" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Video Reel Concept</text>
+<text x="409.5" y="260" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">Two or three concept routes, each</text>
+<text x="409.5" y="280" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">with its hook, big idea, visual</text>
+<text x="409.5" y="300" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">style and tone, and why it fits the</text>
+<text x="409.5" y="320" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">positioning. You pick one.</text>
+<path d="M713.0 251.0 L727.0 257.0 L713.0 263.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="731.0" y="132" width="319.5" height="250" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="731.0" y="132" width="319.5" height="4" rx="2" fill="#e27bc0"/>
+<circle cx="767.0" cy="176" r="20" fill="#e27bc0" fill-opacity="0.16" stroke="#e27bc0"/>
+<text x="767.0" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e27bc0">3</text>
+<text x="751.0" y="228" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Video Reel Script</text>
+<text x="751.0" y="260" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">A timed script: the hook in the</text>
+<text x="751.0" y="280" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">first 3 seconds, the beats,</text>
+<text x="751.0" y="300" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">voice-over, on-screen text, shots,</text>
+<text x="751.0" y="320" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">music notes, the end card. 15, 30</text>
+<text x="751.0" y="340" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">and 60 second versions.</text>
+<path d="M1054.5 251.0 L1068.5 257.0 L1054.5 263.0" fill="none" stroke="#9b7af0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1072.5" y="132" width="319.5" height="250" rx="16" fill="#161c2b" stroke="#2a3350"/>
+<rect x="1072.5" y="132" width="319.5" height="4" rx="2" fill="#3cc6b0"/>
+<circle cx="1108.5" cy="176" r="20" fill="#3cc6b0" fill-opacity="0.16" stroke="#3cc6b0"/>
+<text x="1108.5" y="182" text-anchor="middle" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#3cc6b0">4</text>
+<text x="1092.5" y="228" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f6fa">Storyboard &amp; Cut-Down Plan</text>
+<text x="1092.5" y="260" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">Scene by scene, then every cut-down:</text>
+<text x="1092.5" y="280" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">16:9 and 9:16, lengths, captions and</text>
+<text x="1092.5" y="300" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a3abbf">safe zones for each channel.</text>
+<rect x="48.0" y="416" width="509.0" height="28" rx="14" fill="#4f6ff0" fill-opacity="0.10" stroke="#4f6ff0" stroke-opacity="0.7"/>
+<text x="61.0" y="434.5" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f6fa">Each one: your answers, draft, your review, Governance Check, approved</text>
+<rect x="48.0" y="462" width="805.7" height="28" rx="14" fill="#f0b45a" fill-opacity="0.10" stroke="#f0b45a" stroke-opacity="0.7" stroke-dasharray="4 4"/>
+<text x="61.0" y="480.5" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f6fa">Optional: a video tool connector (Adobe, Canva, YouTube, Vimeo) if you have one. Without it you get the documents</text>
+<rect x="900.0" y="416" width="440.0" height="28" rx="14" fill="#3cc6b0" fill-opacity="0.10" stroke="#3cc6b0" stroke-opacity="0.7"/>
+<text x="913.0" y="434.5" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f6fa">Results tracked by the Campaign Tracker, from real data only</text>
+<rect x="0.5" y="0.5" width="1439" height="519" rx="19.5" fill="none" stroke="#2a3350"/>
+</svg>

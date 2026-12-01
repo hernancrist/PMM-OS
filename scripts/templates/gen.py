@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the 46 deliverable templates, templates/README.md and the 10 stage playbooks
+"""Generate the 50 deliverable templates, templates/README.md and the 10 stage playbooks
 (.claude/skills/stage-*.md) from the data in this folder.
 
 Usage:
@@ -16,7 +16,7 @@ B = {}
 for m in (bodies_a, bodies_b, bodies_c, bodies_d, bodies_e):
     B.update(m.B)
 assert set(B) == set(T), (set(T) ^ set(B))
-assert len(T) == 46
+assert len(T) == 50
 
 SFOLDER = {n: f"{n}-{k}" for n, k, _ in STAGES}
 SNAME = {n: name for n, _, name in STAGES}
@@ -104,7 +104,7 @@ for slug in ORDER:
 
 # README
 r = ["# PMM OS Templates", "",
-     "**The 46 deliverable templates, one folder per stage, with the AI agent that owns each.**", "",
+     "**The 50 deliverable templates, one folder per stage, with the AI agent that owns each.**", "",
      "## Description",
      "Each template is the skeleton an agent fills in with the PMM. Every one follows `docs/reference/document-format.md`: Title, Subtitle, the header table (Initiative, Stage, Owner, Status, Last updated), TL;DR, Description (with contributors, what it builds on and what it informs) and Next Action; then the template's own sections and Open Items; then Sources and Assumptions and the Approval table. Templates use bracketed placeholders and short prompts instead of sample content, and every fact cites a source or is labeled an assumption. The stage playbooks in `.claude/skills/stage-*.md` say who works on what, in which order.", "",
      "## Templates", "",

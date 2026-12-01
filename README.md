@@ -14,9 +14,9 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4f6ff0?style=flat-square" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Free%20%26%20public-yes-9b7af0?style=flat-square" alt="Free and public">
-  <img src="https://img.shields.io/badge/agents-48-4f6ff0?style=flat-square" alt="48 agents">
-  <img src="https://img.shields.io/badge/deliverables-46-9b7af0?style=flat-square" alt="46 deliverable templates">
-  <img src="https://img.shields.io/badge/commands-36-e27bc0?style=flat-square" alt="36 commands">
+  <img src="https://img.shields.io/badge/agents-49-4f6ff0?style=flat-square" alt="49 agents">
+  <img src="https://img.shields.io/badge/deliverables-50-9b7af0?style=flat-square" alt="50 deliverable templates">
+  <img src="https://img.shields.io/badge/commands-40-e27bc0?style=flat-square" alt="40 commands">
   <img src="https://img.shields.io/badge/stages-10-3cc6b0?style=flat-square" alt="10 stages">
 </p>
 
@@ -39,14 +39,14 @@
   <a href="#how-you-work-with-it">Your workflow</a> ·
   <a href="#tasks">Tasks</a> ·
   <a href="#the-pmm-lifecycle">The 10 stages</a> ·
-  <a href="#agents">All 48 agents</a> ·
+  <a href="#agents">All 49 agents</a> ·
   <a href="#the-pmm-os-board">The board</a> ·
   <a href="#commands">Commands</a> ·
   <a href="#faq-and-troubleshooting">FAQ</a>
 </p>
 
 > **TL;DR**
-> 1. PMM OS is **48 AI agents**, **46 deliverable templates** and **10 connected stages** for product marketing, from intake to learning.
+> 1. PMM OS is **49 AI agents**, **50 deliverable templates** and **10 connected stages** for product marketing, from intake to learning.
 > 2. Add it to Claude, open a new chat and say *"Start PMM OS."* The board opens beside the chat and Claude asks Start question 1 of 6.
 > 3. Every deliverable is one numbered task: the agent asks, Claude drafts, you review, Governance Check runs, you approve.
 > 4. Every claim has a source or is labeled an assumption. Nothing is invented, and nothing is published without your yes.
@@ -54,7 +54,7 @@
 
 ## What Is PMM OS?
 
-PMM OS is **48 AI agents that write the deliverables of product marketing**: briefs, competitor profiles, ICPs, positioning, messaging houses, GTM plans, battlecards, launch plans, KPI frameworks, retrospectives. You make the decisions. The agents ask, draft, and wait for your approval at every step.
+PMM OS is **49 AI agents that write the deliverables of product marketing**: briefs, competitor profiles, ICPs, positioning, messaging houses, GTM plans, battlecards, launch plans, KPI frameworks, retrospectives. You make the decisions. The agents ask, draft, and wait for your approval at every step.
 
 **AI accelerates the work. Product marketers own the strategy.**
 
@@ -98,7 +98,7 @@ Pick one row and follow its steps.
 | In the Claude app (web, desktop or phone), not in a code editor | **A · Claude** (recommended) | About 3 minutes | [Path A steps](#path-a--claude) |
 | In a folder, with Claude Code | **B · Claude Code** | About 5 minutes | [Path B steps](#path-b--claude-code) |
 | In Cursor | **C · Cursor** | About 10 minutes | [Path C steps](#path-c--cursor) |
-| In ChatGPT | **D · ChatGPT** | About 10 minutes | [Path D steps](#path-d--chatgpt) |
+| In ChatGPT | **D · ChatGPT** (the PMM OS plugin) | About 5 minutes | [Path D steps](#path-d--chatgpt) |
 
 Not sure? If you do not use a terminal, pick **A**. The questions, the deliverables and the approval rules are the same on every path.
 
@@ -132,12 +132,12 @@ Not sure? If you do not use a terminal, pick **A**. The questions, the deliverab
 
 | | **A · Claude** | **B · Claude Code** | **C · Cursor** | **D · ChatGPT** |
 |---|---|---|---|---|
-| **Setup** | The PMM OS plugin, added to your own Claude account (or a Claude Project with the files in `claude-ai/`) | The `pmm-os` plugin from this repo's marketplace | The `.claude`, `.cursor`, `templates` and `docs` folders in your project folder | A ChatGPT Project with the instructions and the 10-file pack in `chatgpt/pack/` |
+| **Setup** | The PMM OS plugin, added to your own Claude account (or a Claude Project with the files in `claude-ai/`) | The `pmm-os` plugin from this repo's marketplace | The `.claude`, `.cursor`, `templates` and `docs` folders in your project folder The PMM OS plugin for ChatGPT, uploaded once (`chatgpt/pmm-os-chatgpt-plugin.zip`), or a ChatGPT Project with `chatgpt/pack/` |
 | **How you start** | "Start PMM OS" | `/pmm-os:guide` | "Read `.claude/agents/pmm-orchestrator.md` and start PMM OS" | "Start PMM OS" |
 | **How you answer** | Choices to tap | Numbered options | Numbered options | Numbered options |
-| **Agents** | All 48, one at a time, from the plugin | All 48 as subagents | `.cursor/agents/` and `.cursor/rules/` | One role at a time, from the pack |
+| **Agents** | All 49, one at a time, from the plugin | All 49 as subagents | `.cursor/agents/` and `.cursor/rules/` | One role at a time, from the pack |
 | **Deliverables** | Claude docs and pages | Markdown files in `initiatives/<initiative>/` | Markdown files in `initiatives/<initiative>/` | Files in the chat or canvas |
-| **The board** | A live page beside the chat | `/pmm-os:board`, as text | `board`, as text | `board`, as text |
+| **The board** | A live page beside the chat | `/pmm-os:board`, as text | `board`, as text | The same board page, as a file ChatGPT refreshes (`board`) |
 | **Publishing** | Google Drive, Notion or Atlassian connector (after your yes) | The same connectors, after your yes | The same, after your yes | The connectors your workspace has, after your yes |
 
 More: [Platform compatibility](docs/guides/platform-compatibility.md).
@@ -284,7 +284,7 @@ Three commands, about 5 minutes. Open Claude Code in the folder where you want y
 
 You should see: the PMM Orchestrator opens with `Task 0 · Start · question 1 of 6`, asks "What are you working on?" with numbered options, and shows your connectors in one line. Reply with a number.
 
-All 48 agents run as subagents, and all 36 commands are `/pmm-os:<command>`. Deliverables are saved in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml` tracking where you are.
+All 49 agents run as subagents, and all 40 commands are `/pmm-os:<command>`. Deliverables are saved in `initiatives/<initiative>/`, one folder per stage, with `progress.yaml` tracking where you are.
 
 ### Path C · Cursor
 
@@ -299,15 +299,59 @@ You should see: Start question 1 of 6, "What are you working on?", with numbered
 
 ### Path D · ChatGPT
 
-About 10 minutes.
+For PMMs who work in ChatGPT. It is the same PMM OS as in Claude, added as a plugin: the same agents, questions, deliverables and approval rules, and the same PMM OS Board, which ChatGPT gives you as a page to open beside the chat.
 
-1. **Download PMM OS:** **Code → Download ZIP**, unzip it, and open the `chatgpt` folder.
-2. **Create a Project** in ChatGPT (for example "PMM OS").
-3. **Paste the instructions:** everything below the line in [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) goes into the project's **Instructions**.
-4. **Upload the 10 files** in [`chatgpt/pack/`](chatgpt/pack/).
-5. **Start a chat** in the project and say: *"Start PMM OS."*
+**Set it up once: 7 steps, about 5 minutes.** The pictures are illustrations of the ChatGPT screens, so yours can look a little different. The numbered ring marks what to click. All of them, zoomable, in the [Visual guide](https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF) (ChatGPT tab).
 
-You should see: Start question 1 of 6, "What are you working on?", with numbered choices. Reply with a number, or `board` for the board as text. A team can also share one custom GPT: [PMM OS in ChatGPT](chatgpt/README.md).
+<p align="center">
+  <a href="docs/images/setup/setup-overview-chatgpt.png" title="Open full size"><img src="docs/images/setup/setup-overview-chatgpt.png" alt="The seven ChatGPT setup steps as thumbnails with arrows: 1 download the plugin file, 2 open Plugins, 3 Add then Upload plugin archive, 4 Add plugin then Install, 5 new chat and type Start PMM OS, 6 question 1 and the board file, 7 the board beside the chat" width="100%"></a>
+</p>
+
+#### Step 1. Download the plugin file
+
+**Open [`chatgpt/pmm-os-chatgpt-plugin.zip`](chatgpt/pmm-os-chatgpt-plugin.zip) and choose Download raw file.** Keep it as a `.zip` file.
+
+<a href="docs/images/setup/gpt-1-download-plugin.png" title="Open full size"><img src="docs/images/setup/gpt-1-download-plugin.png" alt="Illustration: the GitHub page for pmm-os-chatgpt-plugin.zip with Download raw file ringed and numbered 1" width="720"></a>
+
+#### Step 2. Open Plugins
+
+**In ChatGPT, click Plugins in the left sidebar.** Not there? Open **Settings**, then **Plugins**.
+
+<a href="docs/images/setup/gpt-2-open-plugins.png" title="Open full size"><img src="docs/images/setup/gpt-2-open-plugins.png" alt="Illustration: the ChatGPT sidebar with Plugins ringed and numbered 2" width="720"></a>
+
+#### Step 3. Upload the plugin
+
+**Choose Add, then Upload plugin archive, and pick `pmm-os-chatgpt-plugin.zip`.**
+
+<a href="docs/images/setup/gpt-3-upload-archive.png" title="Open full size"><img src="docs/images/setup/gpt-3-upload-archive.png" alt="Illustration: the Plugins page with the Add menu open and Upload plugin archive ringed and numbered 3" width="720"></a>
+
+#### Step 4. Install it
+
+**Choose Add plugin, then Install plugin.**
+
+<a href="docs/images/setup/gpt-4-install.png" title="Open full size"><img src="docs/images/setup/gpt-4-install.png" alt="Illustration: the Upload plugin archive window with pmm-os-chatgpt-plugin.zip and the Add plugin button ringed and numbered 4" width="720"></a>
+
+You should see: PMM OS in your plugins. Only a **Skills** tab? Choose **Add → Upload from your computer** and pick [`chatgpt/pmm-os-chatgpt-skill.zip`](chatgpt/pmm-os-chatgpt-skill.zip) instead.
+
+#### Step 5. Start PMM OS
+
+**Open a new chat and type "Start PMM OS".**
+
+<a href="docs/images/setup/gpt-5-start-pmm-os.png" title="Open full size"><img src="docs/images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with Start PMM OS typed and the send button ringed and numbered 5" width="720"></a>
+
+#### Step 6. Open the board file
+
+**ChatGPT asks Question 1 of 6 and gives you `pmm-os-board.html`. Open it in a new browser tab.**
+
+<a href="docs/images/setup/gpt-6-question-and-board.png" title="Open full size"><img src="docs/images/setup/gpt-6-question-and-board.png" alt="Illustration: ChatGPT shows the board file pmm-os-board.html, ringed and numbered 6, then Question 1 of 6 with five numbered choices" width="720"></a>
+
+#### Step 7. Answer with a number
+
+**Put the board beside ChatGPT and reply with a number.** Say `board` any time for a fresh copy.
+
+<a href="docs/images/setup/gpt-7-board-beside-chat.png" title="Open full size"><img src="docs/images/setup/gpt-7-board-beside-chat.png" alt="Illustration: the ChatGPT chat with the reply 1, ringed and numbered 7, and the PMM OS Board in a browser tab beside it on Question 2 of 6" width="720"></a>
+
+**No Plugins in your ChatGPT?** It depends on your plan and workspace settings. Use a ChatGPT Project instead: paste [`chatgpt/project-instructions.md`](chatgpt/project-instructions.md) (below its line) into the project's **Instructions** and upload the files in [`chatgpt/pack/`](chatgpt/pack/). Full steps: [PMM OS in ChatGPT](chatgpt/README.md).
 
 **Check it works, on any path.** The first reply after "Start PMM OS" asks Start question 1 of 6, with choices, and shows the connectors in one line. If it does not, re-check the Instructions step for your platform. Full guide: [Installation](docs/setup/installation.md).
 
@@ -338,7 +382,7 @@ Everything from here down explains how PMM OS works. Read a section when you nee
 
 ## How You Work With It
 
-In Claude Code you drive PMM OS with 36 commands, all named `/pmm-os:<command>`. In Claude, Cursor and ChatGPT you ask for the same work in plain words ("start positioning", "publish the messaging house"), or use a short reply.
+In Claude Code you drive PMM OS with 40 commands, all named `/pmm-os:<command>`. In Claude, Cursor and ChatGPT you ask for the same work in plain words ("start positioning", "publish the messaging house"), or use a short reply.
 
 ### What stays with you
 
@@ -366,7 +410,7 @@ Each step is skipped when a source already answers it. Rules: [`.claude/skills/g
 **Every turn opens with where you are:**
 
 ```
-[Initiative] · Task 17 of 46 · Messaging House · Messaging Architect · question 2 of 3
+[Initiative] · Task 17 of 50 · Messaging House · Messaging Architect · question 2 of 3
 Tasks: 16 approved · 1 in progress · 29 not started · Open items: 2
 ```
 
@@ -419,7 +463,7 @@ Plain-language definitions of the terms on this page.
 | **Scenario** | Your starting point: A launch, B reposition, C enablement, or D something else. It sets the recommended stage path. |
 | **Path** | The stages on your initiative, in order, as you accepted them at the playback. |
 | **Task** | One deliverable on your path, numbered in path order. Task 0 is Start. |
-| **Deliverable** | A document or page PMM OS writes from one of the 46 templates, such as the Messaging House. |
+| **Deliverable** | A document or page PMM OS writes from one of the 50 templates, such as the Messaging House. |
 | **Template** | The skeleton of a deliverable, in `templates/<stage-folder>/`, with bracketed placeholders only. |
 | **Agent** | An AI role with one job (for example the Messaging Architect). Each is a file in `.claude/agents/`. |
 | **Owner agent** | The agent that writes a deliverable. Contributors add their part. |
@@ -460,7 +504,7 @@ PMM OS is task based. Every deliverable is one task, and every task runs the sam
 
 | Scenario | Recommended path | Tasks |
 |----------|------------------|-------|
-| **A. Launch a New B2B SaaS Product** | 01 → 02 + 03 → 04 → 05 → 06 → 07 + 08 → 09 → 10 (the full path) | T1 Initiative Brief to T46 Messaging Refresh Recommendations |
+| **A. Launch a New B2B SaaS Product** | 01 → 02 + 03 → 04 → 05 → 06 → 07 + 08 → 09 → 10 (the full path) | T1 Initiative Brief to T50 Messaging Refresh Recommendations |
 | **B. Reposition Against a New Competitor** | 02 → 04 → 07 | T1–T6 Market Intelligence · T7–T11 Positioning & Messaging · T12–T15 Sales Enablement |
 | **C. Improve Sales Enablement** | 07 → 03 → 04 → 07 (audit, personas, persona-specific messaging, battlecards) | T1–T4 Audience & ICP · T5–T9 Positioning & Messaging · T10–T13 Sales Enablement (kept at the last visit) |
 | **D. Something else** | The Orchestrator recommends a path after Start question 2 | Numbered when you accept the playback |
@@ -510,10 +554,10 @@ The hard stops stay: nothing is published without your approval, Governance Chec
 
 ### Every task, in path order
 
-The 46 tasks of the full path (Scenario A). Each deliverable links to its template; each owner links to its agent.
+The 50 tasks of the full path (Scenario A). Each deliverable links to its template; each owner links to its agent.
 
 <details>
-<summary><b>All 46 tasks: stage, deliverable, owner, contributors, what it is, made as, informs</b> (click to expand)</summary>
+<summary><b>All 50 tasks: stage, deliverable, owner, contributors, what it is, made as, informs</b> (click to expand)</summary>
 
 | Task | Stage | Deliverable | Owner agent | Contributors | What it is | Made as | Informs |
 |-----:|-------|-------------|-------------|--------------|------------|---------|---------|
@@ -527,13 +571,13 @@ The 46 tasks of the full path (Scenario A). Each deliverable links to its templa
 | T8 | 02 Market Intelligence | [Interview Guide](templates/02-market-intelligence/interview-guide.md) | [Discovery Researcher](.claude/agents/discovery-researcher.md) | — | The conversation guide researchers use with customers and prospects, and who it is for. | Claude doc | Customer Insight Synthesis |
 | T9 | 02 Market Intelligence | [Customer Insight Synthesis](templates/02-market-intelligence/customer-insight-synthesis.md) | [Customer Insights Agent](.claude/agents/customer-insights-agent.md) | Discovery Researcher | What customers and prospects told us: their jobs, pains, triggers and words. | Claude doc | ICP Definition, Persona Profiles, Buyer Journey, Positioning Statement, Value Proposition Framework, Value Metric Analysis, Objection Handling Guide |
 | T10 | 02 Market Intelligence | [Trend Brief](templates/02-market-intelligence/trend-brief.md) | [Market Research Analyst](.claude/agents/market-research-analyst.md) | — | The trends shaping this market and what they mean for our strategy. | Claude doc | Positioning Statement |
-| T11 | 03 Audience & ICP | [ICP Definition](templates/03-audience-icp/icp-definition.md) | [ICP Strategist](.claude/agents/icp-strategist.md) | — | The companies we should target first and the ones we should not. | Claude doc | Persona Profiles, Buying Committee Map, Positioning Statement, Value Metric Analysis, GTM Plan |
+| T11 | 03 Audience & ICP | [ICP Definition](templates/03-audience-icp/icp-definition.md) | [ICP Strategist](.claude/agents/icp-strategist.md) | — | The companies we should target first and the ones we should not. | Claude doc | Persona Profiles, Buying Committee Map, Positioning Statement, Value Metric Analysis, GTM Plan, Video Campaign Brief |
 | T12 | 03 Audience & ICP | [Persona Profiles](templates/03-audience-icp/persona-profiles.md) | [Persona Researcher](.claude/agents/persona-researcher.md) | Customer Insights Agent | The people we sell to and serve, what they need, and how they decide. | Claude doc | Buying Committee Map, Buyer Journey, Value Proposition Framework, Audience-Specific Narratives, Packaging Options, Channel Strategy, Social Media Plan, Discovery Questions |
 | T13 | 03 Audience & ICP | [Buying Committee Map](templates/03-audience-icp/buying-committee-map.md) | [ICP Strategist](.claude/agents/icp-strategist.md) | Persona Researcher | Who takes part in the buying decision, what each person needs, and where deals stall. | Claude doc | Buyer Journey, Audience-Specific Narratives, Discovery Questions |
 | T14 | 03 Audience & ICP | [Buyer Journey](templates/03-audience-icp/buyer-journey.md) | [Buyer Journey Designer](.claude/agents/buyer-journey-designer.md) | Persona Researcher | How buyers move from problem to purchase to advocacy, and what they need at each step. | Claude doc (diagram) | Audience-Specific Narratives, Channel Strategy, Discovery Questions |
-| T15 | 04 Positioning & Messaging | [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Competitive Intelligence Analyst, Customer Insights Agent | The market position we will own and why the right customers will care. | Claude doc | Value Proposition Framework, Differentiation Matrix, Messaging House, Pricing Rationale, GTM Plan, Competitive Battlecards, External Announcement Draft |
+| T15 | 04 Positioning & Messaging | [Positioning Statement](templates/04-positioning-messaging/positioning-statement.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Competitive Intelligence Analyst, Customer Insights Agent | The market position we will own and why the right customers will care. | Claude doc | Value Proposition Framework, Differentiation Matrix, Messaging House, Pricing Rationale, GTM Plan, Video Reel Concept, Competitive Battlecards, External Announcement Draft |
 | T16 | 04 Positioning & Messaging | [Value Proposition Framework](templates/04-positioning-messaging/value-proposition-framework.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Messaging Architect, Customer Insights Agent | The value we deliver to each priority persona, and the proof behind it. | Claude doc | Messaging House, Value Metric Analysis, Pitch Narrative, Discovery Questions |
-| T17 | 04 Positioning & Messaging | [Messaging House](templates/04-positioning-messaging/messaging-house.md) | [Messaging Architect](.claude/agents/messaging-architect.md) | Competitive Intelligence Analyst, Customer Insights Agent | The single story we tell, the pillars that hold it up, and the proof behind each. | Claude page (artifact) + doc | Audience-Specific Narratives, GTM Plan, Campaign Framework, Campaign Brief, Social Media Plan, Pitch Narrative, Internal Comms, External Announcement Draft, Experiment Plan, Messaging Refresh Recommendations |
+| T17 | 04 Positioning & Messaging | [Messaging House](templates/04-positioning-messaging/messaging-house.md) | [Messaging Architect](.claude/agents/messaging-architect.md) | Competitive Intelligence Analyst, Customer Insights Agent | The single story we tell, the pillars that hold it up, and the proof behind each. | Claude page (artifact) + doc | Audience-Specific Narratives, GTM Plan, Campaign Framework, Campaign Brief, Social Media Plan, Video Campaign Brief, Video Reel Concept, Video Reel Script, Pitch Narrative, Internal Comms, External Announcement Draft, Experiment Plan, Messaging Refresh Recommendations |
 | T18 | 04 Positioning & Messaging | [Differentiation Matrix](templates/04-positioning-messaging/differentiation-matrix.md) | [Positioning Strategist](.claude/agents/positioning-strategist.md) | Competitive Intelligence Analyst | Where we are different, better, at parity or behind, on the criteria buyers use. | Claude doc (table) | Messaging House, Competitive Battlecards |
 | T19 | 04 Positioning & Messaging | [Audience-Specific Narratives](templates/04-positioning-messaging/audience-specific-narratives.md) | [Messaging Architect](.claude/agents/messaging-architect.md) | Competitive Intelligence Analyst, Customer Insights Agent | How the core story is told to each priority audience. | Claude doc | Campaign Framework, Pitch Narrative |
 | T20 | 05 Pricing & Packaging | [Value Metric Analysis](templates/05-pricing-packaging/value-metric-analysis.md) | [Value Modeling Agent](.claude/agents/value-modeling-agent.md) | Pricing Strategist | The unit of value we should charge for and the evidence behind it. | Claude doc | Packaging Options, Pricing Rationale |
@@ -541,28 +585,32 @@ The 46 tasks of the full path (Scenario A). Each deliverable links to its templa
 | T22 | 05 Pricing & Packaging | [Pricing Rationale](templates/05-pricing-packaging/pricing-rationale.md) | [Pricing Strategist](.claude/agents/pricing-strategist.md) | Value Modeling Agent | The prices we propose and the reasoning a finance or sales leader needs. | Claude doc | Offer Architecture, Competitive Battlecards, Objection Handling Guide |
 | T23 | 05 Pricing & Packaging | [Offer Architecture](templates/05-pricing-packaging/offer-architecture.md) | [Pricing Strategist](.claude/agents/pricing-strategist.md) | Packaging Analyst | Every offer a customer can buy, how they fit together, and how customers move between them. | Claude doc | GTM Plan, Objection Handling Guide |
 | T24 | 06 GTM Strategy | [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) | [GTM Strategist](.claude/agents/gtm-strategist.md) | Channel Planner, Campaign Architect | How we will take this offering to market: who, through which motion, with which plays. | Claude doc | Channel Strategy, Campaign Framework, Launch Tiering, Pitch Narrative, Launch Readiness Checklist, Execution Timeline, KPI Framework |
-| T25 | 06 GTM Strategy | [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md) | [Channel Planner](.claude/agents/channel-planner.md) | — | The channels we will use to reach the ICP and the job each channel does. | Claude doc | Campaign Framework, Campaign Brief, Social Media Plan, KPI Framework |
-| T26 | 06 GTM Strategy | [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md) | [Campaign Architect](.claude/agents/campaign-architect.md) | — | The campaign that brings the message to market: the idea, the phases and the assets. | Claude doc | Campaign Brief, Social Media Plan, Execution Timeline, Experiment Plan |
+| T25 | 06 GTM Strategy | [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md) | [Channel Planner](.claude/agents/channel-planner.md) | — | The channels we will use to reach the ICP and the job each channel does. | Claude doc | Campaign Framework, Campaign Brief, Social Media Plan, Video Campaign Brief, Storyboard & Cut-Down Plan, KPI Framework |
+| T26 | 06 GTM Strategy | [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md) | [Campaign Architect](.claude/agents/campaign-architect.md) | — | The campaign that brings the message to market: the idea, the phases and the assets. | Claude doc | Campaign Brief, Social Media Plan, Video Campaign Brief, Execution Timeline, Experiment Plan |
 | T27 | 06 GTM Strategy | [Launch Tiering](templates/06-gtm-strategy/launch-tiering.md) | [GTM Strategist](.claude/agents/gtm-strategist.md) | — | How big this launch is and what that tier commits us to. | Claude doc | Campaign Brief, Launch Readiness Checklist, Execution Timeline, Internal Comms, External Announcement Draft, KPI Framework |
 | T28 | 06 GTM Strategy | [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md) | [Campaign Manager](.claude/agents/campaign-manager.md) | Campaign Architect | The single campaign this brief runs, its goal, its audience and its go-live. | Claude doc | Execution Timeline, Content Calendar, Campaign Tracker |
 | T29 | 06 GTM Strategy | [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | Campaign Manager | How social media carries the message: which channels, for whom, and how we know it works. | Claude doc | Content Calendar |
-| T30 | 07 Sales Enablement | [Competitive Battlecards](templates/07-sales-enablement/competitive-battlecards.md) | [Battlecard Writer](.claude/agents/battlecard-writer.md) | Competitive Intelligence Analyst | How sellers win against each priority competitor, on one card each. | Claude page (artifact) + doc | Objection Handling Guide, Launch Readiness Checklist, Win/Loss Synthesis |
-| T31 | 07 Sales Enablement | [Pitch Narrative](templates/07-sales-enablement/pitch-narrative.md) | [Pitch Narrative Designer](.claude/agents/pitch-narrative-designer.md) | — | The story sellers tell in a first meeting, beat by beat. | Claude doc | Launch Readiness Checklist, Internal Comms |
-| T32 | 07 Sales Enablement | [Objection Handling Guide](templates/07-sales-enablement/objection-handling-guide.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | Battlecard Writer | The objections sellers hear most and how to answer each one. | Claude doc | Launch Readiness Checklist, Win/Loss Synthesis |
-| T33 | 07 Sales Enablement | [Discovery Questions](templates/07-sales-enablement/discovery-questions.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | — | The questions sellers ask to qualify a deal and uncover real need. | Claude doc | Launch Readiness Checklist |
-| T34 | 08 Launch & Activation | [Launch Readiness Checklist](templates/08-launch-activation/launch-readiness-checklist.md) | [Readiness Assessor](.claude/agents/readiness-assessor.md) | Launch Manager | Whether every team is ready to launch, and what still blocks a go decision. | Claude doc | Execution Timeline, Launch Retrospective |
-| T35 | 08 Launch & Activation | [Execution Timeline](templates/08-launch-activation/execution-timeline.md) | [Launch Manager](.claude/agents/launch-manager.md) | — | What happens when, who owns it, and which review gates must pass. | Claude doc (table) | Internal Comms, External Announcement Draft, Content Calendar, Results Readout, Launch Retrospective |
-| T36 | 08 Launch & Activation | [Internal Comms](templates/08-launch-activation/internal-comms.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | What each internal team needs to know about the launch, and when they hear it. | Claude doc | Launch Retrospective |
-| T37 | 08 Launch & Activation | [External Announcement Draft](templates/08-launch-activation/external-announcement-draft.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | The public announcement: what we are saying, to whom, and in which channels. | Claude doc | Launch Retrospective |
-| T38 | 08 Launch & Activation | [Content Calendar](templates/08-launch-activation/content-calendar.md) | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | Campaign Manager | What goes out when, on which channel, and who owns each piece. | Claude doc | Campaign Tracker |
-| T39 | 09 Measure & Optimize | [KPI Framework](templates/09-measure-optimize/kpi-framework.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The KPIs that show whether this initiative is working, and how each is measured. | Claude doc | Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
-| T40 | 09 Measure & Optimize | [Performance Dashboard Spec](templates/09-measure-optimize/performance-dashboard-spec.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The dashboard that tracks this initiative: who uses it, what it shows, where the data comes from. | Claude doc | Results Readout |
-| T41 | 09 Measure & Optimize | [Experiment Plan](templates/09-measure-optimize/experiment-plan.md) | [Experimentation Lead](.claude/agents/experimentation-lead.md) | — | The tests we will run to improve results, and how we will decide what to keep. | Claude doc | Results Readout |
-| T42 | 09 Measure & Optimize | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | [Campaign Tracker](.claude/agents/campaign-tracker.md) | Campaign Manager, Social Media Marketing Manager | The single live view of every campaign: status, owner, dates, budget and results from real data. | Claude doc | Results Readout |
-| T43 | 09 Measure & Optimize | [Results Readout](templates/09-measure-optimize/results-readout.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent, Experimentation Lead | What this initiative achieved against its targets, and what we should do next. | Claude doc | Launch Retrospective, Win/Loss Synthesis, Messaging Refresh Recommendations |
-| T44 | 10 Learn & Refresh | [Launch Retrospective](templates/10-learn-refresh/launch-retrospective.md) | [Retrospective Facilitator](.claude/agents/retrospective-facilitator.md) | — | What we learned from this launch and what we will change next time. | Claude doc | Messaging Refresh Recommendations, Initiative Brief |
-| T45 | 10 Learn & Refresh | [Win/Loss Synthesis](templates/10-learn-refresh/win-loss-synthesis.md) | [Win/Loss Analyst](.claude/agents/win-loss-analyst.md) | — | Why we win, why we lose, and what the patterns tell us. | Claude doc | Messaging Refresh Recommendations, Initiative Brief, Discovery Plan, Customer Insight Synthesis |
-| T46 | 10 Learn & Refresh | [Messaging Refresh Recommendations](templates/10-learn-refresh/messaging-refresh-recommendations.md) | [Knowledge Curator](.claude/agents/knowledge-curator.md) | Win/Loss Analyst | What to keep, change or retire in our messaging, based on market feedback. | Claude doc | Initiative Brief |
+| T30 | 06 GTM Strategy | [Video Campaign Brief](templates/06-gtm-strategy/video-campaign-brief.md) | [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | Campaign Manager | The commercial video campaign: its goal, its audience, the one message it carries and where each video runs. | Claude doc | Video Reel Concept, Video Reel Script, Storyboard & Cut-Down Plan, Campaign Tracker |
+| T31 | 06 GTM Strategy | [Video Reel Concept](templates/06-gtm-strategy/video-reel-concept.md) | [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | — | The creative routes for the video, side by side, and the one the PMM picks. | Claude doc | Video Reel Script |
+| T32 | 06 GTM Strategy | [Video Reel Script](templates/06-gtm-strategy/video-reel-script.md) | [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | — | The timed script for the chosen route, in every length and aspect ratio the campaign needs. | Claude doc | Storyboard & Cut-Down Plan |
+| T33 | 06 GTM Strategy | [Storyboard & Cut-Down Plan](templates/06-gtm-strategy/storyboard-cut-down-plan.md) | [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | Social Media Marketing Manager | The scene-by-scene storyboard and shot list, and every cut-down with its platform specs. | Claude page (artifact) + doc | Content Calendar |
+| T34 | 07 Sales Enablement | [Competitive Battlecards](templates/07-sales-enablement/competitive-battlecards.md) | [Battlecard Writer](.claude/agents/battlecard-writer.md) | Competitive Intelligence Analyst | How sellers win against each priority competitor, on one card each. | Claude page (artifact) + doc | Objection Handling Guide, Launch Readiness Checklist, Win/Loss Synthesis |
+| T35 | 07 Sales Enablement | [Pitch Narrative](templates/07-sales-enablement/pitch-narrative.md) | [Pitch Narrative Designer](.claude/agents/pitch-narrative-designer.md) | — | The story sellers tell in a first meeting, beat by beat. | Claude doc | Launch Readiness Checklist, Internal Comms |
+| T36 | 07 Sales Enablement | [Objection Handling Guide](templates/07-sales-enablement/objection-handling-guide.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | Battlecard Writer | The objections sellers hear most and how to answer each one. | Claude doc | Launch Readiness Checklist, Win/Loss Synthesis |
+| T37 | 07 Sales Enablement | [Discovery Questions](templates/07-sales-enablement/discovery-questions.md) | [Sales Enablement Agent](.claude/agents/sales-enablement-agent.md) | — | The questions sellers ask to qualify a deal and uncover real need. | Claude doc | Launch Readiness Checklist |
+| T38 | 08 Launch & Activation | [Launch Readiness Checklist](templates/08-launch-activation/launch-readiness-checklist.md) | [Readiness Assessor](.claude/agents/readiness-assessor.md) | Launch Manager | Whether every team is ready to launch, and what still blocks a go decision. | Claude doc | Execution Timeline, Launch Retrospective |
+| T39 | 08 Launch & Activation | [Execution Timeline](templates/08-launch-activation/execution-timeline.md) | [Launch Manager](.claude/agents/launch-manager.md) | — | What happens when, who owns it, and which review gates must pass. | Claude doc (table) | Internal Comms, External Announcement Draft, Content Calendar, Results Readout, Launch Retrospective |
+| T40 | 08 Launch & Activation | [Internal Comms](templates/08-launch-activation/internal-comms.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | What each internal team needs to know about the launch, and when they hear it. | Claude doc | Launch Retrospective |
+| T41 | 08 Launch & Activation | [External Announcement Draft](templates/08-launch-activation/external-announcement-draft.md) | [Communications Lead](.claude/agents/communications-lead.md) | — | The public announcement: what we are saying, to whom, and in which channels. | Claude doc | Launch Retrospective |
+| T42 | 08 Launch & Activation | [Content Calendar](templates/08-launch-activation/content-calendar.md) | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | Campaign Manager | What goes out when, on which channel, and who owns each piece. | Claude doc | Campaign Tracker |
+| T43 | 09 Measure & Optimize | [KPI Framework](templates/09-measure-optimize/kpi-framework.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The KPIs that show whether this initiative is working, and how each is measured. | Claude doc | Performance Dashboard Spec, Experiment Plan, Campaign Tracker, Results Readout |
+| T44 | 09 Measure & Optimize | [Performance Dashboard Spec](templates/09-measure-optimize/performance-dashboard-spec.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent | The dashboard that tracks this initiative: who uses it, what it shows, where the data comes from. | Claude doc | Results Readout |
+| T45 | 09 Measure & Optimize | [Experiment Plan](templates/09-measure-optimize/experiment-plan.md) | [Experimentation Lead](.claude/agents/experimentation-lead.md) | — | The tests we will run to improve results, and how we will decide what to keep. | Claude doc | Results Readout |
+| T46 | 09 Measure & Optimize | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | [Campaign Tracker](.claude/agents/campaign-tracker.md) | Campaign Manager, Social Media Marketing Manager, Video Campaign Agent | The single live view of every campaign: status, owner, dates, budget and results from real data. | Claude doc | Results Readout |
+| T47 | 09 Measure & Optimize | [Results Readout](templates/09-measure-optimize/results-readout.md) | [Performance Analyst](.claude/agents/performance-analyst.md) | Adoption Insights Agent, Experimentation Lead | What this initiative achieved against its targets, and what we should do next. | Claude doc | Launch Retrospective, Win/Loss Synthesis, Messaging Refresh Recommendations |
+| T48 | 10 Learn & Refresh | [Launch Retrospective](templates/10-learn-refresh/launch-retrospective.md) | [Retrospective Facilitator](.claude/agents/retrospective-facilitator.md) | — | What we learned from this launch and what we will change next time. | Claude doc | Messaging Refresh Recommendations, Initiative Brief |
+| T49 | 10 Learn & Refresh | [Win/Loss Synthesis](templates/10-learn-refresh/win-loss-synthesis.md) | [Win/Loss Analyst](.claude/agents/win-loss-analyst.md) | — | Why we win, why we lose, and what the patterns tell us. | Claude doc | Messaging Refresh Recommendations, Initiative Brief, Discovery Plan, Customer Insight Synthesis |
+| T50 | 10 Learn & Refresh | [Messaging Refresh Recommendations](templates/10-learn-refresh/messaging-refresh-recommendations.md) | [Knowledge Curator](.claude/agents/knowledge-curator.md) | Win/Loss Analyst | What to keep, change or retire in our messaging, based on market feedback. | Claude doc | Initiative Brief |
 
 
 </details>
@@ -749,7 +797,7 @@ Open a stage to see its objective, output, agents and deliverables.
 
 | Agents | Deliverables |
 |--------|--------------|
-| [GTM Strategist](.claude/agents/gtm-strategist.md) · [Channel Planner](.claude/agents/channel-planner.md) · [Campaign Architect](.claude/agents/campaign-architect.md) · [Campaign Manager](.claude/agents/campaign-manager.md) · [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) · [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md) · [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md) · [Launch Tiering](templates/06-gtm-strategy/launch-tiering.md) · [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md) · [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) |
+| [GTM Strategist](.claude/agents/gtm-strategist.md) · [Channel Planner](.claude/agents/channel-planner.md) · [Campaign Architect](.claude/agents/campaign-architect.md) · [Campaign Manager](.claude/agents/campaign-manager.md) · [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) · [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | [GTM Plan](templates/06-gtm-strategy/gtm-plan.md) · [Channel Strategy](templates/06-gtm-strategy/channel-strategy.md) · [Campaign Framework](templates/06-gtm-strategy/campaign-framework.md) · [Launch Tiering](templates/06-gtm-strategy/launch-tiering.md) · [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md) · [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) · [Video Campaign Brief](templates/06-gtm-strategy/video-campaign-brief.md) · [Video Reel Concept](templates/06-gtm-strategy/video-reel-concept.md) · [Video Reel Script](templates/06-gtm-strategy/video-reel-script.md) · [Storyboard & Cut-Down Plan](templates/06-gtm-strategy/storyboard-cut-down-plan.md) |
 
 </details>
 
@@ -803,10 +851,10 @@ Across every stage, the [Independent Reviewer](.claude/agents/independent-review
 
 ## Agents
 
-PMM OS has **48 agents**, each with one job: 29 stage agents, 15 system agents and 4 PMM work agents. The PMM Orchestrator brings in the right one at each step and says who is working. To call one yourself, say its line in the chat, in your own words if you prefer.
+PMM OS has **49 agents**, each with one job: 29 stage agents, 15 system agents and 5 PMM work agents. The PMM Orchestrator brings in the right one at each step and says who is working. To call one yourself, say its line in the chat, in your own words if you prefer.
 
 <p align="center">
-  <a href="docs/images/pmm-os-board-agents.png" title="Open full size"><img src="docs/images/pmm-os-board-agents.png" alt="The Agents view of the PMM OS Board: 48 agents, grouped by stage, each with what it does and what to say to call it" width="100%"></a>
+  <a href="docs/images/pmm-os-board-agents.png" title="Open full size"><img src="docs/images/pmm-os-board-agents.png" alt="The Agents view of the PMM OS Board: 49 agents, grouped by stage, each with what it does and what to say to call it" width="100%"></a>
 </p>
 
 <p align="center"><i>The board's Agents view. Screenshot of a new board.</i></p>
@@ -945,15 +993,19 @@ They run across every stage. None owns a deliverable template.
 
 ### PMM work agents
 
-Four agents that run the hands-on PMM work across stages. Each also has its own command.
+Five agents that run the hands-on PMM work across stages. Each also has its own command.
 
 | Agent | Stages | What it does | Writes | Say |
 |-------|--------|--------------|--------|-----|
 | [Discovery Researcher](.claude/agents/discovery-researcher.md) | 02 | Plan and run customer discovery: customer interviews, surveys, win/loss calls and jobs-to-be-done discovery. Writes the Discovery Plan and the Interview Guide, and hands session notes to the Customer Insights Agent for the synthesis. | [Discovery Plan](templates/02-market-intelligence/discovery-plan.md) · [Interview Guide](templates/02-market-intelligence/interview-guide.md)<br>Contributes: [Customer Insight Synthesis](templates/02-market-intelligence/customer-insight-synthesis.md) | "Plan the customer discovery" |
 | [Campaign Manager](.claude/agents/campaign-manager.md) | 06 → 08 | Run each campaign end to end, from brief to go-live: write the Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its named decision maker. The Campaign Architect still designs the Campaign Framework. | [Campaign Brief](templates/06-gtm-strategy/campaign-brief.md)<br>Contributes: [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) · [Content Calendar](templates/08-launch-activation/content-calendar.md) · [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Write the campaign brief" |
 | [Social Media Marketing Manager](.claude/agents/social-media-marketing-manager.md) | 06 → 08 | Own social media marketing: the social strategy and per-channel plan, the content calendar, and posts drafted from the Messaging House. Writes the Social Media Plan and the Content Calendar. | [Social Media Plan](templates/06-gtm-strategy/social-media-plan.md) · [Content Calendar](templates/08-launch-activation/content-calendar.md)<br>Contributes: [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Plan the social media" |
-| [Campaign Tracker](.claude/agents/campaign-tracker.md) | 08 → 09 | Keep one live tracker for every campaign type (email, paid, social, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Track the campaigns" |
+| [Video Campaign Agent](.claude/agents/video-campaign-agent.md) | 06 | Plan commercial marketing video campaigns: the Video Campaign Brief, two or three Video Reel Concept routes for the PMM to pick from, the timed Video Reel Script in 15s, 30s and 60s versions, and the Storyboard & Cut-Down Plan with platform specs. Uses a video tool connector only when one is connected. | [Video Campaign Brief](templates/06-gtm-strategy/video-campaign-brief.md) · [Video Reel Concept](templates/06-gtm-strategy/video-reel-concept.md) · [Video Reel Script](templates/06-gtm-strategy/video-reel-script.md) · [Storyboard & Cut-Down Plan](templates/06-gtm-strategy/storyboard-cut-down-plan.md)<br>Contributes: [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Plan the video campaign" |
+| [Campaign Tracker](.claude/agents/campaign-tracker.md) | 08 → 09 | Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In Claude it is a live page with a shared database. | [Campaign Tracker](templates/09-measure-optimize/campaign-tracker.md) | "Track the campaigns" |
 
+**Video campaigns.** The Video Campaign Agent turns the approved message into commercial video: TV and connected TV spots, YouTube pre-roll, paid social, reels, shorts and TikTok, and the web hero video. Say *"Plan the video campaign"*, or `video-campaign`, `reel-concept`, `reel-script`, `storyboard`. A video tool connector (Adobe, Canva, YouTube, Vimeo or an AI video tool) is optional: without one you get the brief, script and storyboard as documents.
+
+<a href="docs/images/video-campaign-flow.svg" title="Open full size"><img src="docs/images/video-campaign-flow.svg" alt="The Video Campaign Agent's four deliverables in order: 1 Video Campaign Brief, 2 Video Reel Concept with two or three routes, 3 Video Reel Script in 15, 30 and 60 second versions, 4 Storyboard and Cut-Down Plan for every platform; each runs the five task steps, a video tool connector is optional, and the Campaign Tracker tracks results from real data" width="100%"></a>
 
 **Calling an agent directly:**
 
@@ -1000,7 +1052,7 @@ In Claude, every initiative gets a live **PMM OS Board**: one page for the whole
 2. **Your tasks**: Task 0 Start, then every numbered task on your path with its agent, stage and status
 3. **Working on now**: the task in hand, what it is made as, who makes it, what it is and what it is for, and "Step n of 5"
 4. **The initiative**: its name, your path, "n of 10 stages done" and the 10-stage bar
-5. **To-dos for people**, **workstreams** with each handover and a Copy button, **four numbers** (deliverables approved of 46, in progress, open items, stages done of 10), and up to six notes from Claude: Going well, Gap, Risk
+5. **To-dos for people**, **workstreams** with each handover and a Copy button, **four numbers** (deliverables approved of 50, in progress, open items, stages done of 10), and up to six notes from Claude: Going well, Gap, Risk
 6. **Six views, one at a time**: Tasks, Stages, Deliverables, Open items, Published and connected, Agents
 
 <p align="center">
@@ -1175,10 +1227,10 @@ Setup: [Connectors](docs/setup/connectors.md).
 
 ## Commands
 
-In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words, or use a [short reply](#short-replies). **36 commands**: 12 run the initiative, 6 keep it on track, 8 run PMM work, and 10 run one stage each.
+In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and ChatGPT, say the same thing in plain words, or use a [short reply](#short-replies). **40 commands**: 12 run the initiative, 6 keep it on track, 12 run PMM work, and 10 run one stage each.
 
 <details>
-<summary><b>All 36 commands, by group</b> (click to expand)</summary>
+<summary><b>All 40 commands, by group</b> (click to expand)</summary>
 
 **Run the initiative**
 
@@ -1215,6 +1267,10 @@ In Claude Code, every command is `/pmm-os:<command>`. In Claude, Cursor and Chat
 | `/pmm-os:discovery` | Plan customer discovery: the Discovery Plan and Interview Guide |
 | `/pmm-os:campaign` | Run one campaign end to end, from its Campaign Brief to go-live |
 | `/pmm-os:social` | The Social Media Plan and Content Calendar |
+| `/pmm-os:video-campaign` | A commercial video campaign: the Video Campaign Brief, then concept, script and storyboard |
+| `/pmm-os:reel-concept` | Two or three video concept routes; you pick one |
+| `/pmm-os:reel-script` | The timed video script: 15s, 30s, 60s; 9:16 and 16:9 |
+| `/pmm-os:storyboard` | The storyboard, shot list and cut-downs with platform specs |
 | `/pmm-os:campaigns` | The live Campaign Tracker, from real data |
 | `/pmm-os:deck` | A pitch or launch deck as slides |
 | `/pmm-os:dashboard` | The live performance dashboard, real data only |
@@ -1334,11 +1390,11 @@ In Claude, as Claude docs and pages in your own account, with the board as your 
 ```
 PMM-OS/
 ├── .claude/
-│   ├── agents/        # the 48 agents
-│   ├── commands/      # the 36 /pmm-os: commands
+│   ├── agents/        # the 49 agents
+│   ├── commands/      # the 40 /pmm-os: commands
 │   └── skills/        # playbooks: output style, guided questions, the 10 stages, publishing
 ├── .cursor/           # Cursor agents and rule
-├── templates/         # the 46 deliverable templates, one folder per stage
+├── templates/         # the 50 deliverable templates, one folder per stage
 ├── artifact/          # the PMM OS Board page
 ├── claude-ai/         # setup for Claude
 ├── chatgpt/           # setup for ChatGPT
@@ -1373,7 +1429,7 @@ PMM-OS/
 | [Agent guide](docs/guides/agents/README.md) | Every agent by stage |
 | [Command reference](docs/reference/commands.md) | Every command with its arguments and agents |
 | [Document format](docs/reference/document-format.md) | The header, TL;DR, Sources and Assumptions, Approval, page formats |
-| [Templates](templates/README.md) | The 46 templates with their owners |
+| [Templates](templates/README.md) | The 50 templates with their owners |
 | [The PMM OS Board](artifact/README.md) | What the board shows and how Claude writes to it |
 | [Platform compatibility](docs/guides/platform-compatibility.md) | What differs by platform |
 | [Clear output style](docs/guides/clear-output-style.md) | How every deliverable is written |

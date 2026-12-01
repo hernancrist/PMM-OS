@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PMM OS Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* The PMM OS Board is the face of one product-marketing initiative. ChatGPT runs the initiative in the chat and writes its state to this page (its database in ChatGPT, or the board-state block in the file); the page only shows it. The one thing a reader changes here is the tick on a task.
+   Layout, as in Product OS: the question ChatGPT is waiting for (with its options) beside the task list, then Working on now, where the initiative is, to-dos and workstreams, the numbers, ChatGPT's notes, then one view at a time (tasks, stages, deliverables, open items, published and connected, agents). Every state is a badge with a sign and a word, so it never depends on colour alone.
+   Look: ink night with a faint grid, electric-to-violet accents, mono eyebrow labels (from Hernán Cristaldi's PMM OS concept). Dark-first; a paper theme for light. */
+:root {
+  color-scheme: dark;
+  --bg: oklch(16.5% .022 265); --surface: oklch(20.5% .026 265); --surface-2: oklch(24% .028 265); --inset: oklch(16.5% .022 265);
+  --fg: oklch(98.5% .003 250); --muted: oklch(72% .02 260); --line: oklch(100% 0 0 / .09); --line-strong: oklch(100% 0 0 / .17);
+  --electric: oklch(62% .2 264); --electric-text: oklch(74% .15 264); --electric-soft: oklch(62% .2 264 / .16);
+  --violet: oklch(66% .17 295); --violet-text: oklch(78% .12 295); --violet-soft: oklch(66% .17 295 / .15);
+  --on-accent: oklch(98.5% .003 250);
+  --ok: oklch(78% .14 160); --ok-soft: oklch(78% .14 160 / .13); --warn: oklch(82% .13 80); --warn-soft: oklch(82% .13 80 / .13); --risk: oklch(74% .16 25); --risk-soft: oklch(74% .16 25 / .14);
+  --idle-soft: oklch(100% 0 0 / .05); --grid: oklch(100% 0 0 / .035); --glow: oklch(62% .2 264 / .2); --glow-2: oklch(66% .17 295 / .12);
+  --shadow: 0 1px 0 oklch(100% 0 0 / .04) inset, 0 20px 50px -30px oklch(0% 0 0 / .6);
+  --grad: linear-gradient(90deg, var(--electric), var(--violet));
+  --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --r-lg: 1rem; --r-md: .75rem; --r-sm: .5rem;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: oklch(97.5% .004 250); --surface: oklch(100% 0 0); --surface-2: oklch(95.5% .007 255); --inset: oklch(97% .006 255);
+    --fg: oklch(16.5% .022 265); --muted: oklch(45% .02 260); --line: oklch(16.5% .022 265 / .1); --line-strong: oklch(16.5% .022 265 / .2);
+    --electric: oklch(53% .21 264); --electric-text: oklch(47% .2 264); --electric-soft: oklch(53% .21 264 / .09);
+    --violet: oklch(53% .19 295); --violet-text: oklch(46% .18 295); --violet-soft: oklch(53% .19 295 / .09);
+    --ok: oklch(47% .12 160); --ok-soft: oklch(47% .12 160 / .1); --warn: oklch(52% .12 65); --warn-soft: oklch(70% .13 75 / .16); --risk: oklch(50% .18 25); --risk-soft: oklch(50% .18 25 / .09);
+    --idle-soft: oklch(16.5% .022 265 / .04); --grid: oklch(16.5% .022 265 / .045); --glow: oklch(53% .21 264 / .1); --glow-2: oklch(53% .19 295 / .07);
+    --shadow: 0 1px 2px oklch(16.5% .022 265 / .05), 0 18px 40px -28px oklch(16.5% .022 265 / .25);
+  }
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: oklch(97.5% .004 250); --surface: oklch(100% 0 0); --surface-2: oklch(95.5% .007 255); --inset: oklch(97% .006 255);
+  --fg: oklch(16.5% .022 265); --muted: oklch(45% .02 260); --line: oklch(16.5% .022 265 / .1); --line-strong: oklch(16.5% .022 265 / .2);
+  --electric: oklch(53% .21 264); --electric-text: oklch(47% .2 264); --electric-soft: oklch(53% .21 264 / .09);
+  --violet: oklch(53% .19 295); --violet-text: oklch(46% .18 295); --violet-soft: oklch(53% .19 295 / .09);
+  --ok: oklch(47% .12 160); --ok-soft: oklch(47% .12 160 / .1); --warn: oklch(52% .12 65); --warn-soft: oklch(70% .13 75 / .16); --risk: oklch(50% .18 25); --risk-soft: oklch(50% .18 25 / .09);
+  --idle-soft: oklch(16.5% .022 265 / .04); --grid: oklch(16.5% .022 265 / .045); --glow: oklch(53% .21 264 / .1); --glow-2: oklch(53% .19 295 / .07);
+  --shadow: 0 1px 2px oklch(16.5% .022 265 / .05), 0 18px 40px -28px oklch(16.5% .022 265 / .25);
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background-color: var(--bg); color: var(--fg); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(55rem 28rem at 78% -6rem, var(--glow), transparent 70%), radial-gradient(40rem 24rem at 4% 30rem, var(--glow-2), transparent 70%), linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: auto, auto, 56px 56px, 56px 56px; background-repeat: no-repeat, no-repeat, repeat, repeat;
+}
+button { font: inherit; color: inherit; }
+a { color: var(--electric-text); text-underline-offset: 3px; }
+button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--electric); outline-offset: 2px; }
+[hidden] { display: none !important; }
+h1, h2, h3 { text-wrap: balance; }
+.wrap { max-width: 1320px; margin: 0 auto; padding-block: 20px 64px; padding-left: max(16px, 3vw, env(safe-area-inset-left, 0px)); padding-right: max(16px, 3vw, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 18px; }
+.stack { display: flex; flex-direction: column; gap: 18px; }
+.eyebrow { margin: 0; font: 500 .75rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.eyebrow.e { color: var(--electric-text); } .eyebrow.v { color: var(--violet-text); }
+.gt { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); min-width: 0; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Header */
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.brand { margin: 0; display: flex; align-items: center; gap: 12px; font: 600 1.125rem/1.2 var(--sans); letter-spacing: -.01em; }
+.mark { width: 30px; height: 30px; border-radius: 9px; background: var(--grad); display: grid; place-items: center; flex: none; box-shadow: 0 6px 20px -6px var(--electric); }
+.mark::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--on-accent); }
+.brand small { font: 500 .75rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border-left: 1px solid var(--line-strong); padding-left: 12px; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.live { margin: 0; font: 500 .8125rem/1.3 var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); flex: none; }
+.dot.on { background: var(--ok); box-shadow: 0 0 0 4px var(--ok-soft); }
+.dot.file { background: var(--violet); box-shadow: 0 0 0 4px var(--violet-soft); }
+.theme { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); padding: 3px; }
+.theme button { border: 0; background: none; border-radius: 999px; padding: 5px 12px; font-size: .875rem; font-weight: 500; color: var(--muted); cursor: pointer; }
+.theme button[aria-pressed="true"] { background: var(--electric-soft); color: var(--fg); box-shadow: inset 0 0 0 1px var(--electric); }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--fg); font-size: .875rem; font-weight: 500; text-decoration: none; cursor: pointer; }
+.btn:hover { border-color: var(--electric); }
+.btn.go { background: var(--electric); border-color: var(--electric); color: var(--on-accent); }
+.btn.go:hover { filter: brightness(1.08); }
+.btn[aria-expanded="true"] { border-color: var(--electric); background: var(--electric-soft); }
+.ico { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.12em; }
+a.open { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; white-space: nowrap; font-size: .9375rem; }
+
+/* Badges and chips */
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 8px; border-radius: 999px; border: 1px solid transparent; font: 500 .8125rem/1.35 var(--sans); white-space: nowrap; text-decoration: none; }
+.badge i { font-style: normal; font-size: .85em; line-height: 1; }
+.badge.ok { background: var(--ok-soft); color: var(--ok); border-color: color-mix(in oklch, var(--ok) 45%, transparent); }
+.badge.pub { background: var(--ok); color: var(--bg); border-color: var(--ok); }
+.badge.live { background: var(--electric-soft); color: var(--electric-text); border-color: color-mix(in oklch, var(--electric) 55%, transparent); }
+.badge.you { background: var(--violet); color: var(--on-accent); border-color: var(--violet); }
+.badge.gate { background: var(--violet-soft); color: var(--violet-text); border-color: color-mix(in oklch, var(--violet) 55%, transparent); }
+.badge.pause, .badge.miss { background: var(--warn-soft); color: var(--warn); border-color: color-mix(in oklch, var(--warn) 50%, transparent); }
+.badge.risk { background: var(--risk-soft); color: var(--risk); border-color: color-mix(in oklch, var(--risk) 50%, transparent); }
+.badge.idle { background: var(--idle-soft); color: var(--muted); border-color: var(--line-strong); }
+.badge.skip { background: none; color: var(--muted); border: 1px dashed var(--line-strong); }
+.badge.sm { padding: 1px 8px 1px 7px; font-size: .75rem; }
+a.badge:hover { text-decoration: underline; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--fg); font: 400 .8125rem/1.4 var(--sans); white-space: nowrap; }
+.chip.mono { font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; }
+button.chip { background: none; cursor: pointer; } button.chip:hover { border-color: var(--electric); color: var(--electric-text); }
+.set { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+/* Source note */
+.note { margin: 0; padding: 12px 16px; border-radius: var(--r-md); border: 1px dashed var(--line-strong); background: var(--idle-soft); color: var(--muted); font-size: .9375rem; }
+.note b { color: var(--fg); font-weight: 600; }
+.note code { font-family: var(--mono); font-size: .875em; color: var(--fg); }
+
+/* Guide */
+.how { overflow: hidden; }
+.how-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding: 20px 24px; border-bottom: 1px solid var(--line); }
+.how-h h2 { margin: 4px 0 0; font: 600 1.375rem/1.25 var(--sans); letter-spacing: -.015em; }
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 22px 24px 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; }
+.steps li { counter-increment: step; color: var(--muted); font-size: .9375rem; display: flex; flex-direction: column; gap: 6px; }
+.steps li::before { content: "0" counter(step); font: 500 .75rem/1 var(--mono); letter-spacing: .14em; color: var(--electric-text); }
+.steps b { color: var(--fg); font-weight: 600; font-size: 1rem; }
+.how-more { padding: 6px 24px 12px; }
+.how-more details + details { border-top: 1px solid var(--line); }
+.how-more summary { cursor: pointer; font-weight: 500; color: var(--electric-text); padding: 12px 0; }
+.how-more details[open] { padding-bottom: 14px; }
+.legend, .says { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.legend li, .says li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 12px; align-items: baseline; font-size: .9375rem; color: var(--muted); }
+.legend li > span:first-child { display: flex; }
+.says q, q.say { quotes: "\201C" "\201D"; font-weight: 500; color: var(--electric-text); }
+.says b { font-weight: 600; color: var(--fg); }
+
+/* Where the initiative is */
+.where { padding: 26px 28px 22px; display: grid; gap: 18px; position: relative; overflow: hidden; }
+.where::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--grad); }
+.where-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 28px; }
+.where h1 { margin: 6px 0 0; font: 600 clamp(1.75rem, 1.2rem + 2vw, 2.625rem)/1.08 var(--sans); letter-spacing: -.03em; overflow-wrap: anywhere; }
+.where-sub { margin: 8px 0 0; color: var(--muted); font-size: 1.0625rem; max-width: 62ch; overflow-wrap: anywhere; }
+.where-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.big { font: 600 2rem/1 var(--sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.big small { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
+.track { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; }
+.track button { width: 100%; display: flex; flex-direction: column; gap: 7px; align-items: flex-start; background: none; border: 0; padding: 4px 0; cursor: pointer; text-align: left; color: var(--muted); font: 500 .6875rem/1.2 var(--mono); letter-spacing: .1em; }
+.track button::before { content: ""; display: block; width: 100%; height: 6px; border-radius: 3px; background: var(--line-strong); transition: background .3s; }
+.track .done button::before { background: var(--grad); }
+.track .now button::before { background: linear-gradient(90deg, var(--electric) 50%, var(--line-strong) 50%); }
+.track .now button { color: var(--fg); }
+.track .path button { color: var(--fg); }
+.track .skip button::before { background: repeating-linear-gradient(90deg, var(--line-strong) 0 4px, transparent 4px 8px); }
+.track button:hover { color: var(--electric-text); }
+.track span { display: block; font-family: var(--sans); letter-spacing: 0; font-size: .75rem; text-transform: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+
+/* Working on now + next */
+.duo { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 18px; align-items: stretch; }
+.nowc { overflow: hidden; display: flex; flex-direction: column; border-left: 6px solid var(--line-strong); }
+.nowc[data-s="live"], .nowc[data-s="ok"] { border-left-color: var(--ok); } .nowc[data-s="pause"] { border-left-color: var(--warn); } .nowc[data-s="risk"] { border-left-color: var(--risk); }
+.nowc[data-s="live"] .now-h { background: var(--ok-soft); } .nowc[data-s="pause"] .now-h { background: var(--warn-soft); }
+.now-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 22px; border-bottom: 1px solid var(--line); }
+.now-l { margin: 0; display: flex; align-items: center; gap: 12px; }
+.pulse { position: relative; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+[data-s="live"] .pulse, [data-s="ok"] .pulse { background: var(--ok); } [data-s="pause"] .pulse { background: var(--warn); } [data-s="risk"] .pulse { background: var(--risk); }
+@media (prefers-reduced-motion: no-preference) {
+  [data-s="live"] .pulse::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--ok); animation: ping 1.8s ease-out infinite; }
+  .reveal { animation: rise .5s cubic-bezier(.2, .7, .2, 1) both; }
+}
+@keyframes ping { from { transform: scale(1); opacity: .55; } to { transform: scale(2.8); opacity: 0; } }
+@keyframes rise { from { transform: translateY(6px); opacity: .4; } to { transform: none; opacity: 1; } }
+.now-b { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 18px 32px; padding: 20px 22px 22px; flex: 1; }
+.now-main h2 { margin: 0 0 10px; font: 600 1.625rem/1.15 var(--sans); letter-spacing: -.02em; overflow-wrap: anywhere; }
+.dl { margin: 14px 0 0; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 6px 14px; font-size: .9375rem; }
+.dl dt { color: var(--muted); font: 500 .75rem/1.9 var(--mono); letter-spacing: .1em; text-transform: uppercase; } .dl dd { margin: 0; overflow-wrap: anywhere; }
+.now-prog { display: flex; flex-direction: column; gap: 12px; border-left: 1px solid var(--line); padding-left: 28px; min-width: 0; }
+.now-step { margin: 0; font: 600 1.125rem/1.3 var(--sans); }
+.now-prog p { margin: 0; } .now-prog p:empty { display: none; }
+.now-do { overflow-wrap: anywhere; } .now-left { color: var(--muted); font-size: .9375rem; overflow-wrap: anywhere; }
+.stg { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px 6px; }
+.stg li { min-width: 0; border-top: 3px solid var(--line-strong); padding-top: 7px; font-size: .8125rem; line-height: 1.3; color: var(--muted); }
+.stg li.done { border-image: var(--grad) 1; border-top-width: 3px; border-top-style: solid; color: var(--fg); }
+.stg li.now { border-top-color: var(--electric); color: var(--fg); font-weight: 600; } .stg li.held { border-top-color: var(--warn); color: var(--fg); font-weight: 600; }
+.stg i { font-style: normal; margin-right: 4px; }
+.next { padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; background: linear-gradient(160deg, var(--electric-soft), var(--violet-soft) 70%), var(--surface); border-color: color-mix(in oklch, var(--electric) 35%, transparent); }
+.next p:not(.eyebrow) { margin: 0; font-size: 1.1875rem; line-height: 1.4; overflow-wrap: anywhere; }
+.next small { color: var(--muted); font-size: .875rem; margin-top: auto; }
+
+/* KPIs + insights */
+.kpis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.kpis li { padding: 16px 20px 18px; display: flex; flex-direction: column; gap: 6px; border-top: 4px solid var(--line-strong); }
+.kpis li.ok { border-top-color: var(--ok); } .kpis li.now { border-top-color: var(--electric); } .kpis li.miss { border-top-color: var(--warn); }
+.kpis b { font: 600 2.25rem/1 var(--sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.kpis li.ok b { color: var(--ok); } .kpis li.now b { color: var(--electric-text); } .kpis li.miss b { color: var(--warn); }
+.kpis span { font-size: .9375rem; color: var(--muted); }
+.insights { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 14px; }
+.insights li { padding: 16px 20px; overflow-wrap: anywhere; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.sec-h { margin: 6px 0 -6px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+
+/* Tasks + workstreams */
+.box { padding: 18px 22px 12px; }
+.box-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.box-h h2 { margin: 4px 0 0; font: 600 1.1875rem/1.3 var(--sans); letter-spacing: -.01em; }
+.box-h span { font: 500 .8125rem/1.3 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.hint { margin: 0; padding: 6px 0 4px; font-size: .875rem; color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 0 4px; }
+.filters button { padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: none; font-size: .875rem; font-weight: 500; cursor: pointer; color: var(--muted); }
+.filters button[aria-pressed="true"] { border-color: var(--electric); background: var(--electric-soft); color: var(--fg); }
+.todos { list-style: none; margin: 6px 0 0; padding: 0; }
+.todos li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 14px; align-items: start; padding: 12px 0; border-top: 1px solid var(--line); }
+.todos li:first-child { border-top: 0; }
+.todos input { width: 1.25rem; height: 1.25rem; margin: 2px 0 0; accent-color: var(--electric); cursor: pointer; }
+.todos label { font-weight: 500; overflow-wrap: anywhere; cursor: pointer; }
+.todos .tm { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .875rem; color: var(--muted); overflow-wrap: anywhere; min-width: 0; }
+.todos .tp { grid-column: 3; grid-row: 1; }
+.todos li.done label { text-decoration: line-through; color: var(--muted); font-weight: 400; }
+#todoMsg { color: var(--warn); font-weight: 500; } #todoMsg:empty { display: none; }
+.wsr { border-top: 1px solid var(--line); } .wsr:first-child { border-top: 0; }
+.wsr > summary { list-style: none; display: grid; grid-template-columns: minmax(0, 1.3fr) auto minmax(0, 1.3fr) auto auto; gap: 6px 18px; align-items: center; padding: 12px 0; cursor: pointer; }
+.wsr > summary::-webkit-details-marker { display: none; }
+.wsr > summary::after { content: "Show"; font-size: .875rem; font-weight: 500; color: var(--electric-text); } .wsr[open] > summary::after { content: "Hide"; }
+.wn { font-weight: 600; overflow-wrap: anywhere; min-width: 0; } .wn small { display: block; font-weight: 400; font-size: .875rem; color: var(--muted); }
+.wstep { font: 500 .8125rem/1.3 var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums; } .wu { color: var(--muted); font-size: .875rem; white-space: nowrap; }
+.ws-b { display: grid; gap: 18px; padding: 4px 0 20px; }
+.ws-b h3 { margin: 0 0 6px; font: 600 .9375rem/1.3 var(--sans); } .ws-b p { margin: 0; overflow-wrap: anywhere; }
+.ws-b .dl { margin: 0; }
+.prompt { display: grid; gap: 10px; justify-items: start; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--inset); }
+.prompt textarea { width: 100%; min-height: 7rem; resize: vertical; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--surface); color: var(--fg); font: 400 .875rem/1.5 var(--mono); }
+.prompt [role="status"] { font-weight: 500; } .prompt [role="status"]:empty { display: none; }
+.hand { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; } .hand > .wide { grid-column: 1 / -1; }
+.hand ul, .hand ol { margin: 0; padding-left: 1.2rem; } .hand li { overflow-wrap: anywhere; }
+.hsteps { list-style: none; padding: 0 !important; display: grid; gap: 7px; } .hsteps li { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); gap: 10px; align-items: baseline; } .hsteps li.done > span:last-child { color: var(--muted); }
+.ws-b details > summary { cursor: pointer; font-weight: 500; color: var(--electric-text); padding: 4px 0; } .ws-b details[open] > summary { margin-bottom: 10px; }
+
+/* Views */
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); width: fit-content; max-width: 100%; }
+.tabs button { padding: 8px 16px; border: 0; border-radius: 999px; background: none; font-weight: 500; font-size: .9375rem; cursor: pointer; color: var(--muted); }
+.tabs button:hover { color: var(--fg); }
+.tabs button[aria-selected="true"] { background: var(--electric-soft); color: var(--fg); box-shadow: inset 0 0 0 1px var(--electric); }
+.tabs button span { font: 500 .75rem/1 var(--mono); color: var(--muted); margin-left: 7px; font-variant-numeric: tabular-nums; }
+
+/* Stages view */
+.picker { display: grid; gap: 10px; }
+.startbtn, .stagebtn { display: flex; flex-direction: column; gap: 5px; align-items: flex-start; text-align: left; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); cursor: pointer; min-width: 0; transition: border-color .2s, background .2s; }
+.startbtn { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.startbtn:hover, .stagebtn:hover { border-color: var(--line-strong); }
+.startbtn[aria-selected="true"], .stagebtn[aria-selected="true"] { border-color: var(--electric); background: linear-gradient(var(--electric-soft), var(--electric-soft)), var(--surface); box-shadow: 0 0 0 1px var(--electric) inset; }
+.stagebtn .no { font: 500 .6875rem/1 var(--mono); letter-spacing: .14em; color: var(--electric-text); display: flex; gap: 6px; align-items: center; width: 100%; justify-content: space-between; }
+.stagebtn .nm { font-weight: 500; font-size: .9375rem; line-height: 1.25; overflow-wrap: anywhere; }
+.stagebtn .ct { font: 400 .75rem/1.2 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.stagebtn .sg { font-style: normal; font-size: .75rem; }
+.stagebtn.done .sg { color: var(--ok); } .stagebtn.now .sg { color: var(--electric-text); } .stagebtn .sg { color: var(--muted); }
+.grid10 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.pline { height: 2px; border-radius: 1px; background: var(--line); overflow: hidden; }
+.pline i { display: block; height: 100%; background: var(--grad); transition: width .5s; }
+.panel { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.panel > .card { padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.panel h3 { margin: 0; font: 600 1.75rem/1.12 var(--sans); letter-spacing: -.025em; }
+.panel p { margin: 0; }
+.obj { color: var(--muted); }
+.outbox { margin-top: auto; padding: 16px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--inset); display: grid; gap: 10px; }
+.outbox q { quotes: "\201C" "\201D"; }
+.inf { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .8125rem; color: var(--muted); }
+.plist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.plist li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 10px 12px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--inset); font-size: .9375rem; }
+.plist li .k { font-weight: 500; overflow-wrap: anywhere; }
+.plist li .sub { grid-column: 2 / -1; font-size: .8125rem; color: var(--muted); overflow-wrap: anywhere; }
+.plist li .sub:empty { display: none; }
+.plist .gl { width: 8px; height: 8px; border-radius: 2px; background: var(--violet); transform: rotate(45deg); }
+.plist .gl.e { background: var(--electric); }
+.plist li.on { border-color: color-mix(in oklch, var(--violet) 55%, transparent); }
+.plist li .x { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; align-items: center; }
+.para { font-size: .8125rem; color: var(--muted); border-left: 2px solid var(--violet); padding-left: 10px; }
+.scen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sc { padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; position: relative; }
+.sc.chosen { border-color: transparent; background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--grad) border-box; border: 1px solid transparent; }
+.sc h4 { margin: 0; font: 600 1.1875rem/1.25 var(--sans); letter-spacing: -.01em; }
+.sc .ch { margin: 0; color: var(--muted); font-size: .9375rem; }
+.sc .ch q { quotes: "\201C" "\201D"; }
+.sc ol { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 6px; }
+.sc ol li { counter-increment: s; display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 8px; font-size: .875rem; }
+.sc ol li::before { content: counter(s); font: 500 .75rem/1.6 var(--mono); color: var(--electric-text); }
+.sc ol li small { display: block; color: var(--violet-text); font-size: .8125rem; }
+.sc .foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-size: .875rem; color: var(--muted); }
+.arrow { color: var(--muted); font-family: var(--mono); font-size: .75rem; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.4fr); gap: 6px 18px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); font-size: .9375rem; }
+.rows li:first-child { border-top: 0; } .rows .k { font-weight: 500; } .rows .v { color: var(--muted); overflow-wrap: anywhere; }
+
+/* Tables and lists */
+.pane-h { margin: 0; padding: 16px 20px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+.pane-h h2 { margin: 0; font: 600 1.0625rem/1.3 var(--sans); }
+.pane-h span { font: 500 .75rem/1.3 var(--mono); color: var(--muted); letter-spacing: .06em; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; }
+th, td { text-align: left; vertical-align: top; padding: 12px 18px; border-top: 1px solid var(--line); }
+thead th { border-top: 0; font: 500 .6875rem/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+td b { font-weight: 500; } td small { display: block; color: var(--muted); font-size: .8125rem; }
+td.stg-c { font: 400 .8125rem/1.5 var(--mono); color: var(--muted); white-space: nowrap; }
+.pad { padding: 0 20px; }
+.plain { list-style: none; margin: 0; padding: 4px 20px 12px; }
+.plain li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.plain li:first-child { border-top: 0; }
+.plain b { font-weight: 500; overflow-wrap: anywhere; } .plain small { grid-column: 1; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere; }
+.plain .r { grid-column: 2; grid-row: 1 / span 2; align-self: center; justify-self: end; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 14px; align-items: start; }
+.empty { color: var(--muted); font-size: .9375rem; }
+.grp { margin: 0; padding: 16px 22px 6px; display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); }
+.grp:first-child { border-top: 0; }
+.agents { list-style: none; margin: 0; padding: 0 22px 12px; }
+.agents li { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: 4px 20px; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--line); font-size: .9375rem; }
+.agents li:first-child { border-top: 0; }
+.agents b { font-weight: 500; } .agents .d { color: var(--muted); }
+.agents q::before { content: "Say " open-quote; font-weight: 400; color: var(--muted); }
+.credit { margin: 22px 0 0; font-size: .8125rem; color: var(--muted); font-family: var(--mono); letter-spacing: .02em; }
+.credit a { color: inherit; }
+
+/* The question in hand (mirrored from the chat) and the task list */
+.ask { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: start; }
+.qcard { padding: 24px 26px 22px; display: flex; flex-direction: column; gap: 16px; position: relative; overflow: hidden; }
+.qcard::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--grad); }
+.q-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.q-h .eyebrow.e { overflow-wrap: anywhere; }
+.q-meta { display: flex; align-items: center; gap: 12px; }
+.dots { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; }
+.dots li { width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); }
+.dots li.done { background: var(--violet); } .dots li.now { background: var(--electric); box-shadow: 0 0 0 4px var(--electric-soft); }
+.q-text { margin: 0; font: 600 clamp(1.5rem, 1.1rem + 1.4vw, 2.125rem)/1.15 var(--sans); letter-spacing: -.025em; overflow-wrap: anywhere; }
+.opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: opt; }
+.opts li { counter-increment: opt; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: center; min-height: 56px; padding: 12px 16px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--inset); font-size: 1.0625rem; }
+.opts li::before { content: counter(opt); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 10px; border: 1px solid var(--line-strong); font: 500 .9375rem/1 var(--mono); color: var(--muted); }
+.opts li.rec { border-color: color-mix(in oklch, var(--electric) 60%, transparent); background: linear-gradient(var(--electric-soft), var(--electric-soft)), var(--inset); }
+.opts li.rec::before { background: var(--electric); border-color: var(--electric); color: var(--on-accent); }
+.opts li.idk { border-style: dashed; color: var(--muted); }
+.opts li.picked { border-color: var(--ok); } .opts li.picked::before { background: var(--ok); border-color: var(--ok); color: var(--bg); }
+.opts span { overflow-wrap: anywhere; min-width: 0; }
+.q-reply { margin: 0; padding: 14px 16px; border-radius: var(--r-md); border: 1px dashed var(--line-strong); color: var(--muted); }
+.q-hint { margin: 0; display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: var(--r-md); background: var(--violet-soft); color: var(--fg); font-weight: 500; }
+.q-hint .ico { color: var(--violet-text); margin-top: .2em; font-size: 1.125rem; }
+.q-steps { display: grid; gap: 8px; }
+.stg5 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.stg5 li { min-width: 0; border-top: 3px solid var(--line-strong); padding-top: 7px; font-size: .8125rem; line-height: 1.3; color: var(--muted); }
+.stg5 li.done { border-top-color: var(--violet); color: var(--fg); } .stg5 li.now { border-top-color: var(--electric); color: var(--fg); font-weight: 600; } .stg5 li.held { border-top-color: var(--warn); color: var(--fg); font-weight: 600; }
+.stg5 i { font-style: normal; margin-right: 4px; }
+.q-next { margin: 0; color: var(--muted); font-size: .9375rem; border-top: 1px solid var(--line); padding-top: 12px; }
+.q-next b { color: var(--fg); font-weight: 500; }
+.rail { padding: 18px 0 12px; display: flex; flex-direction: column; gap: 6px; }
+.rail-h { padding: 0 20px 6px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.rail-h h2 { margin: 4px 0 0; font: 600 1.1875rem/1.3 var(--sans); }
+.tasks { list-style: none; margin: 0; padding: 0; }
+.tasks > li { border-top: 1px solid var(--line); } .tasks > li:first-child { border-top: 0; }
+.tasks details > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 2.4rem minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; padding: 10px 20px; min-height: 52px; }
+.tasks details > summary::-webkit-details-marker { display: none; }
+.tasks details > summary:hover { background: var(--idle-soft); }
+.tasks .tn { font: 500 .75rem/1 var(--mono); letter-spacing: .06em; color: var(--muted); }
+.tasks .tt { font-weight: 500; overflow-wrap: anywhere; min-width: 0; } .tasks .tt small { display: block; font-weight: 400; font-size: .8125rem; color: var(--muted); }
+.tasks li.cur > details > summary { background: var(--electric-soft); box-shadow: inset 3px 0 0 var(--electric); }
+.tasks li.cur .tn { color: var(--electric-text); }
+.tqa { list-style: none; margin: 0; padding: 4px 20px 14px 3.65rem; display: grid; gap: 8px; font-size: .875rem; }
+.tqa li { display: grid; gap: 2px; } .tqa .qq { color: var(--muted); } .tqa .qa { font-weight: 500; overflow-wrap: anywhere; }
+.rail-more { margin: 6px 20px 0; align-self: flex-start; }
+/* The task list beside the question: when it is narrow, the badge goes under the title */
+.rail { container-type: inline-size; }
+@container (max-width: 380px) {
+  .tasks details > summary { grid-template-columns: 2.4rem minmax(0, 1fr); }
+  .tasks details > summary > .badge { grid-column: 2; justify-self: start; }
+}
+/* The question card: what ChatGPT is waiting for, mirrored from the chat */
+.q-foot { margin: 0; color: var(--muted); font-size: .875rem; }
+/* Tasks view: Start, then one row per stage that opens into its deliverable tasks (as in Product OS) */
+.ptask details { border-top: 1px solid var(--line); } .ptask details:first-child { border-top: 0; }
+.ptask summary { list-style: none; display: grid; grid-template-columns: 2.4rem minmax(0, 1fr) auto auto; align-items: center; gap: 4px 14px; padding: 13px 20px; cursor: pointer; }
+.ptask summary::-webkit-details-marker { display: none; }
+.ptask summary:hover { background: var(--idle-soft); }
+.ptask .n { font: 500 .8125rem/1 var(--mono); color: var(--electric-text); letter-spacing: .06em; }
+.ptask .t { font-weight: 600; font-size: 1.0625rem; overflow-wrap: anywhere; min-width: 0; } .ptask .t small { font: 500 .75rem/1 var(--mono); color: var(--muted); margin-left: 8px; letter-spacing: .04em; }
+.ptask .m { font-size: .9375rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ptask details.cur > summary { background: var(--electric-soft); box-shadow: inset 3px 0 0 var(--electric); }
+.prow { list-style: none; margin: 0; padding: 0 20px 14px 4.15rem; }
+.prow li { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr) minmax(0, 1.2fr) 5.5rem; gap: 6px 18px; align-items: center; padding: 10px 0; border-top: 1px dashed var(--line-strong); font-size: .9375rem; }
+.prow li:first-child { border-top: 0; }
+.prow li.cur { margin: 0 -12px; padding-left: 12px; padding-right: 12px; border-radius: var(--r-sm); background: var(--electric-soft); }
+.prow .k { font-weight: 500; overflow-wrap: anywhere; } .prow .k i { font: normal 500 .75rem/1 var(--mono); color: var(--muted); margin-right: 8px; } .prow .v { color: var(--muted); overflow-wrap: anywhere; }
+.prow li > :last-child { justify-self: end; }
+@media (pointer: coarse) {
+  .tasks details > summary { min-height: 56px; }
+  .btn, .theme button, .tabs button, .filters button, .how-more summary, .wsr > summary { min-height: 44px; }
+  .todos input { width: 1.5rem; height: 1.5rem; }
+}
+@media (max-width: 1080px) {
+  .panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .panel > .card:first-child { grid-column: 1 / -1; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .duo { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 800px) {
+  .ask { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .stg5, .stg { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .now-b { grid-template-columns: minmax(0, 1fr); } .now-prog { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 16px; }
+  .scen { grid-template-columns: minmax(0, 1fr); }
+  .prow li { grid-template-columns: minmax(0, 1fr) auto; } .prow .set { grid-column: 1 / -1; grid-row: 2; } .prow .v { grid-column: 1 / -1; grid-row: 3; } .prow li > :last-child { grid-column: 2; grid-row: 1; }
+  .track span { display: none; }
+}
+@media (max-width: 720px) {
+  .wrap { gap: 14px; padding-block: 14px 48px; }
+  .brand small { display: none; }
+  .qcard { padding: 20px 16px 18px; } .opts li { padding: 12px 12px; gap: 4px 12px; font-size: 1rem; } .opts li > :nth-child(2) { grid-column: 2; justify-self: start; }
+  .tasks details > summary { padding: 10px 16px; } .rail-h { padding: 0 16px 6px; } .tqa { padding: 4px 16px 14px; } .rail-more { margin: 6px 16px 0; }
+  .where { padding: 20px 16px 16px; } .where-meta { align-items: flex-start; }
+  .now-h, .now-b { padding-left: 16px; padding-right: 16px; } .now-main h2 { font-size: 1.375rem; }
+  .dl { grid-template-columns: minmax(0, 1fr); gap: 0; } .dl dd { margin-bottom: 8px; }
+  .next { padding: 16px; } .next p:not(.eyebrow) { font-size: 1.0625rem; }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .kpis li { padding: 12px 14px; } .kpis b { font-size: 1.75rem; }
+  .box { padding: 14px 16px 10px; }
+  .wsr > summary { grid-template-columns: minmax(0, 1fr) auto; } .wsr > summary .set { grid-column: 1 / -1; } .hand { grid-template-columns: minmax(0, 1fr); }
+  .todos li { grid-template-columns: auto minmax(0, 1fr); } .todos .tp { grid-column: 2; grid-row: auto; justify-self: start; margin-top: 4px; }
+  .tabs { border-radius: var(--r-md); width: 100%; } .tabs button { flex: 1 1 auto; padding: 8px 12px; }
+  .grid10 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .panel { grid-template-columns: minmax(0, 1fr); } .panel > .card { padding: 18px 16px; } .panel h3 { font-size: 1.5rem; }
+  .plist li { grid-template-columns: auto minmax(0, 1fr); } .plist li .x { grid-column: 2; justify-content: flex-start; }
+  .rows li { grid-template-columns: minmax(0, 1fr) auto; } .rows .v { grid-column: 1 / -1; }
+  .how-h, .steps, .how-more { padding-left: 16px; padding-right: 16px; } .steps { grid-template-columns: minmax(0, 1fr); }
+  .legend li, .says li { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+  thead { display: none; } table, tbody, tr, td { display: block; }
+  tr { border-top: 1px solid var(--line); padding: 10px 0; } tr:first-child { border-top: 0; }
+  td { border: 0; padding: 3px 16px; } td[data-l]::before { content: attr(data-l) " · "; color: var(--muted); font: 500 .6875rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+  .plain { padding: 4px 16px 10px; } .pane-h { padding: 14px 16px; }
+  .grp { padding: 14px 16px 6px; } .agents { padding: 0 16px 10px; } .agents li { grid-template-columns: minmax(0, 1fr); }
+  .track { gap: 4px; }
+  .ptask summary { grid-template-columns: 2rem minmax(0, 1fr); row-gap: 4px; padding: 12px 16px; } .ptask .t small { display: block; margin: 3px 0 0; } .ptask .m { grid-column: 2; grid-row: 2; white-space: normal; } .ptask summary > .badge { grid-column: 2; grid-row: 3; justify-self: start; }
+  .prow { padding: 0 16px 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <p class="brand"><span class="mark" aria-hidden="true"></span>PMM OS<small>Board</small></p>
+    <div class="tools">
+      <p class="live"><span class="dot" id="dot"></span><span id="liveTxt">Connecting…</span></p>
+      <button type="button" class="btn" id="guideBtn" aria-expanded="false" aria-controls="how"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M6.3 6.2a1.8 1.8 0 1 1 2.6 1.6c-.6.3-.9.7-.9 1.3M8 11.4v.1"/></svg>Guide</button>
+      <a class="btn" id="openTab" target="_blank" rel="noopener" hidden><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2.5h4.5V7M13.5 2.5 7.5 8.5M6 3.5H3.5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V10"/></svg>Open in new tab</a>
+      <div class="theme" role="group" aria-label="Colours">
+        <button type="button" id="th-auto" data-theme-set="auto" aria-pressed="true">Auto</button>
+        <button type="button" id="th-light" data-theme-set="light" aria-pressed="false">Light</button>
+        <button type="button" id="th-dark" data-theme-set="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="card how" id="how" aria-labelledby="howT" hidden>
+    <header class="how-h">
+      <div><p class="eyebrow e">One-minute guide</p><h2 id="howT">How PMM OS works</h2></div>
+      <button type="button" class="btn go" id="howClose">Hide the guide</button>
+    </header>
+    <ol class="steps">
+      <li><b>Bring your context</b>Share what you have: the product, the goal, research, past launches. The PMM Orchestrator says what is missing.</li>
+      <li><b>Activate AI agents</b>The PMM Orchestrator recommends the agents for each stage. Each one asks before it writes, one question at a time.</li>
+      <li><b>Review, approve, execute</b>You own the strategy and every factual claim. Nothing is published before your yes and the Governance Check.</li>
+      <li><b>This board keeps score</b>ChatGPT gives you a fresh copy as the work moves. You answer in the chat. The one thing you do here is tick a to-do when it is done.</li>
+    </ol>
+    <div class="how-more">
+      <details>
+        <summary>How to get started</summary>
+        <ul class="says">
+          <li><b>Open a new ChatGPT chat</b><span>In the same project, with PMM OS added.</span></li>
+          <li><q>Start PMM OS</q><span>The PMM Orchestrator welcomes you and asks where you are starting from.</span></li>
+          <li><b>Answer six short steps</b><span>Your starting point (launch a new B2B SaaS product, reposition against a new competitor, improve sales enablement, or something else), what it is, what you already have, who approves, where documents go, then a playback of the plan.</span></li>
+          <li><q>connectors</q><span>Shows where approved work can be published (ChatGPT, Google Docs or Drive, Notion, Confluence) and what happens without each one.</span></li>
+          <li><q>Yes</q><span>Your yes to the playback. Nothing is written before it.</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Running the initiative in more than one chat</summary>
+        <ul class="says">
+          <li><b>When does it help?</b><span>Once Stage 01 is done, Stages 02 and 03 can run in parallel. After Stage 06, Sales Enablement and Launch prep can run in parallel. ChatGPT asks before it splits the work.</span></li>
+          <li><b>Who starts the new chat?</b><span>You do, with one paste. ChatGPT writes the handover onto this board first.</span></li>
+          <li><b>Where is the prompt?</b><span>Open the row in the Workstreams card and select <q>Copy the prompt</q>. Paste it as the first message of a new ChatGPT chat in the same project, with board-state.json attached.</span></li>
+          <li><b>How do I check one?</b><span>Ask in any chat for the status of a workstream, by the name you gave it.</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>What the badges mean</summary>
+        <ul class="legend" id="legend"></ul>
+      </details>
+      <details>
+        <summary>What you can say in your chat</summary>
+        <ul class="says">
+          <li><q>What is next?</q><span>The PMM Orchestrator recommends the next action.</span></li>
+          <li><q>board</q><span>The status of every stage, in a few short lines.</span></li>
+          <li><q>task 3</q><span>One task: its deliverable, agent, steps, questions and answers. <q>task 0</q> is Start.</span></li>
+          <li><q>Come back to this later</q><span>Skips a question. It is kept as an open item with an owner.</span></li>
+          <li id="sayStatus" hidden><q id="sayStatusQ"></q><span>ChatGPT checks that workstream and answers in a few lines.</span></li>
+          <li><q>Write the battlecards</q><span>Calls one agent directly. The Agents view lists all <span id="agentN"></span>, with what to say to each.</span></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <p class="note" id="source" hidden></p>
+
+
+  <div class="ask" id="askRow">
+    <section class="card qcard reveal" id="qCard" aria-labelledby="qText" data-s="ask">
+      <p class="eyebrow v">ChatGPT is waiting for you, in your chat</p>
+      <header class="q-h">
+        <p class="eyebrow e" id="qTask">Task 0 · Start</p>
+        <div class="q-meta"><span class="eyebrow" id="qPlace"></span><ol class="dots" id="qDots" aria-hidden="true"></ol></div>
+      </header>
+      <h2 class="q-text" id="qText"></h2>
+      <ol class="opts" id="qOpts"></ol>
+      <p class="q-reply" id="qReply" hidden></p>
+      <p class="q-hint" id="qHint"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg><span id="qHintTxt">Answer in your ChatGPT chat. Reply there with the number of a choice.</span></p>
+      <div class="q-steps"><p class="eyebrow">Every task runs these steps</p><ol class="stg5" id="qSteps"></ol></div>
+      <p class="q-next" id="qNext" hidden></p>
+      <p class="q-foot">You answer in the ChatGPT chat. This board only shows the initiative. Say board in the chat for a fresh copy.</p>
+    </section>
+    <section class="card rail" aria-labelledby="railH">
+      <div class="rail-h"><div><p class="eyebrow v">Your tasks</p><h2 id="railH">Task list</h2></div><span class="eyebrow" id="railMeta"></span></div>
+      <ol class="tasks" id="taskList"></ol>
+      <p class="hint pad" id="railNote" hidden></p>
+      <button type="button" class="btn rail-more" id="railMore" hidden></button>
+    </section>
+  </div>
+
+  <section class="card nowc" id="nowCard" aria-labelledby="nowLbl" data-s="idle">
+    <header class="now-h">
+      <p class="now-l"><span class="pulse" aria-hidden="true"></span><span class="eyebrow" id="nowLbl">Working on now</span></p>
+      <span class="set" id="nowBadges"></span>
+    </header>
+    <div class="now-b">
+      <div class="now-main">
+        <h2 id="nowTitle"></h2>
+        <p class="set" id="nowChips" style="margin:0"></p>
+        <dl class="dl" id="nowDl"></dl>
+      </div>
+      <div class="now-prog">
+        <p class="now-step" id="nowStep"></p>
+        <ol class="stg" id="nowStages"></ol>
+        <p class="now-do" id="nowDo"></p>
+        <p class="now-left" id="nowLeft"></p>
+        <p id="nowOpen"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card where reveal" aria-labelledby="name">
+    <div class="where-top">
+      <div style="min-width:0">
+        <p class="eyebrow e" id="whereEye">Initiative</p>
+        <h1 id="name"></h1>
+        <p class="where-sub" id="where"></p>
+      </div>
+      <div class="where-meta">
+        <p class="big" style="margin:0"><span id="stDone">0</span><small>of 10 stages done</small></p>
+        <span class="set" id="pathSet"></span>
+      </div>
+    </div>
+    <ol class="track" id="track" aria-label="The 10 stages. Select one to open it."></ol>
+  </section>
+
+  <section class="card box" id="todoBox" aria-labelledby="todoH" hidden>
+    <div class="box-h"><div><p class="eyebrow">To-dos for people</p><h2 id="todoH">Your to-dos</h2></div><span id="todoMeta"></span></div>
+    <div class="filters" id="todoWho" role="group" aria-label="Show the tasks of" hidden></div>
+    <ul class="todos" id="todos"></ul>
+    <p class="hint" id="todoNone" hidden></p>
+    <p class="hint" id="todoHint">Tell ChatGPT in the chat when a to-do is done, and it ticks it here.</p>
+    <p class="hint" id="todoMsg" role="status"></p>
+  </section>
+
+  <section class="card box" id="wsBox" aria-labelledby="wsH" hidden>
+    <div class="box-h"><div><p class="eyebrow">Handover</p><h2 id="wsH">Workstreams</h2></div><span id="wsMeta"></span></div>
+    <p class="hint">Each workstream is a part of this initiative that runs in its own chat, or with a person. Open a row for its handover and the prompt that continues it.</p>
+    <div id="wsRows"></div>
+  </section>
+
+  <ul class="kpis" id="kpis" aria-label="The initiative in numbers"></ul>
+
+  <div class="sec-h" id="insH" hidden><p class="eyebrow">How the initiative is doing</p><span class="eyebrow">written by ChatGPT</span></div>
+  <ul class="insights" id="insights" hidden></ul>
+
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-tasks" aria-selected="true" aria-controls="pane-tasks">Tasks</button>
+    <button type="button" role="tab" id="tab-stages" aria-selected="false" aria-controls="pane-stages">Stages</button>
+    <button type="button" role="tab" id="tab-dels" aria-selected="false" aria-controls="pane-dels">Deliverables</button>
+    <button type="button" role="tab" id="tab-items" aria-selected="false" aria-controls="pane-items">Open items</button>
+    <button type="button" role="tab" id="tab-pub" aria-selected="false" aria-controls="pane-pub">Published and connected</button>
+    <button type="button" role="tab" id="tab-roles" aria-selected="false" aria-controls="pane-roles">Agents</button>
+  </div>
+
+  <section class="card" id="pane-tasks" role="tabpanel" aria-labelledby="tab-tasks">
+    <div class="pane-h"><h2>Tasks</h2><span id="taskMeta"></span></div>
+    <div class="ptask" id="taskRows"></div>
+    <p class="hint pad" id="taskNote" style="padding-bottom:14px"></p>
+  </section>
+
+  <div class="stack" id="pane-stages" role="tabpanel" aria-labelledby="tab-stages" hidden>
+    <div class="picker" role="tablist" aria-label="Start and the 10 stages">
+      <button type="button" class="startbtn" role="tab" id="pick-0" aria-selected="false"></button>
+      <div class="grid10" id="pickGrid"></div>
+      <div class="pline" aria-hidden="true"><i id="pline" style="width:0"></i></div>
+    </div>
+    <div id="stagePanel" role="tabpanel"></div>
+  </div>
+
+  <section class="card" id="pane-dels" role="tabpanel" aria-labelledby="tab-dels" hidden>
+    <div class="pane-h"><h2>Every deliverable</h2><span id="delMeta"></span></div>
+    <div class="filters pad" id="filters" role="group" aria-label="Show"></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Deliverable</th><th>Made as</th><th>Stage</th><th>Status</th><th>Open</th><th>Published</th></tr></thead>
+      <tbody id="delRows"></tbody>
+    </table></div>
+    <p class="empty pad" id="delsEmpty" hidden style="padding-bottom:16px">No deliverables match this filter.</p>
+  </section>
+
+  <section class="card" id="pane-items" role="tabpanel" aria-labelledby="tab-items" hidden>
+    <div class="pane-h"><h2>Open items</h2><span id="itemMeta"></span></div>
+    <div class="filters pad" id="itemFilters" role="group" aria-label="Show"></div>
+    <ul class="plain" id="items"></ul>
+  </section>
+
+  <div class="two" id="pane-pub" role="tabpanel" aria-labelledby="tab-pub" hidden>
+    <section class="card"><div class="pane-h"><h2>Published</h2><span id="pubMeta"></span></div><div id="pubs"></div></section>
+    <section class="card"><div class="pane-h"><h2>Connectors</h2><span id="connMeta"></span></div><ul class="plain" id="conns"></ul></section>
+    <section class="card"><div class="pane-h"><h2>Settings</h2><span id="setMeta"></span></div><ul class="plain" id="settings"></ul></section>
+  </div>
+
+  <section class="card" id="pane-roles" role="tabpanel" aria-labelledby="tab-roles" hidden>
+    <div class="pane-h"><h2>You do not have to call an agent</h2><span id="roleMeta"></span></div>
+    <p class="hint pad" style="padding-top:12px">The PMM Orchestrator brings in the right one at each stage and says who is working. To call one yourself, say its line in your ChatGPT chat, in your own words if you prefer.</p>
+    <div id="roleList"></div>
+  </section>
+
+  <p class="credit">PMM OS · concept by Hernán Cristaldi · MIT · AI accelerates the work. Product marketers own the strategy.</p>
+</div>
+
+<!-- The fixed catalog: the 10 stages, Start's three starting scenarios, and every role. It is written when PMM OS is built, so it matches the agents and templates. ChatGPT never edits it per initiative. -->
+<script type="application/json" id="catalog">{
+"stages": [
+ {"n":1,"slug":"01-intake-alignment","name":"Intake & Alignment","objective":"Business objectives, product context, stakeholder alignment.","roles":["pmm-orchestrator","stakeholder-alignment-lead","product-context-analyst"],"deliverables":[{"id":"initiative-brief","title":"Initiative Brief","owner":"product-context-analyst","contributors":["pmm-orchestrator","stakeholder-alignment-lead"],"what":"What this initiative is and the market moment it aims at, for the PMM and stakeholders.","informs":["objectives-success-criteria","stakeholder-map","context-gap-assessment","market-landscape","competitor-profiles","discovery-plan","customer-insight-synthesis","icp-definition"]},{"id":"objectives-success-criteria","title":"Objectives & Success Criteria","owner":"stakeholder-alignment-lead","contributors":["pmm-orchestrator"],"what":"The business and PMM objectives this initiative commits to and how success is judged.","informs":["context-gap-assessment","icp-definition","gtm-plan","launch-tiering","kpi-framework"]},{"id":"stakeholder-map","title":"Stakeholder Map","owner":"stakeholder-alignment-lead","what":"Who has a stake in this initiative, what each needs, and who approves what.","informs":["context-gap-assessment"]},{"id":"context-gap-assessment","title":"Context Gap Assessment","owner":"pmm-orchestrator","contributors":["product-context-analyst"],"what":"What context we already have, what is missing, and what that means for each stage.","informs":["market-landscape","competitor-profiles","discovery-plan","customer-insight-synthesis","trend-brief","icp-definition"]}],"output":"A shared definition of the initiative that frames every downstream decision.","informs":[2,3]},
+ {"n":2,"slug":"02-market-intelligence","name":"Market Intelligence","objective":"Competitive research, market trends, customer insights.","roles":["market-research-analyst","competitive-intelligence-analyst","discovery-researcher","customer-insights-agent"],"deliverables":[{"id":"market-landscape","title":"Market Landscape","owner":"market-research-analyst","what":"The market we compete in, its size and structure, and what it means for us.","informs":["competitor-profiles","trend-brief","icp-definition","positioning-statement"]},{"id":"competitor-profiles","title":"Competitor Profiles","owner":"competitive-intelligence-analyst","what":"Who we compete with, including the status quo, and how each one plays.","informs":["positioning-statement","differentiation-matrix","packaging-options","pricing-rationale","competitive-battlecards"]},{"id":"discovery-plan","title":"Discovery Plan","owner":"discovery-researcher","contributors":["customer-insights-agent"],"what":"What we need to learn from customers and prospects, from whom, and how.","informs":["interview-guide","customer-insight-synthesis"]},{"id":"interview-guide","title":"Interview Guide","owner":"discovery-researcher","what":"The conversation guide researchers use with customers and prospects, and who it is for.","informs":["customer-insight-synthesis"]},{"id":"customer-insight-synthesis","title":"Customer Insight Synthesis","owner":"customer-insights-agent","contributors":["discovery-researcher"],"what":"What customers and prospects told us: their jobs, pains, triggers and words.","informs":["icp-definition","persona-profiles","buyer-journey","positioning-statement","value-proposition-framework","value-metric-analysis","objection-handling-guide"]},{"id":"trend-brief","title":"Trend Brief","owner":"market-research-analyst","what":"The trends shaping this market and what they mean for our strategy.","informs":["positioning-statement"]}],"output":"Structured evidence that informs audience definition and positioning.","informs":[3,4],"parallel":"Can run in parallel with Stage 03 once Stage 01 is done."},
+ {"n":3,"slug":"03-audience-icp","name":"Audience & ICP","objective":"Segmentation, personas, buying committees, buyer journeys.","roles":["icp-strategist","persona-researcher","buyer-journey-designer"],"deliverables":[{"id":"icp-definition","title":"ICP Definition","owner":"icp-strategist","what":"The companies we should target first and the ones we should not.","informs":["persona-profiles","buying-committee-map","positioning-statement","value-metric-analysis","gtm-plan","video-campaign-brief"]},{"id":"persona-profiles","title":"Persona Profiles","owner":"persona-researcher","contributors":["customer-insights-agent"],"what":"The people we sell to and serve, what they need, and how they decide.","informs":["buying-committee-map","buyer-journey","value-proposition-framework","audience-specific-narratives","packaging-options","channel-strategy","social-media-plan","discovery-questions"]},{"id":"buying-committee-map","title":"Buying Committee Map","owner":"icp-strategist","contributors":["persona-researcher"],"what":"Who takes part in the buying decision, what each person needs, and where deals stall.","informs":["buyer-journey","audience-specific-narratives","discovery-questions"]},{"id":"buyer-journey","title":"Buyer Journey","owner":"buyer-journey-designer","contributors":["persona-researcher"],"what":"How buyers move from problem to purchase to advocacy, and what they need at each step.","informs":["audience-specific-narratives","channel-strategy","discovery-questions"]}],"output":"A clear target audience that shapes value propositions and messaging.","informs":[4,5],"parallel":"Can run in parallel with Stage 02 once Stage 01 is done."},
+ {"n":4,"slug":"04-positioning-messaging","name":"Positioning & Messaging","objective":"Differentiation, value propositions, messaging architecture.","roles":["positioning-strategist","messaging-architect","competitive-intelligence-analyst","customer-insights-agent"],"deliverables":[{"id":"positioning-statement","title":"Positioning Statement","owner":"positioning-strategist","contributors":["competitive-intelligence-analyst","customer-insights-agent"],"what":"The market position we will own and why the right customers will care.","informs":["value-proposition-framework","differentiation-matrix","messaging-house","pricing-rationale","gtm-plan","video-reel-concept","competitive-battlecards","external-announcement-draft"]},{"id":"value-proposition-framework","title":"Value Proposition Framework","owner":"positioning-strategist","contributors":["messaging-architect","customer-insights-agent"],"what":"The value we deliver to each priority persona, and the proof behind it.","informs":["messaging-house","value-metric-analysis","pitch-narrative","discovery-questions"]},{"id":"messaging-house","title":"Messaging House","owner":"messaging-architect","contributors":["competitive-intelligence-analyst","customer-insights-agent"],"what":"The single story we tell, the pillars that hold it up, and the proof behind each.","informs":["audience-specific-narratives","gtm-plan","campaign-framework","campaign-brief","social-media-plan","video-campaign-brief","video-reel-concept","video-reel-script","pitch-narrative","internal-comms","external-announcement-draft","experiment-plan","messaging-refresh-recommendations"]},{"id":"differentiation-matrix","title":"Differentiation Matrix","owner":"positioning-strategist","contributors":["competitive-intelligence-analyst"],"what":"Where we are different, better, at parity or behind, on the criteria buyers use.","informs":["messaging-house","competitive-battlecards"]},{"id":"audience-specific-narratives","title":"Audience-Specific Narratives","owner":"messaging-architect","contributors":["competitive-intelligence-analyst","customer-insights-agent"],"what":"How the core story is told to each priority audience.","informs":["campaign-framework","pitch-narrative"]}],"output":"A consistent market narrative that powers GTM planning, sales enablement, and launch communications.","informs":[5,6]},
+ {"n":5,"slug":"05-pricing-packaging","name":"Pricing & Packaging","objective":"Value-based pricing, offers, packaging strategy.","roles":["pricing-strategist","packaging-analyst","value-modeling-agent"],"deliverables":[{"id":"value-metric-analysis","title":"Value Metric Analysis","owner":"value-modeling-agent","contributors":["pricing-strategist"],"what":"The unit of value we should charge for and the evidence behind it.","informs":["packaging-options","pricing-rationale"]},{"id":"packaging-options","title":"Packaging Options","owner":"packaging-analyst","what":"The ways we could package the offering and the option we recommend.","informs":["pricing-rationale","offer-architecture"]},{"id":"pricing-rationale","title":"Pricing Rationale","owner":"pricing-strategist","contributors":["value-modeling-agent"],"what":"The prices we propose and the reasoning a finance or sales leader needs.","informs":["offer-architecture","competitive-battlecards","objection-handling-guide"]},{"id":"offer-architecture","title":"Offer Architecture","owner":"pricing-strategist","contributors":["packaging-analyst"],"what":"Every offer a customer can buy, how they fit together, and how customers move between them.","informs":["gtm-plan","objection-handling-guide"]}],"output":"Commercial structure aligned to customer value, ready for GTM planning.","informs":[6,7]},
+ {"n":6,"slug":"06-gtm-strategy","name":"GTM Strategy","objective":"Market entry, channels, campaigns, launch planning.","roles":["gtm-strategist","channel-planner","campaign-architect","campaign-manager","social-media-marketing-manager","video-campaign-agent"],"deliverables":[{"id":"gtm-plan","title":"GTM Plan","owner":"gtm-strategist","contributors":["channel-planner","campaign-architect"],"what":"How we will take this offering to market: who, through which motion, with which plays.","informs":["channel-strategy","campaign-framework","launch-tiering","pitch-narrative","launch-readiness-checklist","execution-timeline","kpi-framework"]},{"id":"channel-strategy","title":"Channel Strategy","owner":"channel-planner","what":"The channels we will use to reach the ICP and the job each channel does.","informs":["campaign-framework","campaign-brief","social-media-plan","video-campaign-brief","storyboard-cut-down-plan","kpi-framework"]},{"id":"campaign-framework","title":"Campaign Framework","owner":"campaign-architect","what":"The campaign that brings the message to market: the idea, the phases and the assets.","informs":["campaign-brief","social-media-plan","video-campaign-brief","execution-timeline","experiment-plan"]},{"id":"launch-tiering","title":"Launch Tiering","owner":"gtm-strategist","what":"How big this launch is and what that tier commits us to.","informs":["campaign-brief","launch-readiness-checklist","execution-timeline","internal-comms","external-announcement-draft","kpi-framework"]},{"id":"campaign-brief","title":"Campaign Brief","owner":"campaign-manager","contributors":["campaign-architect"],"what":"The single campaign this brief runs, its goal, its audience and its go-live.","informs":["execution-timeline","content-calendar","campaign-tracker"]},{"id":"social-media-plan","title":"Social Media Plan","owner":"social-media-marketing-manager","contributors":["campaign-manager"],"what":"How social media carries the message: which channels, for whom, and how we know it works.","informs":["content-calendar"]},{"id":"video-campaign-brief","title":"Video Campaign Brief","owner":"video-campaign-agent","contributors":["campaign-manager"],"what":"The commercial video campaign: its goal, its audience, the one message it carries and where each video runs.","informs":["video-reel-concept","video-reel-script","storyboard-cut-down-plan","campaign-tracker"]},{"id":"video-reel-concept","title":"Video Reel Concept","owner":"video-campaign-agent","what":"The creative routes for the video, side by side, and the one the PMM picks.","informs":["video-reel-script"]},{"id":"video-reel-script","title":"Video Reel Script","owner":"video-campaign-agent","what":"The timed script for the chosen route, in every length and aspect ratio the campaign needs.","informs":["storyboard-cut-down-plan"]},{"id":"storyboard-cut-down-plan","title":"Storyboard & Cut-Down Plan","owner":"video-campaign-agent","contributors":["social-media-marketing-manager"],"what":"The scene-by-scene storyboard and shot list, and every cut-down with its platform specs.","informs":["content-calendar"]}],"output":"An orchestrated plan that sets the scope for enablement and launch.","informs":[7,8]},
+ {"n":7,"slug":"07-sales-enablement","name":"Sales Enablement","objective":"Battlecards, pitch narratives, objection handling, commercial assets.","roles":["sales-enablement-agent","battlecard-writer","pitch-narrative-designer"],"deliverables":[{"id":"competitive-battlecards","title":"Competitive Battlecards","owner":"battlecard-writer","contributors":["competitive-intelligence-analyst"],"what":"How sellers win against each priority competitor, on one card each.","informs":["objection-handling-guide","launch-readiness-checklist","win-loss-synthesis"]},{"id":"pitch-narrative","title":"Pitch Narrative","owner":"pitch-narrative-designer","what":"The story sellers tell in a first meeting, beat by beat.","informs":["launch-readiness-checklist","internal-comms"]},{"id":"objection-handling-guide","title":"Objection Handling Guide","owner":"sales-enablement-agent","contributors":["battlecard-writer"],"what":"The objections sellers hear most and how to answer each one.","informs":["launch-readiness-checklist","win-loss-synthesis"]},{"id":"discovery-questions","title":"Discovery Questions","owner":"sales-enablement-agent","what":"The questions sellers ask to qualify a deal and uncover real need.","informs":["launch-readiness-checklist"]}],"output":"Field-ready materials that carry the narrative into customer conversations.","informs":[8,9],"parallel":"Can run in parallel with Stage 08 prep after Stage 06."},
+ {"n":8,"slug":"08-launch-activation","name":"Launch & Activation","objective":"Readiness assessments, execution planning, communications.","roles":["launch-manager","readiness-assessor","communications-lead","social-media-marketing-manager","campaign-manager"],"deliverables":[{"id":"launch-readiness-checklist","title":"Launch Readiness Checklist","owner":"readiness-assessor","contributors":["launch-manager"],"what":"Whether every team is ready to launch, and what still blocks a go decision.","informs":["execution-timeline","launch-retrospective"]},{"id":"execution-timeline","title":"Execution Timeline","owner":"launch-manager","what":"What happens when, who owns it, and which review gates must pass.","informs":["internal-comms","external-announcement-draft","content-calendar","results-readout","launch-retrospective"]},{"id":"internal-comms","title":"Internal Comms","owner":"communications-lead","what":"What each internal team needs to know about the launch, and when they hear it.","informs":["launch-retrospective"]},{"id":"external-announcement-draft","title":"External Announcement Draft","owner":"communications-lead","what":"The public announcement: what we are saying, to whom, and in which channels.","informs":["launch-retrospective"]},{"id":"content-calendar","title":"Content Calendar","owner":"social-media-marketing-manager","contributors":["campaign-manager"],"what":"What goes out when, on which channel, and who owns each piece.","informs":["campaign-tracker"]}],"output":"A coordinated market moment with clear owners and review gates.","informs":[9,10],"parallel":"Its prep can run in parallel with Stage 07 after Stage 06."},
+ {"n":9,"slug":"09-measure-optimize","name":"Measure & Optimize","objective":"Adoption, pipeline influence, conversion, performance insights.","roles":["performance-analyst","experimentation-lead","adoption-insights-agent","campaign-tracker"],"deliverables":[{"id":"kpi-framework","title":"KPI Framework","owner":"performance-analyst","contributors":["adoption-insights-agent"],"what":"The KPIs that show whether this initiative is working, and how each is measured.","informs":["performance-dashboard-spec","experiment-plan","campaign-tracker","results-readout"]},{"id":"performance-dashboard-spec","title":"Performance Dashboard Spec","owner":"performance-analyst","contributors":["adoption-insights-agent"],"what":"The dashboard that tracks this initiative: who uses it, what it shows, where the data comes from.","informs":["results-readout"]},{"id":"experiment-plan","title":"Experiment Plan","owner":"experimentation-lead","what":"The tests we will run to improve results, and how we will decide what to keep.","informs":["results-readout"]},{"id":"campaign-tracker","title":"Campaign Tracker","owner":"campaign-tracker","contributors":["campaign-manager","social-media-marketing-manager","video-campaign-agent"],"what":"The single live view of every campaign: status, owner, dates, budget and results from real data.","informs":["results-readout"]},{"id":"results-readout","title":"Results Readout","owner":"performance-analyst","contributors":["adoption-insights-agent","experimentation-lead"],"what":"What this initiative achieved against its targets, and what we should do next.","informs":["launch-retrospective","win-loss-synthesis","messaging-refresh-recommendations"]}],"output":"Evidence of what is working, feeding the learning loop.","informs":[10]},
+ {"n":10,"slug":"10-learn-refresh","name":"Learn & Refresh","objective":"Market feedback, lessons learned, continuous improvement.","roles":["retrospective-facilitator","win-loss-analyst","knowledge-curator"],"deliverables":[{"id":"launch-retrospective","title":"Launch Retrospective","owner":"retrospective-facilitator","what":"What we learned from this launch and what we will change next time.","informs":["messaging-refresh-recommendations","initiative-brief"]},{"id":"win-loss-synthesis","title":"Win/Loss Synthesis","owner":"win-loss-analyst","what":"Why we win, why we lose, and what the patterns tell us.","informs":["messaging-refresh-recommendations","initiative-brief","discovery-plan","customer-insight-synthesis"]},{"id":"messaging-refresh-recommendations","title":"Messaging Refresh Recommendations","owner":"knowledge-curator","contributors":["win-loss-analyst"],"what":"What to keep, change or retire in our messaging, based on market feedback.","informs":["initiative-brief"]}],"output":"Updated knowledge that strengthens the next cycle of intelligence and strategy.","informs":[1],"informsNote":"next cycle of context"}
+],
+"start": [
+ {"n":1,"label":"Scenario","ask":"What are you working on?","options":[{"label":"Launch a New B2B SaaS Product (Scenario A)","scenario":"A","recommended":true},{"label":"Reposition Against a New Competitor (Scenario B)","scenario":"B"},{"label":"Improve Sales Enablement (Scenario C)","scenario":"C"},{"label":"Something else","scenario":"D"}]},
+ {"n":2,"label":"What it is","ask":"In one or two sentences: what is the product, who is it for, and why now?","reply":"Reply in your own words."},
+ {"n":3,"label":"Sources","ask":"What do you already have?","reply":"Product docs, research, win/loss notes, analytics, current messaging, brand guidelines. One step: share everything, or say \"that is all\"."},
+ {"n":4,"label":"Approvers","ask":"Who approves the finished work?","reply":"Names and roles."},
+ {"n":5,"label":"Destination","ask":"Where should finished documents go?","options":[{"label":"Files here in ChatGPT (no setup)","recommended":true},{"label":"Google Docs/Drive"},{"label":"Notion"},{"label":"Confluence"}]},
+ {"n":6,"label":"Playback","ask":"Here is what I understood: the stage path, the deliverables and the workstreams. Accept or change it.","options":[{"label":"Accept the playback","recommended":true},{"label":"Change it"}],"idk":false}
+],
+"scenarios": [
+ {"key":"A","title":"Launch a New B2B SaaS Product","challenge":"We're launching a new AI-powered enterprise software product and need to develop our market positioning and go-to-market strategy.","path":[1,2,3,4,5,6,7,8,9,10],"steps":[{"label":"Assess existing market and product context","role":"pmm-orchestrator"},{"label":"Identify missing ICP and competitive information","role":"icp-strategist"},{"label":"Recommend AI agents","role":"pmm-orchestrator"},{"label":"Generate a proposed positioning framework","role":"positioning-strategist"},{"label":"Map the required GTM deliverables","role":"gtm-strategist"},{"label":"Identify human review and approval gates","role":"governance-check"}],"say":"Launch a new B2B SaaS product"},
+ {"key":"B","title":"Reposition Against a New Competitor","challenge":"A new competitor is entering our market with aggressive pricing and messaging. We need to sharpen our differentiation.","path":[2,4,7],"steps":[{"label":"Capture competitor signals","role":"competitive-intelligence-analyst"},{"label":"Compare against current positioning","role":"positioning-strategist"},{"label":"Surface customer value evidence","role":"customer-insights-agent"},{"label":"Propose sharpened differentiation","role":"messaging-architect"},{"label":"Approve and propagate updates","role":"governance-check"}],"say":"Reposition against a new competitor"},
+ {"key":"C","title":"Improve Sales Enablement","challenge":"Our sales team needs better competitive battlecards and clearer buyer-specific messaging.","path":[7,3,4,7],"steps":[{"label":"Audit existing enablement assets","role":"sales-enablement-agent"},{"label":"Connect research to buyer personas","role":"persona-researcher"},{"label":"Generate persona-specific messaging","role":"messaging-architect"},{"label":"Draft competitive battlecards","role":"battlecard-writer"},{"label":"Field review and release","role":"governance-check"}],"say":"Improve sales enablement"}
+],
+"roles": [
+ {"slug":"pmm-orchestrator","name":"PMM Orchestrator","stage":1,"does":"Guide and orchestrator for PMM OS. Runs Guided Mode: assesses the current state of an initiative, identifies missing information, recommends which agents to activate and the next action, and keeps the PMM OS Board current. Use to start, resume or navigate any initiative.","say":"Start PMM OS"},
+ {"slug":"stakeholder-alignment-lead","name":"Stakeholder Alignment Lead","stage":1,"does":"Map who has a stake in the initiative and agree the business objectives and success criteria with them. Use in Stage 01 Intake & Alignment.","say":"Map the stakeholders"},
+ {"slug":"product-context-analyst","name":"Product Context Analyst","stage":1,"does":"Capture the product context (what it is, who it is for, what it does today) and write the Initiative Brief. Use in Stage 01 Intake & Alignment.","say":"Write the initiative brief"},
+ {"slug":"market-research-analyst","name":"Market Research Analyst","stage":2,"does":"Research the market: size signals, segments, buying trends and forces shaping demand. Writes the Market Landscape and Trend Brief. Use in Stage 02 Market Intelligence.","say":"Map the market landscape"},
+ {"slug":"competitive-intelligence-analyst","name":"Competitive Intelligence Analyst","stage":2,"does":"Run the competitive analysis: profile competitors and capture competitive signals; supply the competitor evidence for differentiation in positioning. Shared role: Stage 02 Market Intelligence and Stage 04 Positioning & Messaging.","say":"Profile the competitors"},
+ {"slug":"discovery-researcher","name":"Discovery Researcher","stage":2,"does":"Plan and run customer discovery: customer interviews, surveys, win/loss calls and jobs-to-be-done discovery. Writes the Discovery Plan and the Interview Guide, and hands session notes to the Customer Insights Agent for the synthesis. Use in Stage 02 Market Intelligence; answers `discovery`.","say":"Plan the customer discovery"},
+ {"slug":"customer-insights-agent","name":"Customer Insights Agent","stage":2,"does":"Synthesize customer evidence (interviews, feedback, reviews, win/loss notes) into insights; supply customer proof for value propositions and narratives. Shared role: Stage 02 Market Intelligence and Stage 04 Positioning & Messaging.","say":"Synthesize the customer insights"},
+ {"slug":"icp-strategist","name":"ICP Strategist","stage":3,"does":"Define the Ideal Customer Profile and map the buying committee: the segments to target first, why, and who decides inside them. Use in Stage 03 Audience & ICP.","say":"Define the ICP"},
+ {"slug":"persona-researcher","name":"Persona Researcher","stage":3,"does":"Write persona profiles: roles, goals, pains, priorities and objections; contribute the persona view to the buying committee map. Use in Stage 03 Audience & ICP.","say":"Write the persona profiles"},
+ {"slug":"buyer-journey-designer","name":"Buyer Journey Designer","stage":3,"does":"Map the buyer journey from first problem awareness to purchase and adoption. Use in Stage 03 Audience & ICP.","say":"Map the buyer journey"},
+ {"slug":"positioning-strategist","name":"Positioning Strategist","stage":4,"does":"Write the positioning statement, the value proposition framework and the differentiation matrix: who it is for, the category, the value, and why we win. Use in Stage 04 Positioning & Messaging.","say":"Draft the positioning statement"},
+ {"slug":"messaging-architect","name":"Messaging Architect","stage":4,"does":"Build the messaging house and audience-specific narratives on approved positioning, and contribute message language to the value proposition framework. Use in Stage 04 Positioning & Messaging.","say":"Build the messaging house"},
+ {"slug":"pricing-strategist","name":"Pricing Strategist","stage":5,"does":"Write the value-based pricing rationale and the offer architecture: price approach, price points or ranges as decided by the PMM, why, and how tiers, add-ons and offers fit together. Use in Stage 05 Pricing & Packaging.","say":"Write the pricing rationale"},
+ {"slug":"packaging-analyst","name":"Packaging Analyst","stage":5,"does":"Design packaging options: tiers, what is in each, who each serves, and the trade-offs; contribute tiers and add-ons to the offer architecture. Use in Stage 05 Pricing & Packaging.","say":"Lay out the packaging options"},
+ {"slug":"value-modeling-agent","name":"Value Modeling Agent","stage":5,"does":"Find the value metric: the unit of customer value pricing should track. Writes the Value Metric Analysis. Use in Stage 05 Pricing & Packaging.","say":"Analyze the value metric"},
+ {"slug":"gtm-strategist","name":"GTM Strategist","stage":6,"does":"Write the GTM Plan and Launch Tiering: market entry, motions, priorities and the size of the launch. Use in Stage 06 GTM Strategy.","say":"Write the GTM plan"},
+ {"slug":"channel-planner","name":"Channel Planner","stage":6,"does":"Write the Channel Strategy: which channels reach the ICP, their role, priority and owner. Use in Stage 06 GTM Strategy.","say":"Plan the channels"},
+ {"slug":"campaign-architect","name":"Campaign Architect","stage":6,"does":"Write the Campaign Framework: campaign themes, phases, audiences, offers and assets. Use in Stage 06 GTM Strategy.","say":"Design the campaign framework"},
+ {"slug":"campaign-manager","name":"Campaign Manager","stage":6,"does":"Run each campaign end to end, from brief to go-live: write the Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its named decision maker. The Campaign Architect still designs the Campaign Framework. Use in Stages 06 to 08; answers `campaign`.","say":"Write the campaign brief"},
+ {"slug":"social-media-marketing-manager","name":"Social Media Marketing Manager","stage":6,"does":"Own social media marketing: the social strategy and per-channel plan, the content calendar, and posts drafted from the Messaging House. Writes the Social Media Plan and the Content Calendar. Use in Stages 06 to 08; answers `social`.","say":"Plan the social media"},
+ {"slug":"video-campaign-agent","name":"Video Campaign Agent","stage":6,"does":"Plan commercial marketing video campaigns: the Video Campaign Brief, two or three Video Reel Concept routes for the PMM to pick from, the timed Video Reel Script in 15s, 30s and 60s versions, and the Storyboard & Cut-Down Plan with platform specs. Uses a video tool connector only when one is connected. Use in Stage 06; answers `video-campaign`, `reel-concept`, `reel-script` and `storyboard`.","say":"Plan the video campaign"},
+ {"slug":"sales-enablement-agent","name":"Sales Enablement Agent","stage":7,"does":"Audit enablement assets and write the Objection Handling Guide and Discovery Questions. Use in Stage 07 Sales Enablement.","say":"Plan the sales enablement"},
+ {"slug":"battlecard-writer","name":"Battlecard Writer","stage":7,"does":"Write competitive battlecards for sales: why we win, landmines, objection responses, proof points. Use in Stage 07 Sales Enablement.","say":"Write the battlecards"},
+ {"slug":"pitch-narrative-designer","name":"Pitch Narrative Designer","stage":7,"does":"Write the pitch narrative: the story sellers tell, from problem to proof to next step. Use in Stage 07 Sales Enablement.","say":"Write the pitch narrative"},
+ {"slug":"launch-manager","name":"Launch Manager","stage":8,"does":"Plan and coordinate the launch: the execution timeline, owners and the launch go/no-go. Use in Stage 08 Launch & Activation.","say":"Plan the launch"},
+ {"slug":"readiness-assessor","name":"Readiness Assessor","stage":8,"does":"Assess launch readiness across product, sales, support, marketing and legal; write the Launch Readiness Checklist. Use in Stage 08 Launch & Activation.","say":"Check launch readiness"},
+ {"slug":"communications-lead","name":"Communications Lead","stage":8,"does":"Write the internal launch comms and the external announcement draft. Use in Stage 08 Launch & Activation.","say":"Draft the launch comms"},
+ {"slug":"performance-analyst","name":"Performance Analyst","stage":9,"does":"Write the KPI Framework, the Performance Dashboard Spec and the Results Readout: what to measure for adoption, pipeline influence and conversion, how to see it, and what the results say. Use in Stage 09 Measure & Optimize.","say":"Set up the KPI framework"},
+ {"slug":"experimentation-lead","name":"Experimentation Lead","stage":9,"does":"Write the Experiment Plan: hypotheses, tests, success measures and decision rules to improve performance. Use in Stage 09 Measure & Optimize.","say":"Plan an experiment"},
+ {"slug":"adoption-insights-agent","name":"Adoption Insights Agent","stage":9,"does":"Bring adoption, pipeline influence and conversion insight to the KPI Framework, Performance Dashboard Spec and Results Readout that the Performance Analyst owns. Use in Stage 09 Measure & Optimize.","say":"Read the adoption results"},
+ {"slug":"campaign-tracker","name":"Campaign Tracker","stage":9,"does":"Keep one live tracker for every campaign type (email, paid, social, video, content, events, webinars, ABM, PR, partner): status, owner, dates, budget and results from real data only. In ChatGPT it is a page file. Use from Stage 08 to Stage 09; answers `campaigns`.","say":"Track the campaigns"},
+ {"slug":"retrospective-facilitator","name":"Retrospective Facilitator","stage":10,"does":"Run the launch retrospective: what went well, what did not, what to change next cycle. Use in Stage 10 Learn & Refresh.","say":"Run the retrospective"},
+ {"slug":"win-loss-analyst","name":"Win/Loss Analyst","stage":10,"does":"Write the Win/Loss Synthesis: why deals were won or lost, patterns by segment and competitor. Use in Stage 10 Learn & Refresh.","say":"Synthesize the win/loss"},
+ {"slug":"knowledge-curator","name":"Knowledge Curator","stage":10,"does":"Write the Messaging Refresh Recommendations and keep approved knowledge current for the next cycle. Use in Stage 10 Learn & Refresh.","say":"Recommend messaging refreshes"},
+ {"slug":"board-keeper","name":"Board Keeper","stage":0,"does":"Keep the PMM OS Board and its task list current: mirror the chat's current task and question onto the board, and update statuses, counts, links, open items and workstreams after every action. The chat stays the place to answer. Use at every stage; answers `board`.","say":"Show me the board","system":true,"group":"Run the OS"},
+ {"slug":"workstream-coordinator","name":"Workstream Coordinator","stage":0,"does":"Run multi-chat workstreams: name them with the PMM, write each handover on the board, give the one prompt that starts a new chat, and answer status of <workstream> with real counts. Use when an initiative runs in more than one chat or with more than one person; answers `handover` and `workstreams`.","say":"Status of <workstream>","system":true,"group":"Run the OS"},
+ {"slug":"doc-librarian","name":"Doc Librarian","stage":0,"does":"Keep the registry of every deliverable, its link and where it is published; answer `docs` with each document under its stage, its status and where it lives; run cleanup so documents show the final state only. Use at any stage; answers `docs` and `cleanup`.","say":"Show me every document","system":true,"group":"Run the OS"},
+ {"slug":"connector-setup-guide","name":"Connector Setup Guide","stage":0,"does":"Check which connectors this session has (Files and canvas in ChatGPT, Google Drive, Notion, Confluence, web search) and walk a non-technical PMM through connecting one, step by step, in plain words. Says what happens without each. Answers `connectors`.","say":"Show my connectors","system":true,"group":"Run the OS"},
+ {"slug":"decision-logger","name":"Decision & Open-Items Logger","stage":0,"does":"Decision & Open-Items Logger: record every decision, TBD and assumption with an owner and a stage to revisit by; resurface the ones due at each stage, and put every open item to the PMM before Launch: resolve now or accept the risk. Answers `decisions`.","say":"Show the open items","system":true,"group":"Tracking"},
+ {"slug":"risk-manager","name":"Risk Manager","stage":0,"does":"Keep the launch and GTM risk register: each risk with an owner, likelihood, impact and mitigation, reviewed at every stage gate and before the launch go/no-go. Answers `risks`.","say":"List the launch risks","system":true,"group":"Tracking"},
+ {"slug":"dependency-tracker","name":"Dependency Tracker","stage":0,"does":"Track cross-team dependencies (Product, Sales, Customer Success, Legal and others) that block a stage or a deliverable: what is needed, from whom, by when, and its status. Answers `dependencies`.","say":"What do other teams owe us?","system":true,"group":"Tracking"},
+ {"slug":"stakeholder-update-writer","name":"Stakeholder Update Writer","stage":0,"does":"Write short status updates for leadership and stakeholders from the PMM OS Board: where the initiative stands, what was approved, the decisions needed and the top risks. Not launch comms. Answers `update`.","say":"Write a status update","system":true,"group":"Tracking"},
+ {"slug":"presentation-designer","name":"Presentation Designer","stage":0,"does":"Turn the approved Pitch Narrative and Messaging House into a pitch or launch deck as slides: one message per slide, speaker notes, and every claim from an approved source. Use in Stage 07 and Stage 08; answers `deck`.","say":"Make the pitch deck","system":true,"group":"Producers"},
+ {"slug":"dashboard-builder","name":"Dashboard Builder","stage":0,"does":"Build the live performance dashboard as a page file from the approved Performance Dashboard Spec and KPI Framework, with real data only and an honest empty state for every metric that has no data yet. Use in Stage 09; answers `dashboard`.","say":"Build the performance dashboard","system":true,"group":"Producers"},
+ {"slug":"content-asset-writer","name":"Content & Asset Writer","stage":0,"does":"Write customer-facing marketing assets (landing page copy, emails, one-pagers, social posts) from the approved Messaging House and the Campaign Framework or Campaign Brief. Use in Stages 06 to 08; answers `assets`.","say":"Write the launch assets","system":true,"group":"Producers"},
+ {"slug":"brand-voice-editor","name":"Brand Voice Editor","stage":0,"does":"Check customer-facing assets against the Messaging House tone, approved words and words to avoid, and return a marked-up edit list before Governance Check. Use in Stages 06 to 08; answers `voice`.","say":"Check the brand voice","system":true,"group":"Producers"},
+ {"slug":"independent-reviewer","name":"Independent Reviewer","stage":0,"does":"Give each draft a fresh-eyes critique before the PMM reviews it: read it cold against the deliverables it builds on and its template's quality bar, unsteered, and return findings by severity. Governance Check stays the final gate. Answers `critique`.","say":"Critique this draft","system":true,"group":"Review"},
+ {"slug":"governance-check","name":"Governance Check","stage":0,"does":"Identify human review and approval gates, and check every deliverable before publish: each factual claim sourced or labeled as an assumption, consistent with approved positioning, no invented numbers, final state only. Returns pass or a fix list. Use at every stage, before anything is published.","say":"Run the governance check","system":true,"group":"Review"},
+ {"slug":"pmm-publisher","name":"Publisher","stage":0,"does":"Publish approved PMM OS deliverables to the PMM's chosen destination: Files and canvas in ChatGPT (default, no setup), Google Docs/Drive, Notion or Confluence. Checks the connector, says the fallback when one is missing, never publishes without explicit approval, and links the published URL back to progress and the board.","say":"Publish the approved documents","system":true,"group":"Review"}
+],
+"destinations": [
+ {"id":"claude","name":"Files and canvas in ChatGPT","match":"chatgpt","detail":"The default. No setup."},
+ {"id":"google","name":"Google Docs and Drive","match":"google|drive","detail":"Without it: the Publisher gives you a file or text to paste instead."},
+ {"id":"notion","name":"Notion","match":"notion","detail":"Without it: the Publisher gives you a file or text to paste instead."},
+ {"id":"confluence","name":"Confluence","match":"confluence","detail":"Without it: the Publisher gives you a file or text to paste instead."}
+]
+}</script>
+<!-- The initiative's state, for a board opened as a file (Claude Code, Cursor). ChatGPT rewrites this one block from progress.yaml. In ChatGPT the board reads its database instead, and this block stays {}. Schema: artifact/README.md. -->
+<script type="application/json" id="board-state">{}</script>
+<script type="application/json" id="capabilities">{"db":{},"user":{},"downloads":true}</script>
+<script>
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function str(v, n) { return typeof v === "string" ? v.slice(0, n || 400) : ""; }
+  function num(v) { return typeof v === "number" && isFinite(v) ? v : 0; }
+  function obj(v) { return v && typeof v === "object" && !Array.isArray(v) ? v : null; }
+  function two(n) { return (n < 10 ? "0" : "") + n; }
+  function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
+  function link(url, text) { if (typeof url !== "string" || !/^https:\/\//.test(url)) return null; var a = el("a", null, text); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; }
+  function extIcon() {
+    var NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+    svg.setAttribute("class", "ico"); svg.setAttribute("viewBox", "0 0 16 16"); svg.setAttribute("aria-hidden", "true");
+    p.setAttribute("d", "M9 2.5h4.5V7M13.5 2.5 7.5 8.5M6 3.5H3.5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V10"); svg.appendChild(p); return svg;
+  }
+  function openLink(url, title) { var a = link(url, "Open"); if (!a) return null; a.className = "open"; a.appendChild(extIcon()); a.setAttribute("aria-label", "Open " + title + " in a new tab"); a.title = "Opens in a new tab"; return a; }
+  function ago(iso) {
+    var t = Date.parse(iso); if (!t) return "";
+    var m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    return m < 1 ? "just now" : m < 60 ? plural(m, "minute", "minutes") + " ago" : m < 1440 ? plural(Math.round(m / 60), "hour", "hours") + " ago" : plural(Math.round(m / 1440), "day", "days") + " ago";
+  }
+  function span(ms) { var m = Math.max(1, Math.round(ms / 60000)); return m < 60 ? plural(m, "minute", "minutes") : m < 1440 ? plural(Math.round(m / 60), "hour", "hours") : plural(Math.round(m / 1440), "day", "days"); }
+
+  // ---- The catalog ----
+  var CAT = {}; try { CAT = JSON.parse($("catalog").textContent) || {}; } catch (e) { CAT = {}; }
+  var STAGES = Array.isArray(CAT.stages) ? CAT.stages : [], SCEN = Array.isArray(CAT.scenarios) ? CAT.scenarios : [], ROLES = Array.isArray(CAT.roles) ? CAT.roles : [], DEST = Array.isArray(CAT.destinations) ? CAT.destinations : [];
+  var START = Array.isArray(CAT.start) ? CAT.start : [];
+  var ROLE = {}; ROLES.forEach(function (r) { ROLE[r.slug] = r; });
+  var CATDEL = []; STAGES.forEach(function (s) { s.deliverables.forEach(function (d, i) { CATDEL.push({ id: d.id, title: d.title, stage: s.n, order: i, owner: d.owner || "", contributors: Array.isArray(d.contributors) ? d.contributors : [], what: str(d.what, 300), informs: Array.isArray(d.informs) ? d.informs : [] }); }); });
+  var TOTAL = CATDEL.length;
+
+  // ---- States ----
+  // Deliverable status, the progress.yaml vocabulary: [label, badge kind, group]. Group "done" counts as finished; "now" as under way; "held" is deferred.
+  var STATUS = {
+    not_started: ["Not started", "idle", ""], in_progress: ["In progress", "live", "now"], in_review: ["In review", "you", "now"],
+    approved: ["Approved", "ok", "done"], published: ["Published", "pub", "done"], skipped: ["Skipped", "skip", ""], deferred: ["Deferred", "pause", "held"]
+  };
+  // Older words some boards still carry: [status, sub-step]. Sub-steps: 1 your answers, 2 draft, 3 your review, 4 Governance Check.
+  var LEGACY = { planned: ["not_started"], todo: ["not_started"], asking: ["in_progress", 1], questions: ["in_progress", 1], writing: ["in_progress", 2], draft: ["in_progress", 2], drafting: ["in_progress", 2], paused: ["in_progress"],
+    review: ["in_review", 3], ready_for_review: ["in_review", 3], governance: ["in_review", 4], governance_check: ["in_review", 4], blocked: ["deferred"], done: ["approved"], complete: ["approved"], completed: ["approved"] };
+  function key(v) { return String(v == null ? "" : v).trim().toLowerCase().replace(/[\s-]+/g, "_"); }
+  function normStatus(v) { var k = key(v); return STATUS[k] ? [k, 0] : LEGACY[k] ? [LEGACY[k][0], LEGACY[k][1] || 0] : ["not_started", 0]; }
+  // Stage status, the progress.yaml vocabulary: [label, badge kind, css token].
+  var SPH = { not_started: ["Not started", "idle", ""], in_progress: ["In progress", "live", "now"], complete: ["Complete", "ok", "done"], complete_with_open_items: ["Complete with open items", "miss", "done"], skipped: ["Skipped", "skip", "skip"] };
+  var SPH_LEGACY = { done: "complete", now: "in_progress", current: "in_progress", planned: "not_started", complete_open: "complete_with_open_items" };
+  function normStage(v) { var k = key(v); return SPH[k] ? k : SPH_LEGACY[k] || ""; }
+  var SIGN = { ok: "✓", pub: "↗", live: "●", you: "●", gate: "◆", pause: "‖", miss: "!", risk: "▲", idle: "○", skip: "–" };
+  var KINDS = { doc: "ChatGPT file", page: "Page file", file: "Markdown file", gdoc: "Google Doc", notion: "Notion page", confluence: "Confluence page" };
+  var STEPS = ["Your answers", "Draft", "Your review", "Governance Check"];
+  function subStep(d) { var s = st(d), n = d && d.step; if (s === "in_progress") return n === 1 || n === 2 ? n : 2; if (s === "in_review") return n === 3 || n === 4 ? n : 3; return 0; }
+  var WSS = { planned: ["Not started", "idle"], working: ["In progress", "live"], asking: ["Waiting for you", "you"], review: ["Ready for your review", "you"], paused: ["Paused", "pause"], blocked: ["Blocked", "risk"], done: ["Done", "ok"] };
+  var ITEMK = { tbd: ["TBD", "idle"], assumption: ["Assumption", "miss"], risk: ["Risk", "risk"], decision: ["Decision needed", "you"] };
+  var ITEMS = { open: ["Open", "idle"], resolved: ["Resolved", "ok"], accepted: ["Risk accepted", "pause"] };
+  function st(d) { var s = d && d.status; return STATUS[s] ? s : "not_started"; }
+  function badge(kind, text, url) {
+    var a = url ? link(url, "") : null, b = a || el("span"); b.className = "badge " + kind;
+    var i = el("i", null, SIGN[kind] || ""); i.setAttribute("aria-hidden", "true"); b.appendChild(i); b.appendChild(document.createTextNode(text)); return b;
+  }
+  function small(b) { b.className += " sm"; return b; }
+
+  // ---- Data, from the database (in ChatGPT) or the board-state block (as a file) ----
+  var mode = "none", state = null, links = null, dataDels = {}, items = [], streams = [], hands = {}, todos = [], questions = [];
+  var theDb = null, saver = null, gotState = false, timer = 0, settled = false;
+  var view = "tasks", picked = null, filter = "all", itemFilter = "open", opened = {}, wsOpen = {};
+  var WHO = "pmm-os-board-task-owner", who = ""; try { who = window.localStorage.getItem(WHO) || ""; } catch (e) { who = ""; }
+
+  function normDel(id, x) { x = x || {}; var ns = normStatus(x.status); return { id: id, status: ns[0], kind: str(x.kind, 20), agent: str(x.agent, 60), url: x.url, published: Array.isArray(x.published) ? x.published : [], note: str(x.note, 240), what: str(x.what, 300), purpose: str(x["for"], 300), doing: str(x.doing, 200), left: str(x.left, 200), step: num(x.step) || ns[1], title: str(x.title, 120), tbd: num(x.tbd) }; }
+  function normItem(id, x) { x = x || {}; return { id: id, text: str(x.text, 300), owner: str(x.owner, 60).trim(), stage: num(x.stage), deliverable: str(x.deliverable, 80), kind: ITEMK[x.kind] ? x.kind : "tbd", status: ITEMS[x.status] ? x.status : "open", note: str(x.note, 240), order: num(x.order) }; }
+  function stageNums(v) { return (Array.isArray(v) ? v : []).map(function (x) { var n = typeof x === "number" ? x : parseInt(String(x), 10); return n >= 1 && n <= 10 ? n : 0; }).filter(Boolean).slice(0, 10); }
+  function normStream(id, x) { x = x || {}; var sts = stageNums(x.stages); if (!sts.length && num(x.stage) >= 1 && num(x.stage) <= 10) sts = [num(x.stage)]; return { id: id, name: str(x.name, 80).trim(), owner: str(x.owner, 80).trim(), by: x.by === "person" ? "person" : "claude", stages: sts, stage: sts[0] || 0, step: num(x.step), steps: num(x.steps), status: str(x.status, 20) === "writing" ? "working" : str(x.status, 20), next: str(x.next, 400), counts: x.counts, url: x.url, round: num(x.round_minutes), updated: str(x.updated, 40), order: num(x.order) }; }
+  function normTodo(id, x) { x = x || {}; return { id: id, text: str(x.text, 200), detail: str(x.detail, 240), owner: str(x.owner, 40).trim(), priority: str(x.priority, 24), key: str(x.key, 40), url: x.url, done: x.done === true, order: num(x.order) }; }
+  function normQ(id, x) { x = x || {}; return { id: id, task: num(x.task), deliverable: str(x.deliverable, 80), agent: str(x.agent, 60), n: num(x.n), total: num(x.total), text: str(x.text, 400), options: (Array.isArray(x.options) ? x.options : []).filter(function (o) { return o && str(o.label, 160); }).slice(0, 6).map(function (o) { return { label: str(o.label, 160), recommended: o.recommended === true }; }), idk: x.idk !== false, status: x.status === "answered" ? "answered" : "open", answer: str(x.answer, 300), order: num(x.order), asked: str(x.asked, 40) }; }
+  function byOrder(a, b) { return (a.order - b.order) || (a.id < b.id ? -1 : 1); }
+
+  // Every deliverable in the catalog, with what ChatGPT wrote about it. Ids that are not in the catalog are left out.
+  function dels() { return CATDEL.map(function (c) { var d = dataDels[c.id] ? dataDels[c.id] : normDel(c.id, null); return { id: c.id, title: c.title, stage: c.stage, order: c.order, owner: c.owner, contributors: c.contributors, status: d.status, kind: d.kind, agent: d.agent || (ROLE[c.owner] ? ROLE[c.owner].name : ""), url: d.url, published: d.published, note: d.note, what: d.what || c.what, purpose: d.purpose || feeds(c), doing: d.doing, left: d.left, step: d.step, tbd: d.tbd }; }); }
+  // What a deliverable is for, from the catalog: the deliverables it informs. ChatGPT's own "for" line wins.
+  function feeds(c) { var t = c.informs.map(function (id) { var x = CATDEL.filter(function (y) { return y.id === id; })[0]; return x ? x.title : ""; }).filter(Boolean); if (!t.length) return ""; if (t.length > 4) t = t.slice(0, 4).concat([plural(t.length - 4, "more", "more")]); return "It feeds the " + (t.length > 1 ? t.slice(0, -1).join(", ") + " and " + t[t.length - 1] : t[0]) + "."; }
+  // Named TBDs on a deliverable: the number ChatGPT wrote, or its open TBD items.
+  function tbdOf(d) { return d.tbd || items.filter(function (x) { return x.deliverable === d.id && x.status === "open" && x.kind === "tbd"; }).length; }
+  function tbdBadge(n) { return badge("miss", n + " TBD"); }
+  function openItemsFor(id) { return items.filter(function (x) { return x.deliverable === id && x.status === "open"; }).length; }
+  // complete: every deliverable approved, published or skipped. complete_with_open_items: the same with some deferred, or open items left on the stage.
+  function stageState(n, all) {
+    var forced = state && obj(state.stages) ? normStage(state.stages[String(n)]) : "";
+    if (forced) return forced;
+    var ds = all.filter(function (d) { return d.stage === n; }), touched = ds.filter(function (d) { return st(d) !== "not_started"; });
+    var settled = ds.length && ds.every(function (d) { var g = STATUS[st(d)][2]; return g === "done" || g === "held" || st(d) === "skipped"; }), anyDone = ds.some(function (d) { return STATUS[st(d)][2] === "done"; });
+    if (settled && anyDone) return ds.some(function (d) { return st(d) === "deferred"; }) || items.some(function (x) { return x.stage === n && x.status === "open"; }) ? "complete_with_open_items" : "complete";
+    if (settled && ds.every(function (d) { return st(d) === "skipped"; })) return "skipped";
+    if (touched.length || (state && num(state.stage) === n)) return "in_progress";
+    return "not_started";
+  }
+  function stageBadge(p) { return badge(SPH[p][1], SPH[p][0]); }
+  function stageDone(p) { return SPH[p][2] === "done"; }
+  function path() { var p = state && Array.isArray(state.path) ? state.path.filter(function (n) { return typeof n === "number" && n >= 1 && n <= 10; }) : []; return p.slice(0, 10); }
+  function activeRoles() { return state && Array.isArray(state.active_roles) ? state.active_roles.map(function (x) { return str(x, 60); }) : []; }
+  function boardLink() { var own = str(state && state.board, 300) || str(links && links.board, 300); return /^https:\/\/claude\.ai\//.test(own) ? own : ""; }
+  function startInfo() { var sp = state && obj(state.start); if (!sp) return null; var total = num(sp.total) || 6, done = num(sp.done); return { total: total, done: total ? Math.min(done, total) : done, answers: (Array.isArray(sp.answers) ? sp.answers : []).filter(function (x) { return x && str(x.q, 120); }).slice(0, 12) }; }
+
+  // ---- Drawing ----
+  function draw() {
+    var all = dels(), ph = STAGES.map(function (s) { return stageState(s.n, all); }), stDone = ph.filter(stageDone).length;
+    var name = str(state && state.name, 120), has = !!name || all.some(function (d) { return st(d) !== "not_started"; });
+    $("name").textContent = name || "No initiative yet";
+    $("where").textContent = str(state && state.where, 240) || (has ? "" : "Every stage and deliverable below is not started. The board fills in as ChatGPT works in your chat.");
+    $("whereEye").textContent = has ? "Initiative" + (state && num(state.stage) ? " · Stage " + two(num(state.stage)) : "") : "Initiative · not started";
+    $("stDone").textContent = String(stDone);
+    var ot = $("openTab"), own = boardLink(); if (own) { ot.href = own; ot.hidden = false; } else ot.hidden = true;
+
+    var pth = path(), ps = $("pathSet"); ps.textContent = "";
+    if (pth.length) { ps.appendChild(el("span", "eyebrow", "Your path")); pth.forEach(function (n, i) { if (i) ps.appendChild(el("span", "arrow", "→")); ps.appendChild(el("span", "chip mono", two(n))); }); }
+    var tr = $("track"); tr.textContent = "";
+    STAGES.forEach(function (s, i) {
+      var li = el("li", [SPH[ph[i]][2], pth.indexOf(s.n) >= 0 ? "path" : ""].join(" ").trim()), b = el("button");
+      b.type = "button"; b.id = "trk-" + s.n; b.appendChild(document.createTextNode(two(s.n))); b.appendChild(el("span", null, s.name));
+      b.setAttribute("aria-label", "Stage " + two(s.n) + ", " + s.name + ": " + SPH[ph[i]][0].toLowerCase() + ". Open it.");
+      b.addEventListener("click", function () { picked = s.n; show("stages"); drawStages(ph, all); var p = $("pick-" + s.n); if (p) { p.focus(); p.scrollIntoView({ block: "nearest", behavior: "smooth" }); } });
+      li.appendChild(b); tr.appendChild(li);
+    });
+
+
+    var doneN = all.filter(function (d) { return STATUS[st(d)][2] === "done"; }).length, nowN = all.filter(function (d) { return STATUS[st(d)][2] === "now"; }).length, openN = items.filter(function (x) { return x.status === "open"; }).length;
+    var kb = $("kpis"); kb.textContent = "";
+    [[doneN + " of " + TOTAL, "deliverables approved", "ok"], [nowN, "in progress", "now"], [openN, openN === 1 ? "open item, with an owner" : "open items, each with an owner", "miss"], [stDone + " of " + STAGES.length, "stages complete", "ok"]].forEach(function (k) { var li = el("li", "card " + k[2]); li.appendChild(el("b", null, String(k[0]))); li.appendChild(el("span", null, k[1])); kb.appendChild(li); });
+
+    var ins = (state && Array.isArray(state.insights) ? state.insights : []).filter(function (x) { return x && str(x.text, 400); }).slice(0, 6), ib = $("insights");
+    ib.textContent = ""; $("insH").hidden = ib.hidden = !ins.length;
+    ins.forEach(function (x) { var li = el("li", "card"); li.appendChild(x.kind === "risk" ? badge("risk", "Risk") : x.kind === "gap" ? badge("miss", "Gap") : badge("ok", "Going well")); li.appendChild(el("span", null, str(x.text, 400))); ib.appendChild(li); });
+
+    drawAsk(all); drawNow(all); drawTasks(all, ph); drawStages(ph, all); drawDels(all); drawItems(); drawPublished(all); drawRoles(); drawStreams(); drawTodos();
+    tabCount("tab-dels", TOTAL); tabCount("tab-items", openN); tabCount("tab-roles", ROLES.length); $("agentN").textContent = String(ROLES.length);
+  }
+  function tabCount(id, n) { var b = $(id), s = b.querySelector("span"); if (!s) { s = el("span"); b.appendChild(s); } s.textContent = String(n); }
+
+  // The deliverable in hand: ChatGPT names it in state.current; without that, the first one under way.
+  function current(all) {
+    var id = str(state && state.current, 80), hit = id ? all.filter(function (d) { return d.id === id; })[0] : null, i, f, order = ["in_progress", "in_review", "deferred"];
+    if (hit && st(hit) !== "not_started" && st(hit) !== "skipped") return hit;
+    for (i = 0; i < order.length; i++) { f = all.filter(function (d) { return st(d) === order[i]; })[0]; if (f) return f; }
+    return null;
+  }
+  // ---- Tasks and the question in hand ----
+  // The chat is where the PMM is asked and answers. The board only mirrors it: the task in hand, its open question and its options.
+  // Task 0 is Start. Then one task per deliverable on the path, numbered in path order. A stage that appears twice on a path keeps its deliverables at its last visit.
+  var STEPS5 = ["Your answers", "Draft", "Your review", "Governance Check", "Approved"];
+  var CATBY = {}; CATDEL.forEach(function (c) { CATBY[c.id] = c; });
+  function scenarioPath() { var k = str(state && state.scenario, 10).toUpperCase(), sc = SCEN.filter(function (x) { return x.key === k; })[0]; return sc && Array.isArray(sc.path) ? sc.path : []; }
+  function taskIds() {
+    var given = state && Array.isArray(state.tasks) ? state.tasks.map(function (x) { return str(x, 80); }).filter(function (x, i, a) { return CATBY[x] && a.indexOf(x) === i; }) : [];
+    if (given.length) return { ids: given, accepted: true };
+    var p = path(), accepted = p.length > 0; if (!p.length) p = scenarioPath();
+    var out = [];
+    p.forEach(function (n, i) { if (p.indexOf(n, i + 1) >= 0) return; CATDEL.forEach(function (c) { if (c.stage === n && out.indexOf(c.id) < 0) out.push(c.id); }); });
+    return { ids: out, accepted: accepted };
+  }
+  function roleName(x) { return ROLE[x] ? ROLE[x].name : str(x, 60); }
+  function startDone() { var sp = startInfo(); return !!(sp && sp.done >= sp.total) || !!(state && Array.isArray(state.tasks) && state.tasks.length) || path().length > 0; }
+  function taskStep(d, openQ) {
+    if (openQ) return 1;
+    var s = st(d); if (s === "approved" || s === "published") return 5; if (s === "in_progress" || s === "in_review") return subStep(d); return 0;
+  }
+  function taskBadge(d) { var s = st(d); return small(badge(STATUS[s][1], STATUS[s][0])); }
+  function qsFor(task) { return questions.filter(function (q) { return q.task === task; }).sort(function (a, b) { return (a.n - b.n) || byOrder(a, b); }); }
+  function openQuestion() {
+    var open = questions.filter(function (q) { return q.status === "open" && q.text; });
+    return open.sort(function (a, b) { return (b.order - a.order) || (b.asked < a.asked ? -1 : 1); })[0] || null;
+  }
+  function drawAsk(all) {
+    var T = taskIds(), byId = {}; all.forEach(function (d) { byId[d.id] = d; });
+    var tasks = T.ids.map(function (id, i) { return { n: i + 1, d: byId[id] }; });
+    var q = openQuestion(), sp = startInfo(), sdone = startDone(), cur = null, curN = 0;
+    var curId = str(state && state.current, 80);
+    if (q) { curN = q.task; } else if (!sdone) { curN = 0; } else {
+      cur = tasks.filter(function (t) { return t.d.id === curId; })[0] || tasks.filter(function (t) { var g = STATUS[st(t.d)][2]; return g === "now"; })[0] || tasks.filter(function (t) { return st(t.d) === "not_started"; })[0] || null;
+      curN = cur ? cur.n : -1;
+    }
+    if (q && q.task > 0) cur = tasks.filter(function (t) { return t.n === q.task; })[0] || (CATBY[q.deliverable] ? { n: q.task, d: byId[q.deliverable] } : null);
+
+    // Header: the task first, then the question.
+    var idk = true, head = "", place = "", text = "", opts = [], reply = "", total = 0, nq = 0, step = 0, held = false, nextLine = "", hint = true;
+    if (q) {
+      var dd = q.task > 0 && cur ? cur.d : null;
+      head = q.task > 0 ? "Task " + q.task + " · " + (dd ? dd.title : (CATBY[q.deliverable] ? CATBY[q.deliverable].title : "")) + (q.agent || (dd && dd.agent) ? " · " + (q.agent ? roleName(q.agent) : dd.agent) : "") : "Task 0 · Start" + (q.agent ? " · " + roleName(q.agent) : "");
+      nq = q.n; total = q.total; text = q.text; opts = q.options; step = 1; idk = q.idk;
+      if (!opts.length) reply = "Reply in your own words.";
+    } else if (!sdone) {
+      var k = sp ? Math.min(sp.done, START.length - 1) : 0, S0 = START[k] || {};
+      head = "Task 0 · Start · PMM Orchestrator"; nq = k + 1; total = START.length; text = str(S0.ask, 300);
+      opts = (Array.isArray(S0.options) ? S0.options : []).map(function (o) { return { label: str(o.label, 160), recommended: o.recommended === true }; }); reply = opts.length ? "" : str(S0.reply, 300); idk = S0.idk !== false;
+      step = 1;
+    } else if (cur && cur.d) {
+      var d = cur.d, s = st(d); step = taskStep(d, false); held = s === "deferred";
+      head = "Task " + cur.n + " · " + d.title + (d.agent ? " · " + d.agent : ""); hint = false;
+      text = d.doing || (s === "not_started" ? "Next up: " + d.title + ". " + (d.agent || "Its agent") + " asks its questions in your chat." :
+        step === 1 ? d.agent + " is asking its questions in your chat." : step === 2 ? "ChatGPT is drafting the " + d.title + "." : step === 3 ? "The " + d.title + " is ready for your review in the chat." :
+        step === 4 ? "The Governance Check is reviewing the " + d.title + "." : held ? "The " + d.title + " is waiting on missing information." : "The " + d.title + " is " + STATUS[s][0].toLowerCase() + ".");
+      if (s === "not_started") { hint = true; }
+    } else {
+      head = tasks.length ? "All tasks" : "Task 0 · Start"; hint = false;
+      text = tasks.length ? "Every task on your path is done." : "Start is done. ChatGPT lists your tasks here after the playback.";
+    }
+    $("qTask").textContent = head;
+    $("qPlace").textContent = total ? "Question " + nq + " of " + total : "";
+    var dots = $("qDots"); dots.textContent = ""; for (var i = 1; i <= total && total <= 12; i++) dots.appendChild(el("li", i < nq ? "done" : i === nq ? "now" : ""));
+    $("qText").textContent = text;
+    var ol = $("qOpts"); ol.textContent = "";
+    if (total) {
+      var hasIdk = opts.some(function (o) { return /don.?t know/i.test(o.label); });
+      opts.concat(opts.length && idk && !hasIdk ? [{ label: "I don't know yet", idk: true }] : []).forEach(function (o) {
+        var li = el("li", o.recommended ? "rec" : o.idk ? "idk" : ""); li.appendChild(el("span", null, o.label));
+        if (o.recommended) li.appendChild(small(badge("live", "Recommended"))); else if (o.idk) li.appendChild(el("span", "eyebrow", "Becomes an open item"));
+        ol.appendChild(li);
+      });
+    }
+    ol.hidden = !ol.childNodes.length;
+    $("qReply").hidden = !reply; $("qReply").textContent = reply;
+    $("qHint").hidden = !hint || !total && !(cur && st(cur.d) === "not_started");
+    $("qHintTxt").textContent = total ? (opts.length ? "Answer in your ChatGPT chat. Reply there with the number of a choice." : "Answer in your ChatGPT chat, in your own words.") : "Say “next” in your ChatGPT chat to start it.";
+    var sg = $("qSteps"); sg.textContent = "";
+    STEPS5.forEach(function (name, i) {
+      var n = i + 1, kk = step === 5 ? "done" : n < step ? "done" : n === step ? (held ? "held" : "now") : "", li = el("li", kk), sign = el("i", null, kk === "done" ? "✓" : kk === "now" ? "●" : kk === "held" ? "‖" : "○");
+      sign.setAttribute("aria-hidden", "true"); li.appendChild(sign); li.appendChild(document.createTextNode(name));
+      li.setAttribute("aria-label", name + (kk === "done" ? ", done" : kk === "now" ? ", now" : kk === "held" ? ", stopped here" : ", not started")); sg.appendChild(li);
+    });
+    $("qCard").querySelector(".q-steps .eyebrow").textContent = curN > 0 || (q && q.task > 0) ? "This task's steps" : "Every task runs these steps";
+    var nx = str(state && state.next, 400), after = curN >= 0 ? tasks.filter(function (t) { return t.n === curN + 1; })[0] : null, nl = $("qNext"); nl.textContent = "";
+    if (nx) { nl.appendChild(el("b", null, "Next: ")); nl.appendChild(document.createTextNode(nx)); }
+    else if (after) { nl.appendChild(el("b", null, "Then: ")); nl.appendChild(document.createTextNode("Task " + after.n + " · " + after.d.title + (after.d.agent ? " · " + after.d.agent : ""))); }
+    nl.hidden = !nl.childNodes.length;
+    drawRail(tasks, T.accepted, curN, sp, sdone);
+  }
+  var railAll = false, railOpen = {};
+  function drawRail(tasks, accepted, curN, sp, sdone) {
+    var ul = $("taskList"); ul.textContent = "";
+    var doneN = tasks.filter(function (t) { return STATUS[st(t.d)][2] === "done"; }).length;
+    $("railMeta").textContent = tasks.length ? doneN + " OF " + tasks.length + " APPROVED" : "";
+    function row(n, title, sub, b, qs, extra) {
+      var li = el("li", n === curN ? "cur" : ""), d = el("details"), sm = el("summary");
+      d.open = railOpen[n] != null ? railOpen[n] : false; sm.id = "task-" + n; sm.addEventListener("click", function () { railOpen[n] = !d.open; });
+      sm.appendChild(el("span", "tn", "T" + (n < 10 ? "0" : "") + n)); var tt = el("span", "tt", title); if (sub) tt.appendChild(el("small", null, sub)); sm.appendChild(tt); sm.appendChild(b); d.appendChild(sm);
+      var qa = el("ul", "tqa");
+      (extra || []).forEach(function (x) { var l = el("li"); l.appendChild(el("span", "qq", x.q)); l.appendChild(el("span", "qa", x.a)); qa.appendChild(l); });
+      qs.forEach(function (q) { var l = el("li"); l.appendChild(el("span", "qq", "Q" + q.n + (q.total ? " of " + q.total : "") + " · " + q.text)); l.appendChild(el("span", "qa", q.status === "answered" ? (q.answer || "Answered") : "Open · answer in your ChatGPT chat")); qa.appendChild(l); });
+      if (!qa.childNodes.length) { var l0 = el("li"); l0.appendChild(el("span", "qq", n === 0 ? "No answers yet. The first question is above." : "No questions asked yet. Its agent asks them in your chat.")); qa.appendChild(l0); }
+      d.appendChild(qa); li.appendChild(d); return li;
+    }
+    var sAns = sp ? sp.answers.map(function (x) { return { q: str(x.q, 120), a: str(x.a, 300) }; }) : [];
+    var sb = sdone ? small(badge("ok", "Done")) : sp && (sp.done || sAns.length) || questions.some(function (q) { return q.task === 0; }) ? small(badge("live", "In progress")) : small(badge("idle", "Not started"));
+    var lis = [row(0, "Start", "PMM Orchestrator · " + (sp ? Math.min(sp.done, sp.total) : 0) + " of " + (sp ? sp.total : START.length) + " questions", sb, qsFor(0), sAns)];
+    tasks.forEach(function (t) { lis.push(row(t.n, t.d.title, (t.d.agent || "") + " · Stage " + two(t.d.stage), taskBadge(t.d), qsFor(t.n), [])); });
+    var lo = Math.max(1, curN - 2), hi = Math.max(5, curN + 3), shown = 0;
+    lis.forEach(function (li, i) { if (railAll || i === 0 || (i >= lo && i <= hi)) { ul.appendChild(li); shown++; } });
+    var more = $("railMore"); more.hidden = lis.length <= shown && !railAll; more.textContent = railAll ? "Show fewer tasks" : "Show all " + lis.length + " tasks";
+    more.onclick = function () { railAll = !railAll; drawAsk(dels()); };
+    var nt = $("railNote"); nt.hidden = false;
+    nt.textContent = !tasks.length ? "Your tasks appear here after the playback: one task for each deliverable on your path, numbered in order. Reply “task <n>” in the chat to see one." : !accepted ? "Recommended for your scenario. The list is set when you accept the playback." : "Reply “task <n>” in your ChatGPT chat to see one task. Tap a task here to see its questions and answers.";
+  }
+
+  function tasksNow(all) { var T = taskIds(), byId = {}; all.forEach(function (d) { byId[d.id] = d; }); return { list: T.ids.map(function (id, i) { return { n: i + 1, d: byId[id] }; }), accepted: T.accepted }; }
+  function taskOf(id, all) { var t = tasksNow(all).list.filter(function (x) { return x.d.id === id; })[0]; return t ? t.n : 0; }
+  // Working on now: the task in hand, what it is and what it is for, and where it is in its five steps.
+  function drawNow(all) {
+    var card = $("nowCard"), d = current(all), bx = $("nowBadges"), ch = $("nowChips"), dl = $("nowDl"), sg = $("nowStages"), op = $("nowOpen"), sp = startInfo(), q = openQuestion();
+    var tone = "idle", label = "Working on now", title = "", stage = 0, held = false, step = "", doing = "", left = "";
+    [bx, ch, dl, sg, op].forEach(function (n) { n.textContent = ""; });
+    function row(k, v) { if (!v) return; dl.appendChild(el("dt", null, k)); dl.appendChild(el("dd", null, v)); }
+    if (q && q.task > 0 && CATBY[q.deliverable]) d = all.filter(function (x) { return x.id === q.deliverable; })[0] || d;
+    if (d && startDone()) {
+      var s = st(d), S = STAGES[d.stage - 1], tn = taskOf(d.id, all);
+      title = d.title; doing = d.doing; left = d.left;
+      if (s === "in_progress" || s === "in_review") {
+        tone = "live"; stage = q && q.deliverable === d.id ? 1 : subStep(d); bx.appendChild(badge(STATUS[s][1], STATUS[s][0])); if (stage === 1) bx.appendChild(badge("you", "Questions for you")); if (stage === 4) bx.appendChild(badge("gate", "Governance Check"));
+        step = "Step " + stage + " of 5 · " + STEPS5[stage - 1];
+        if (!doing) doing = ["ChatGPT is waiting for your answers in the chat.", "ChatGPT is drafting the " + d.title + ". You do not need to do anything.", "Read it, then approve it or ask for a change, in the chat.", "The Governance Check is reviewing its claims and approval gates."][stage - 1];
+        if (!left) left = ["Then: the draft, your review and the Governance Check.", "Then: your review and the Governance Check.", "Then: the Governance Check, then your approval.", "Then: your approval. That is the last step."][stage - 1];
+      } else if (s === "deferred") {
+        tone = "pause"; label = "Deferred"; held = true; stage = d.step >= 1 && d.step <= 4 ? d.step : 0; bx.appendChild(badge(STATUS[s][1], STATUS[s][0]));
+        step = stage ? "Deferred at step " + stage + " of 5 · " + STEPS5[stage - 1] : "Deferred";
+        if (!doing) doing = d.note || "Something it needs is missing. It is an open item with an owner, and ChatGPT offers it again at the stage named to revisit it.";
+      } else { tone = "ok"; label = "Just finished"; stage = 6; bx.appendChild(badge(STATUS[s][1], STATUS[s][0])); step = "All 5 steps are done"; if (!doing) doing = s === "published" ? "You approved it, and it is published." : "You approved it. Say “publish” when you want it published."; }
+      if (tn) ch.appendChild(el("span", "chip mono", "Task " + tn));
+      if (d.kind && KINDS[d.kind]) ch.appendChild(el("span", "chip", KINDS[d.kind]));
+      if (d.agent) ch.appendChild(el("span", "chip", "Made by the " + d.agent));
+      ch.appendChild(el("span", "chip mono", "Stage " + two(d.stage) + " · " + (S ? S.name : "")));
+      d.contributors.forEach(function (c) { if (ROLE[c]) ch.appendChild(el("span", "chip", "+ " + ROLE[c].name)); });
+      var tb = tbdOf(d); if (tb) ch.appendChild(tbdBadge(tb));
+      row("What it is", d.what); row("What it is for", d.purpose); row("Decided", d.note && !held ? d.note : "");
+      var a = openLink(d.url, d.title); if (a) op.appendChild(a);
+    } else if (!startDone()) {
+      var got = sp ? sp.done : 0, total = sp ? sp.total : START.length, begun = got > 0 || !!(state && state.scenario) || questions.some(function (x) { return x.task === 0; });
+      title = "Start questions"; stage = 1; tone = begun ? "live" : "idle";
+      bx.appendChild(begun ? badge("live", "In progress") : badge("idle", "Not started")); bx.appendChild(badge("you", "Questions for you"));
+      ch.appendChild(el("span", "chip mono", "Task 0")); ch.appendChild(el("span", "chip", "Made by the " + roleName("pmm-orchestrator")));
+      row("What it is", total + " short questions: your starting point, what it is, what you already have, who approves, where finished work goes, and the playback.");
+      row("What it is for", "ChatGPT uses your answers to set your stage path and number your tasks. Nothing is written before you accept the playback.");
+      step = "Question " + Math.min(got + 1, total) + " of " + total;
+      doing = "ChatGPT is waiting for your answer in the chat."; left = plural(total - got, "question left", "questions left") + ", then you accept the playback.";
+    } else {
+      var tl = tasksNow(all).list, nextUp = tl.filter(function (t) { return st(t.d) === "not_started"; })[0], allDone = tl.length && tl.every(function (t) { var g = STATUS[st(t.d)][2]; return g === "done" || st(t.d) === "skipped"; });
+      label = allDone ? "All finished" : "Nothing in progress"; tone = allDone ? "ok" : "idle";
+      title = allDone ? "Every task on your path is done" : nextUp ? "Next up: " + nextUp.d.title : "Start is done";
+      bx.appendChild(allDone ? badge("ok", "Done") : badge("idle", "Nothing in progress"));
+      if (nextUp) { ch.appendChild(el("span", "chip mono", "Task " + nextUp.n)); if (nextUp.d.agent) ch.appendChild(el("span", "chip", "Made by the " + nextUp.d.agent)); row("What it is", nextUp.d.what); row("What it is for", nextUp.d.purpose); doing = "Say “next” in the chat to start it."; }
+      else doing = "ChatGPT lists your tasks after the playback.";
+    }
+    card.setAttribute("data-s", tone); $("nowLbl").textContent = label; $("nowTitle").textContent = title;
+    $("nowStep").textContent = step; $("nowDo").textContent = doing; $("nowLeft").textContent = left;
+    sg.hidden = !stage;
+    STEPS5.forEach(function (name, i) {
+      var n = i + 1, k = stage === 6 || n < stage ? "done" : n === stage ? (held ? "held" : "now") : "", li = el("li", k), sign = el("i", null, k === "done" ? "✓" : k === "now" ? "●" : k === "held" ? "‖" : "○");
+      sign.setAttribute("aria-hidden", "true"); li.appendChild(sign); li.appendChild(document.createTextNode(name));
+      li.setAttribute("aria-label", name + (k === "done" ? ", done" : k === "now" ? ", in progress now" : k === "held" ? ", stopped here" : ", not started")); sg.appendChild(li);
+    });
+  }
+  // Tasks view, as in Product OS: Start, then one row per stage with its count, each opening into its deliverable tasks.
+  function drawTasks(all, ph) {
+    var box = $("taskRows"); box.textContent = "";
+    var T = tasksNow(all), num2 = {}; T.list.forEach(function (t) { num2[t.d.id] = t.n; });
+    var sp = startInfo(), q = openQuestion(), cd = current(all), curId = q && q.task > 0 ? q.deliverable : cd && startDone() ? cd.id : "";
+    var sd = startDone(), total = sp ? sp.total : START.length, got = sd ? total : sp ? Math.min(sp.done, total) : 0;
+    var d0 = el("details", sd ? "" : "cur"), s0 = el("summary");
+    d0.open = opened.start != null ? opened.start : !sd; s0.addEventListener("click", function () { opened.start = !d0.open; });
+    s0.appendChild(el("span", "n", "S")); var t0 = el("span", "t", "Start"); t0.appendChild(el("small", null, "TASK 0")); s0.appendChild(t0);
+    s0.appendChild(el("span", "m", got + " of " + total + " questions answered"));
+    s0.appendChild(sd ? badge("ok", "Done") : got || (state && state.scenario) ? badge("live", "In progress") : badge("idle", "Not started"));
+    d0.appendChild(s0);
+    var u0 = el("ul", "prow");
+    (sp ? sp.answers : []).forEach(function (x) { var li = el("li"), g = el("span", "set"); g.appendChild(small(badge("ok", "Answered"))); li.appendChild(el("span", "k", str(x.q, 120))); li.appendChild(g); li.appendChild(el("span", "v", str(x.a, 300))); li.appendChild(el("span")); u0.appendChild(li); });
+    if (!sd) {
+      var k = sp ? Math.min(sp.done, START.length - 1) : 0, oq = q && q.task === 0 ? q : null;
+      var lw = el("li", "cur"), gw = el("span", "set"); gw.appendChild(small(badge("you", "Waiting for you")));
+      lw.appendChild(el("span", "k", "Question " + (oq ? oq.n : k + 1) + " of " + (oq && oq.total ? oq.total : total))); lw.appendChild(gw);
+      lw.appendChild(el("span", "v", (oq ? oq.text : str(START[k] && START[k].ask, 200)) + " Answer it in the ChatGPT chat.")); lw.appendChild(el("span")); u0.appendChild(lw);
+      START.forEach(function (x, i) { if (i <= k) return; var li = el("li"), g = el("span", "set"); g.appendChild(small(badge("idle", "Not asked yet"))); li.appendChild(el("span", "k", "Question " + (i + 1) + " · " + str(x.label, 40))); li.appendChild(g); li.appendChild(el("span", "v", str(x.ask, 200))); li.appendChild(el("span")); u0.appendChild(li); });
+    }
+    d0.appendChild(u0); box.appendChild(d0);
+    var onPath = T.list.length ? T.list.map(function (t) { return t.d.stage; }) : [];
+    STAGES.forEach(function (S, i) {
+      var mine = all.filter(function (d) { return d.stage === S.n; }), p = ph[i], dn = mine.filter(function (x) { return STATUS[st(x)][2] === "done"; }).length;
+      var hasCur = mine.some(function (x) { return x.id === curId; }), det = el("details", hasCur ? "cur" : ""), sm = el("summary");
+      det.open = opened[S.n] != null ? opened[S.n] : hasCur || p === "in_progress"; sm.addEventListener("click", function () { opened[S.n] = !det.open; });
+      var nums = mine.map(function (x) { return num2[x.id]; }).filter(Boolean), tt = el("span", "t", S.name);
+      if (nums.length) tt.appendChild(el("small", null, nums.length > 1 ? "T" + two(Math.min.apply(null, nums)) + "–T" + two(Math.max.apply(null, nums)) : "T" + two(nums[0])));
+      else if (onPath.length) tt.appendChild(el("small", null, "NOT ON YOUR PATH"));
+      sm.appendChild(el("span", "n", two(S.n))); sm.appendChild(tt);
+      sm.appendChild(el("span", "m", dn + " of " + plural(mine.length, "deliverable", "deliverables")));
+      sm.appendChild(stageBadge(p)); det.appendChild(sm);
+      var ul = el("ul", "prow");
+      mine.forEach(function (x) {
+        var s = st(x), li = el("li", x.id === curId ? "cur" : ""), g = el("span", "set"), kk = el("span", "k");
+        if (num2[x.id]) kk.appendChild(el("i", null, "T" + two(num2[x.id]))); kk.appendChild(document.createTextNode(x.title)); li.appendChild(kk);
+        g.appendChild(small(badge(STATUS[s][1], STATUS[s][0]))); if (x.id === curId && q && q.task > 0) g.appendChild(small(badge("you", "Questions for you"))); var tb = tbdOf(x); if (tb) g.appendChild(small(tbdBadge(tb))); if (x.agent) g.appendChild(el("span", "chip", x.agent));
+        li.appendChild(g); li.appendChild(el("span", "v", x.note || x.doing || ""));
+        var a = openLink(x.url, x.title); li.appendChild(a || el("span"));
+        ul.appendChild(li);
+      });
+      det.appendChild(ul); box.appendChild(det);
+    });
+    var doneN = T.list.filter(function (t) { return STATUS[st(t.d)][2] === "done"; }).length;
+    $("taskMeta").textContent = T.list.length ? doneN + " OF " + T.list.length + " TASKS APPROVED" : "TASK 0 · START";
+    $("taskNote").textContent = !T.list.length ? "Task 0 is Start. After the playback, every deliverable on your path becomes a numbered task, in path order. Open a stage to see its deliverables. Reply “task <n>” in the chat to see one." : !T.accepted ? "The task numbers are the recommended ones for your scenario. They are set when you accept the playback." : "Every task runs Your answers → Draft → Your review → Governance Check → Approved. Reply “task <n>” in the chat to see one.";
+  }
+
+  // Stages view: Start, a picker of the 10 stages, and the selected stage's card (objective, agents, deliverables, output, informs).
+  function defaultPick(ph) {
+    var cur = state ? num(state.stage) : 0; if (cur >= 1 && cur <= 10) return cur;
+    var i = ph.indexOf("in_progress"); if (i >= 0) return i + 1;
+    var sp = startInfo(); return sp && sp.total && sp.done >= sp.total ? 1 : 0;
+  }
+  function drawStages(ph, all) {
+    if (picked == null) picked = defaultPick(ph);
+    var grid = $("pickGrid"), keep = document.activeElement && document.activeElement.id; grid.textContent = "";
+    var sb = $("pick-0"), sp = startInfo(), chosen = str(state && state.scenario, 10), sdone = !!(sp && sp.total && sp.done >= sp.total);
+    sb.textContent = ""; sb.setAttribute("aria-selected", String(picked === 0)); sb.setAttribute("aria-controls", "stagePanel");
+    var sl = el("span", "set"); sl.appendChild(el("span", "eyebrow e", "Start")); sl.appendChild(el("span", null, "Choose how to begin")); sb.appendChild(sl);
+    var sr = el("span", "set"); if (chosen) sr.appendChild(el("span", "chip mono", chosen === "own" ? "Something else" : "Scenario " + chosen)); sr.appendChild(sdone ? small(badge("ok", "Complete")) : sp && (sp.done || chosen) ? small(badge("live", "In progress")) : small(badge("idle", "Not started"))); sb.appendChild(sr);
+    sb.onclick = function () { picked = 0; drawStages(ph, all); };
+    var doneStages = 0;
+    STAGES.forEach(function (s, i) {
+      var mine = all.filter(function (d) { return d.stage === s.n; }), dn = mine.filter(function (d) { return STATUS[st(d)][2] === "done"; }).length, p = ph[i];
+      if (stageDone(p)) doneStages++;
+      var b = el("button", ("stagebtn " + SPH[p][2]).trim()); b.type = "button"; b.id = "pick-" + s.n; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", String(picked === s.n)); b.setAttribute("aria-controls", "stagePanel");
+      var no = el("span", "no"); no.appendChild(document.createTextNode("STAGE " + two(s.n))); var sg = el("i", "sg", ({ complete: "✓ Complete", complete_with_open_items: "✓ Open items", in_progress: "● In progress", skipped: "– Skipped" })[p] || "○"); sg.setAttribute("aria-hidden", "true"); no.appendChild(sg); b.appendChild(no);
+      b.appendChild(el("span", "nm", s.name));
+      b.appendChild(el("span", "ct", dn + "/" + mine.length + " approved"));
+      b.setAttribute("aria-label", "Stage " + two(s.n) + ", " + s.name + ", " + SPH[p][0].toLowerCase() + ", " + dn + " of " + mine.length + " deliverables approved");
+      b.addEventListener("click", function () { picked = s.n; drawStages(ph, all); });
+      grid.appendChild(b);
+    });
+    $("pline").style.width = (doneStages * 10) + "%";
+    var panel = $("stagePanel"); panel.textContent = ""; panel.setAttribute("aria-labelledby", "pick-" + picked);
+    if (picked === 0) drawStart(panel, sp, chosen); else drawStage(panel, STAGES[picked - 1], ph[picked - 1], all);
+    if (keep && $(keep) && $(keep) !== document.activeElement && /^pick-/.test(keep)) $(keep).focus();
+  }
+  function stageChip(n, label) { var b = el("button", "chip mono", two(n) + (label ? " · " + label : "")); b.type = "button"; b.addEventListener("click", function () { picked = n; drawStages(STAGES.map(function (s) { return stageState(s.n, dels()); }), dels()); }); return b; }
+  function drawStage(panel, s, p, all) {
+    var wrap = el("div", "panel reveal"), act = activeRoles(), cur = state && num(state.stage) === s.n, mine = all.filter(function (d) { return d.stage === s.n; });
+    var dn = mine.filter(function (d) { return STATUS[st(d)][2] === "done"; }).length;
+    var c1 = el("div", "card");
+    c1.appendChild(el("p", "eyebrow e", "Stage " + two(s.n) + " · " + (cur ? "Current" : "Selected")));
+    c1.appendChild(el("h3", null, s.name));
+    c1.appendChild(el("p", "obj", s.objective));
+    var bs = el("div", "set"); bs.appendChild(stageBadge(p)); bs.appendChild(el("span", "chip mono", dn + " of " + mine.length + " approved")); if (path().indexOf(s.n) >= 0) bs.appendChild(badge("gate", "On your path")); c1.appendChild(bs);
+    if (s.parallel) c1.appendChild(el("p", "para", s.parallel));
+    var ob = el("div", "outbox"); ob.appendChild(el("p", "eyebrow", "Output")); var q = el("p"); q.appendChild(el("q", null, s.output)); ob.appendChild(q);
+    var inf = el("div", "inf"); inf.appendChild(el("span", null, "Informs →")); s.informs.forEach(function (n) { inf.appendChild(stageChip(n, s.informsNote ? s.informsNote : STAGES[n - 1].name)); }); ob.appendChild(inf);
+    c1.appendChild(ob); wrap.appendChild(c1);
+
+    var c2 = el("div", "card"), ul2 = el("ul", "plist");
+    c2.appendChild(el("p", "eyebrow v", "Agents"));
+    s.roles.forEach(function (slug) {
+      var r = ROLE[slug]; if (!r) return; var on = act.indexOf(slug) >= 0, li = el("li", on ? "on" : ""), g = el("span", "gl"); g.setAttribute("aria-hidden", "true");
+      li.appendChild(g); li.appendChild(el("span", "k", r.name)); var x = el("span", "x"); if (on) x.appendChild(small(badge("live", "Working"))); li.appendChild(x);
+      li.appendChild(el("span", "sub", r.stage !== s.n ? "From Stage " + two(r.stage) + ", also works here." : ""));
+      ul2.appendChild(li);
+    });
+    var gv = ROLE["governance-check"]; if (gv) { var lg = el("li", act.indexOf("governance-check") >= 0 ? "on" : ""), gg = el("span", "gl e"); gg.setAttribute("aria-hidden", "true"); lg.appendChild(gg); lg.appendChild(el("span", "k", gv.name)); lg.appendChild(el("span", "x")); lg.appendChild(el("span", "sub", "Before anything from this stage is published.")); ul2.appendChild(lg); }
+    c2.appendChild(ul2); wrap.appendChild(c2);
+
+    var c3 = el("div", "card"), ul3 = el("ul", "plist");
+    c3.appendChild(el("p", "eyebrow e", "Deliverables"));
+    mine.forEach(function (d) {
+      var s2 = st(d), li = el("li"), g = el("span", "gl e"); g.setAttribute("aria-hidden", "true"); li.appendChild(g);
+      li.appendChild(el("span", "k", d.title));
+      var x = el("span", "x"); x.appendChild(small(badge(STATUS[s2][1], STATUS[s2][0]))); var oi = openItemsFor(d.id); if (oi) x.appendChild(small(badge("miss", String(oi) + " open"))); li.appendChild(x);
+      var sub = el("span", "sub"), a = openLink(d.url, d.title); if (a) sub.appendChild(a);
+      if (ROLE[d.owner]) { if (sub.childNodes.length) sub.appendChild(document.createTextNode(" · ")); sub.appendChild(document.createTextNode("Owner: " + ROLE[d.owner].name + (d.contributors.length ? " · with " + d.contributors.map(function (c) { return ROLE[c] ? ROLE[c].name : c; }).join(", ") : ""))); }
+      d.published.filter(function (pp) { return pp && /^https:\/\//.test(str(pp.url, 500)); }).forEach(function (pp) { sub.appendChild(document.createTextNode(" ")); sub.appendChild(small(badge("pub", str(pp.where, 40) || "Published", pp.url))); });
+      if (d.note) { if (sub.childNodes.length) sub.appendChild(document.createTextNode(" · ")); sub.appendChild(document.createTextNode(d.note)); }
+      li.appendChild(sub); ul3.appendChild(li);
+    });
+    c3.appendChild(ul3); wrap.appendChild(c3);
+    panel.appendChild(wrap);
+  }
+  function drawStart(panel, sp, chosen) {
+    var box = el("div", "stack reveal"), head = el("div", "card"); head.style.padding = "22px 24px";
+    var hs = el("div", "stack"); hs.style.gap = "8px";
+    hs.appendChild(el("p", "eyebrow e", "Start · Choose how to begin"));
+    var h = el("h3", null, "Where are you starting from?"); h.style.margin = "0"; h.style.font = "600 1.75rem/1.15 var(--sans)"; h.style.letterSpacing = "-.025em"; hs.appendChild(h);
+    hs.appendChild(el("p", "obj", "The PMM Orchestrator asks this first, in your ChatGPT chat. Pick a starting point there. Each one comes with a recommended path through the stages, and you can change it."));
+    if (START.length) {
+      hs.appendChild(el("p", "eyebrow", "Start in " + START.length + " short steps, one at a time"));
+      var so = el("ol"), sdn = sp ? sp.done : 0; START.forEach(function (x, i) { var li = el("li"), t = el("span", null, str(x.label, 60)); t.appendChild(el("small", null, " " + str(x.ask, 200))); li.appendChild(t); if (i < sdn) { li.appendChild(document.createTextNode(" ")); li.appendChild(small(badge("ok", "Answered"))); } so.appendChild(li); }); hs.appendChild(so);
+      hs.appendChild(el("p", "hint", "Nothing is written before you accept the playback."));
+    }
+    head.appendChild(hs); box.appendChild(head);
+    var grid = el("div", "scen");
+    SCEN.forEach(function (sc) {
+      var c = el("div", "card sc" + (chosen === sc.key ? " chosen" : "")), top = el("div", "set"); top.style.justifyContent = "space-between";
+      top.appendChild(el("span", "eyebrow e", "Scenario " + sc.key)); if (chosen === sc.key) top.appendChild(small(badge("ok", "Chosen"))); c.appendChild(top);
+      c.appendChild(el("h4", null, sc.title));
+      var ch = el("p", "ch"); ch.appendChild(el("q", null, sc.challenge)); c.appendChild(ch);
+      if (Array.isArray(sc.steps) && sc.steps.length) {
+        c.appendChild(el("p", "eyebrow", "Walkthrough"));
+        var ol = el("ol"); sc.steps.forEach(function (s) { var li = el("li"), t = el("span", null, s.label); t.appendChild(el("small", null, ROLE[s.role] ? ROLE[s.role].name : "")); li.appendChild(t); ol.appendChild(li); }); c.appendChild(ol);
+      }
+      if (Array.isArray(sc.path) && sc.path.length) {
+        c.appendChild(el("p", "eyebrow", "Recommended path · you can change it"));
+        var ps = el("div", "set"); sc.path.forEach(function (n, i) { if (i) ps.appendChild(el("span", "arrow", "→")); ps.appendChild(stageChip(n, sc.path.length > 3 ? "" : STAGES[n - 1].name)); });
+        if (Array.isArray(sc.reads) && sc.reads.length) { ps.appendChild(el("span", "arrow", "reads")); sc.reads.forEach(function (n) { ps.appendChild(stageChip(n, STAGES[n - 1].name)); }); }
+        c.appendChild(ps);
+      }
+      var f = el("p", "foot"), sy = el("span"); sy.appendChild(document.createTextNode("Say ")); sy.appendChild(el("q", "say", sc.say)); f.appendChild(sy); c.appendChild(f);
+      grid.appendChild(c);
+    });
+    var own = el("div", "card sc" + (chosen === "own" ? " chosen" : "")), ot = el("div", "set"); ot.style.justifyContent = "space-between";
+    ot.appendChild(el("span", "eyebrow v", "Something else")); if (chosen === "own") ot.appendChild(small(badge("ok", "Chosen"))); own.appendChild(ot);
+    own.appendChild(el("h4", null, "Bring your own context"));
+    own.appendChild(el("p", "ch", "Describe the initiative in your own words and share what you have. The PMM Orchestrator assesses it, names what is missing, and recommends the stages and agents."));
+    var of = el("p", "foot"), oy = el("span"); oy.appendChild(document.createTextNode("Say ")); oy.appendChild(el("q", "say", "Start PMM OS")); of.appendChild(oy); own.appendChild(of);
+    grid.appendChild(own); box.appendChild(grid);
+    if (sp && (sp.answers.length || sp.done)) {
+      var ac = el("div", "card"); ac.style.padding = "18px 22px";
+      ac.appendChild(el("p", "eyebrow", "Your start answers · " + (sp.total ? sp.done + " of " + sp.total : sp.done) + " answered"));
+      var ul = el("ul", "rows"); sp.answers.forEach(function (x) { var li = el("li"); li.appendChild(el("span", "k", str(x.q, 120))); li.appendChild(small(badge("ok", "Answered"))); li.appendChild(el("span", "v", str(x.a, 300))); ul.appendChild(li); });
+      if (sp.total && sp.done < sp.total) { var lw = el("li"); lw.appendChild(el("span", "k", "Question " + (sp.done + 1) + " of " + sp.total)); lw.appendChild(small(badge("you", "Waiting for you"))); lw.appendChild(el("span", "v", "Answer it in the ChatGPT chat")); ul.appendChild(lw); }
+      ac.appendChild(ul); box.appendChild(ac);
+    }
+    panel.appendChild(box);
+  }
+
+  function drawDels(all) {
+    var fb = $("filters"); fb.textContent = "";
+    [["all", "All"], ["now", "In progress"], ["done", "Done"], ["planned", "Not started"], ["held", "Deferred"]].forEach(function (f) {
+      var b = el("button", null, f[1]); b.type = "button"; b.id = "f-" + f[0]; b.setAttribute("aria-pressed", String(filter === f[0])); b.addEventListener("click", function () { filter = f[0]; drawDels(dels()); }); fb.appendChild(b);
+    });
+    var rows = all.filter(function (d) { var g = STATUS[st(d)][2]; return filter === "all" || (filter === "now" ? g === "now" : filter === "done" ? g === "done" : filter === "held" ? g === "held" : g === ""); }), tb = $("delRows");
+    tb.textContent = ""; $("delsEmpty").hidden = rows.length > 0;
+    $("delMeta").textContent = all.filter(function (d) { return STATUS[st(d)][2] === "done"; }).length + " OF " + TOTAL + " APPROVED";
+    rows.forEach(function (x) {
+      var s = st(x), tr = el("tr");
+      var c1 = el("td"); c1.appendChild(el("b", null, x.title)); if (x.note) c1.appendChild(el("small", null, x.note)); else if (x.agent) c1.appendChild(el("small", null, x.agent)); tr.appendChild(c1);
+      var c3 = el("td", null, KINDS[x.kind] || "–"); c3.setAttribute("data-l", "Made as"); tr.appendChild(c3);
+      var c2 = el("td", "stg-c", two(x.stage) + " · " + STAGES[x.stage - 1].name); c2.setAttribute("data-l", "Stage"); tr.appendChild(c2);
+      var c4 = el("td"), g4 = el("span", "set"); c4.setAttribute("data-l", "Status"); g4.appendChild(badge(STATUS[s][1], STATUS[s][0])); var nb = tbdOf(x); if (nb) g4.appendChild(tbdBadge(nb)); c4.appendChild(g4); tr.appendChild(c4);
+      var c5 = el("td"); c5.setAttribute("data-l", "Open"); var a = openLink(x.url, x.title); if (a) c5.appendChild(a); else c5.appendChild(badge(STATUS[s][2] === "done" ? "miss" : "idle", STATUS[s][2] === "done" ? "Link missing" : "Not made yet")); tr.appendChild(c5);
+      var c6 = el("td"), g6 = el("span", "set"); c6.setAttribute("data-l", "Published"); var pubs = x.published.filter(function (p) { return p && /^https:\/\//.test(str(p.url, 500)); });
+      if (pubs.length) pubs.forEach(function (p) { g6.appendChild(badge("pub", str(p.where, 40) || "Published", p.url)); }); else g6.appendChild(badge("idle", "Not published")); c6.appendChild(g6); tr.appendChild(c6);
+      tb.appendChild(tr);
+    });
+  }
+
+  function drawItems() {
+    var fb = $("itemFilters"); fb.textContent = "";
+    [["open", "Open"], ["all", "All"], ["resolved", "Resolved"], ["accepted", "Risk accepted"]].forEach(function (f) {
+      var b = el("button", null, f[1]); b.type = "button"; b.id = "if-" + f[0]; b.setAttribute("aria-pressed", String(itemFilter === f[0])); b.addEventListener("click", function () { itemFilter = f[0]; drawItems(); }); fb.appendChild(b);
+    });
+    var list = items.filter(function (x) { return itemFilter === "all" || x.status === itemFilter; }), ul = $("items"); ul.textContent = "";
+    var openN = items.filter(function (x) { return x.status === "open"; }).length;
+    $("itemMeta").textContent = items.length ? openN + " OPEN · " + items.length + " IN ALL" : "";
+    list.forEach(function (x) {
+      var li = el("li"), b = el("b", null, x.text), sm = el("small"), parts = [], cat = CATDEL.filter(function (c) { return c.id === x.deliverable; })[0];
+      li.appendChild(b);
+      parts.push(x.owner ? "Owner: " + x.owner : "Owner: TBD");
+      if (x.stage >= 1 && x.stage <= 10) parts.push("Stage " + two(x.stage) + " · " + STAGES[x.stage - 1].name); if (cat) parts.push(cat.title); if (x.note) parts.push(x.note);
+      sm.textContent = parts.join(" · "); li.appendChild(sm);
+      var r = el("span", "set r"); r.appendChild(small(badge(ITEMK[x.kind][1], ITEMK[x.kind][0]))); r.appendChild(small(badge(ITEMS[x.status][1], ITEMS[x.status][0]))); li.appendChild(r);
+      ul.appendChild(li);
+    });
+    if (!list.length) { var e = el("li"); e.appendChild(el("small", null, items.length ? "No open items match this filter." : "No open items yet. When a fact, owner or decision is missing, ChatGPT writes it here as a named TBD with an owner, so nothing is guessed.")); ul.appendChild(e); }
+  }
+
+  function drawPublished(all) {
+    var box = $("pubs"), n = 0; box.textContent = "";
+    var byDest = DEST.map(function (d) { return { d: d, list: [] }; }), other = { d: { name: "Elsewhere" }, list: [] };
+    all.forEach(function (x) { x.published.forEach(function (p) { if (!p || !/^https:\/\//.test(str(p.url, 500))) return; var where = str(p.where, 40), hit = byDest.filter(function (b) { return new RegExp(b.d.match, "i").test(where); })[0]; (hit || other).list.push({ x: x, p: p }); n++; }); });
+    byDest.concat(other.list.length ? [other] : []).forEach(function (g) {
+      if (!g.list.length) return;
+      box.appendChild(el("p", "grp eyebrow", g.d.name + " · " + g.list.length));
+      var ul = el("ul", "plain"); g.list.forEach(function (it) { var li = el("li"), b = el("b"), a = link(it.p.url, it.x.title); b.appendChild(a); li.appendChild(b); li.appendChild(el("small", null, "Stage " + two(it.x.stage) + " · " + STAGES[it.x.stage - 1].name)); ul.appendChild(li); }); box.appendChild(ul);
+    });
+    if (!n) { var ul0 = el("ul", "plain"), e = el("li"); e.appendChild(el("small", null, "Nothing published yet. The Publisher publishes a deliverable only after your approval and the Governance Check.")); ul0.appendChild(e); box.appendChild(ul0); }
+    $("pubMeta").textContent = n ? plural(n, "LINK", "LINKS") : "";
+
+    var cb = $("conns"), cs = (state && Array.isArray(state.connectors) ? state.connectors : []).filter(function (c) { return c && str(c.name, 60); }); cb.textContent = "";
+    var shown = cs.length ? cs : DEST.map(function (d) { return { name: d.name, status: "Not checked", detail: d.detail }; });
+    shown.forEach(function (c) { var li = el("li"), t = str(c.status, 30) || "Not checked", k = /^connected$/i.test(t) ? "ok" : /^not connected$/i.test(t) ? "miss" : "idle"; li.appendChild(el("b", null, str(c.name, 60))); li.appendChild(el("small", null, str(c.detail, 200))); var r = el("span", "r"); r.appendChild(small(badge(k, t))); li.appendChild(r); cb.appendChild(li); });
+    $("connMeta").textContent = cs.length ? "CHECKED BY CLAUDE" : "NOT CHECKED YET";
+
+    var sb = $("settings"), ss = (state && Array.isArray(state.settings) ? state.settings : []).filter(function (x) { return x && str(x.label, 80) && str(String(x.value == null ? "" : x.value), 200); }); sb.textContent = "";
+    ss.forEach(function (x) { var li = el("li"); li.appendChild(el("b", null, str(x.label, 80))); li.appendChild(el("small", null, str(String(x.value), 200))); sb.appendChild(li); });
+    if (!ss.length) { var e3 = el("li"); e3.appendChild(el("small", null, "ChatGPT saves your settings here when you give them, such as where approved deliverables are published. Say “settings” in the chat to see or change them.")); sb.appendChild(e3); }
+    $("setMeta").textContent = ss.length ? plural(ss.length, "SETTING", "SETTINGS") : "";
+  }
+
+  function drawRoles() {
+    var box = $("roleList"), act = activeRoles(); box.textContent = "";
+    var sys = ROLES.filter(function (r) { return r.system; }), groups = [];
+    sys.forEach(function (r) { var g = str(r.group, 40) || "Any stage"; if (groups.indexOf(g) < 0) groups.push(g); });
+    $("roleMeta").textContent = ROLES.length + " AGENTS · " + (ROLES.length - sys.length) + " STAGE · " + sys.length + " SYSTEM";
+    STAGES.map(function (s) { return [s.n, "Stage " + two(s.n) + " · " + s.name]; }).concat(groups.map(function (g) { return [g, "Every stage · " + g]; })).concat([[0, "Any stage"]]).forEach(function (g) {
+      var mine = ROLES.filter(function (r) { return typeof g[0] === "string" ? r.system && (str(r.group, 40) || "Any stage") === g[0] : !r.system && r.stage === g[0]; }); if (!mine.length) return;
+      box.appendChild(el("p", "grp eyebrow " + (typeof g[0] === "number" && g[0] ? "e" : "v"), g[1]));
+      var ul = el("ul", "agents");
+      mine.forEach(function (r) { var li = el("li"), b = el("b", null, r.name); if (act.indexOf(r.slug) >= 0) { b.appendChild(document.createTextNode(" ")); b.appendChild(small(badge("live", "Working"))); } li.appendChild(b); li.appendChild(el("span", "d", r.does)); li.appendChild(el("q", "say", r.say)); ul.appendChild(li); });
+      box.appendChild(ul);
+    });
+  }
+
+  // Workstreams: one row for each chat or person that runs a part of the initiative, with its handover and the one prompt that continues it.
+  function list(v, n) { return (Array.isArray(v) ? v : []).map(function (x) { return typeof x === "string" ? x.trim() : ""; }).map(function (x) { return str(x, 400); }).filter(Boolean).slice(0, n || 30); }
+  function textOrList(v) { return typeof v === "string" ? (str(v, 2000).trim() ? [str(v, 2000).trim()] : []) : list(v).map(function (x) { return "- " + x; }); }
+  function pairs(v, key) { return (Array.isArray(v) ? v : []).filter(function (x) { return x && str(x.label, 80) && (key === "url" ? /^https:\/\//.test(str(x.url, 500)) : str(String(x[key] == null ? "" : x[key]), 120)); }).slice(0, 20); }
+  function promptFor(w) { return "Continue the PMM OS workstream \"" + w.name.replace(/"/g, "") + "\" (" + w.id + ") from this board: " + boardLink() + "\nRead the board first. Do the next step in the handover, and only that step. Then write your workstream and its handover back to the board, and report."; }
+  function handoverText(w, h) {
+    var out = ["# Handover: " + w.name, "", "Initiative: " + (str(state && state.name, 120) || "PMM OS initiative")];
+    if (boardLink()) out.push("Board: " + boardLink());
+    function sec(t, lines) { if (lines.length) { out.push("", "## " + t, ""); lines.forEach(function (l) { out.push(l); }); } }
+    sec("Goal", str(h.goal, 1200) ? [str(h.goal, 1200)] : []);
+    sec("Stages and deliverables", textOrList(h.stages).concat(str(h.scope, 2000) ? [str(h.scope, 2000)] : []));
+    sec("Inputs", pairs(h.inputs, "url").map(function (x) { return "- " + str(x.label, 80) + ": " + str(x.url, 500); }).concat(list(h.inputs).map(function (x) { return "- " + x; })));
+    sec("Rules", list(h.rules).concat(list(h.content_rules), list(h.working_rules)).map(function (x, i) { return (i + 1) + ". " + x; }));
+    sec("Ids and links", pairs(h.links, "url").map(function (x) { return "- " + str(x.label, 80) + ": " + str(x.url, 500); }).concat(pairs(h.ids, "value").map(function (x) { return "- " + str(x.label, 80) + ": " + str(String(x.value), 120); })));
+    sec("Steps", (Array.isArray(h.steps) ? h.steps : []).filter(function (x) { return x && str(x.text, 400); }).slice(0, 60).map(function (x, i) { return (i + 1) + ". " + (x.done === true ? "DONE · " : "") + str(x.text, 400); }));
+    sec("Counts", pairs(h.counts, "value").map(function (x) { return "- " + str(x.label, 80) + ": " + str(String(x.value), 120); }));
+    sec("Decisions already made", list(h.decisions).map(function (x, i) { return (i + 1) + ". " + x; }));
+    sec("How to report", str(h.report, 1200) ? [str(h.report, 1200)] : []);
+    return out.join("\n") + "\n";
+  }
+  function copyFrom(text, box, msg, ok) {
+    var miss = function () { try { box.focus(); box.select(); } catch (e) { /* the text stays visible */ } msg.textContent = "Copy did not work here. The text is selected: press Ctrl+C, or Cmd+C on a Mac."; };
+    try { navigator.clipboard.writeText(text).then(function () { msg.textContent = ok; }, miss); } catch (e) { miss(); }
+  }
+  function field(parent, title, node, wide) { if (!node) return; var d = el("div", wide ? "wide" : ""); d.appendChild(el("h3", null, title)); d.appendChild(node); parent.appendChild(d); }
+  function olist(xs) { if (!xs.length) return null; var l = el("ol"); xs.forEach(function (x) { l.appendChild(el("li", null, x)); }); return l; }
+  function drawStreams() {
+    var box = $("wsBox"), rows = $("wsRows"), keep = document.activeElement && document.activeElement.id, now = Date.now();
+    box.hidden = !streams.length; rows.textContent = "";
+    var lead = str(state && state.lead, 80), eg = streams.filter(function (w) { return w.id !== lead; })[0] || streams[0];
+    $("sayStatus").hidden = !eg; $("sayStatusQ").textContent = eg ? "Status of " + eg.name : "";
+    if (!streams.length) return;
+    $("wsMeta").textContent = plural(streams.length, "workstream", "workstreams");
+    streams.forEach(function (w) {
+      var h = hands[w.id] || null, person = w.by === "person", sk = WSS[w.status] ? w.status : "planned", t = Date.parse(w.updated) || 0;
+      var stale = sk === "working" && w.round > 0 && t > 0 && now - t > w.round * 60000;
+      var d = el("details", "wsr"), sm = el("summary"), nm = el("span", "wn", w.name), bs = el("span", "set");
+      d.open = !!wsOpen[w.id]; sm.id = "ws-" + w.id; sm.addEventListener("click", function () { wsOpen[w.id] = !d.open; });
+      if (w.owner) nm.appendChild(el("small", null, w.owner));
+      sm.appendChild(nm); sm.appendChild(el("span", "wstep", w.steps > 0 ? "Step " + Math.min(w.step, w.steps) + " of " + w.steps : ""));
+      bs.appendChild(badge(WSS[sk][1], WSS[sk][0])); if (stale) bs.appendChild(badge("miss", "No update for " + span(now - t)));
+      sm.appendChild(bs); sm.appendChild(el("span", "wu", t ? "updated " + ago(w.updated) : "no update yet"));
+      d.appendChild(sm);
+      var body = el("div", "ws-b"), dl = el("dl", "dl");
+      function row(k, node) { if (!node) return; dl.appendChild(el("dt", null, k)); var dd = el("dd"); dd.appendChild(node); dl.appendChild(dd); }
+      if (stale) row("No update", el("span", null, "The round was estimated at " + span(w.round * 60000) + ". Ask for “status of " + w.name + "” in any chat."));
+      if (w.next) row("Next", el("span", null, w.next));
+      if (w.stages.length) row(w.stages.length > 1 ? "Stages" : "Stage", el("span", null, w.stages.map(function (n) { return two(n) + " · " + STAGES[n - 1].name; }).join(", ")));
+      var cs = pairs(w.counts, "value"); if (cs.length) { var cg = el("span", "set"); cs.slice(0, 6).forEach(function (c) { cg.appendChild(el("span", "chip", str(c.label, 80) + ": " + str(String(c.value), 120))); }); row("Counts", cg); }
+      row("Output", openLink(w.url, "the output of " + w.name));
+      if (person) row("Updated by", el("span", null, "You, in the chat, or ChatGPT after it checks the shared output."));
+      if (dl.childNodes.length) body.appendChild(dl);
+      if (!person) {
+        var pb = el("div", "prompt"), here = boardLink();
+        pb.appendChild(el("h3", null, "Start or continue this workstream in a new chat"));
+        if (here) {
+          var ta = el("textarea"), cp = el("button", "btn go", "Copy the prompt"), ms = el("p"), text = promptFor(w);
+          pb.appendChild(el("p", "hint", "Paste this as the first message of a new ChatGPT chat that has PMM OS. It is the same prompt for every round, and no file is needed."));
+          ta.readOnly = true; ta.value = text; ta.id = "prompt-" + w.id; ta.setAttribute("aria-label", "The prompt for " + w.name);
+          cp.type = "button"; cp.id = "copy-" + w.id; ms.setAttribute("role", "status");
+          cp.addEventListener("click", function () { copyFrom(text, ta, ms, "Copied. Paste it into a new ChatGPT chat."); });
+          pb.appendChild(ta); pb.appendChild(cp); pb.appendChild(ms);
+        } else pb.appendChild(el("p", "hint", "The prompt appears here when ChatGPT has saved this board's link."));
+        body.appendChild(pb);
+      }
+      if (h) {
+        var hd = el("div", "hand"), steps = (Array.isArray(h.steps) ? h.steps : []).filter(function (x) { return x && str(x.text, 400); }).slice(0, 60);
+        var head = el("div", "wide"), doneN = steps.filter(function (x) { return x.done === true; }).length;
+        head.appendChild(el("h3", null, person ? "The brief for " + (w.owner || "this person") : "The handover, kept current by ChatGPT"));
+        if (steps.length) head.appendChild(el("p", "hint", doneN + " of " + steps.length + " steps done" + (Date.parse(str(h.updated, 40)) ? " · updated " + ago(h.updated) : "")));
+        hd.appendChild(head);
+        field(hd, "Goal", str(h.goal, 1200) ? el("p", null, str(h.goal, 1200)) : null);
+        var stl = textOrList(h.stages).concat(str(h.scope, 2000) ? [str(h.scope, 2000)] : []); field(hd, "Stages and deliverables", stl.length ? olist(stl.map(function (x) { return x.replace(/^- /, ""); })) : null);
+        if (steps.length) { var sl = el("ol", "hsteps"); steps.forEach(function (x) { var li = el("li", x.done === true ? "done" : ""), mk = el("span"); mk.appendChild(small(badge(x.done === true ? "ok" : "idle", x.done === true ? "Done" : "To do"))); li.appendChild(mk); li.appendChild(el("span", null, str(x.text, 400))); sl.appendChild(li); }); field(hd, "Steps", sl, true); }
+        var lk = pairs(h.links, "url"), ids = pairs(h.ids, "value");
+        if (lk.length || ids.length) { var ul = el("ul"); lk.forEach(function (x) { var li = el("li"); li.appendChild(link(x.url, str(x.label, 80))); ul.appendChild(li); }); ids.forEach(function (x) { ul.appendChild(el("li", null, str(x.label, 80) + ": " + str(String(x.value), 120))); }); field(hd, "Ids and links", ul); }
+        var hc = pairs(h.counts, "value"); if (hc.length) { var hg = el("span", "set"); hc.forEach(function (c) { hg.appendChild(el("span", "chip", str(c.label, 80) + ": " + str(String(c.value), 120))); }); field(hd, "Counts", hg); }
+        var inl = pairs(h.inputs, "url"), ins2 = list(h.inputs); if (inl.length || ins2.length) { var iu = el("ul"); inl.forEach(function (x) { var li = el("li"); li.appendChild(link(x.url, str(x.label, 80))); iu.appendChild(li); }); ins2.forEach(function (x) { iu.appendChild(el("li", null, x)); }); field(hd, "Inputs", iu); }
+        field(hd, "Rules", olist(list(h.rules).concat(list(h.content_rules), list(h.working_rules))));
+        field(hd, "Decisions already made", olist(list(h.decisions)), true);
+        field(hd, "How to report", str(h.report, 1200) ? el("p", null, str(h.report, 1200)) : null, true);
+        body.appendChild(hd);
+        if (!person) {
+          var fb = el("details"), fs = el("summary", null, "If the new chat cannot read this board"), fbx = el("div", "prompt"), fm = el("p"), md = handoverText(w, h);
+          fs.id = "fall-" + w.id; fb.open = !!wsOpen["fall-" + w.id]; fs.addEventListener("click", function () { wsOpen["fall-" + w.id] = !fb.open; });
+          fm.setAttribute("role", "status");
+          fbx.appendChild(el("p", "hint", "Use this only then. Give the new chat this one file with the prompt above. A newer copy takes the place of an older one."));
+          if (saver) {
+            var dn = el("button", "btn", "Download the handover (.md)"); dn.type = "button"; dn.id = "down-" + w.id;
+            dn.addEventListener("click", function () { fm.textContent = ""; saver.save({ filename: "handover-" + w.id + ".md", data: md }).then(function () { fm.textContent = "Saved as one Markdown file."; }, function (e) { fm.textContent = e && e.code === "declined" ? "Not saved." : "This view cannot save files. Open the board in a browser on a computer and try again."; }); });
+            fbx.appendChild(dn);
+          } else {
+            var ht = el("textarea"), hb = el("button", "btn", "Copy the handover"); ht.readOnly = true; ht.value = md; ht.id = "hand-" + w.id; ht.setAttribute("aria-label", "The handover for " + w.name + ", as Markdown"); hb.type = "button"; hb.id = "copyh-" + w.id;
+            hb.addEventListener("click", function () { copyFrom(md, ht, fm, "Copied. Paste it into the new chat, under the prompt."); });
+            fbx.appendChild(ht); fbx.appendChild(hb);
+          }
+          fbx.appendChild(fm); fb.appendChild(fs); fb.appendChild(fbx); body.appendChild(fb);
+        }
+      } else if (!person) body.appendChild(el("p", "hint", "ChatGPT writes the handover here before the new chat starts."));
+      d.appendChild(body); rows.appendChild(d);
+    });
+    if (keep && $(keep) && $(keep) !== document.activeElement) $(keep).focus();
+  }
+
+  // Tasks for people. ChatGPT writes them; a reader ticks one when it is done. That tick is the only thing this page writes, and only in ChatGPT.
+  function drawTodos() {
+    var box = $("todoBox"), ul = $("todos"), wb = $("todoWho"), keep = document.activeElement && document.activeElement.id;
+    var owners = [], seen = {}, bare = todos.some(function (t) { return !t.owner; });
+    todos.forEach(function (t) { var k = t.owner.toLowerCase(); if (t.owner && !seen[k]) { seen[k] = 1; owners.push(t.owner); } });
+    owners.sort(function (a, b) { return a.toLowerCase() < b.toLowerCase() ? -1 : 1; });
+    var groups = owners.length + (bare ? 1 : 0), pick = groups > 1 && (who === "-" ? bare : seen[who.toLowerCase()]) ? who : "";
+    var mine = function (t) { return !pick || (pick === "-" ? !t.owner : t.owner.toLowerCase() === pick.toLowerCase()); }, lst = todos.filter(mine), left = lst.filter(function (t) { return !t.done; }).length;
+    box.hidden = !todos.length; ul.textContent = ""; wb.textContent = ""; wb.hidden = groups < 2;
+    if (!todos.length) return;
+    $("todoHint").textContent = theDb ? "Tell ChatGPT in the chat when a to-do is done, and it ticks it here." : "Tell ChatGPT in the chat when a to-do is done, and it ticks it in the next copy of this board.";
+    var shown = pick && pick !== "-" ? owners.filter(function (o) { return o.toLowerCase() === pick.toLowerCase(); })[0] : "";
+    $("todoH").textContent = shown ? "To-dos for " + shown : pick === "-" ? "To-dos with no owner" : owners.length > 1 || (owners.length && bare) ? "To-dos for everyone" : "Your to-dos";
+    $("todoMeta").textContent = left + " of " + lst.length + " left";
+    if (groups > 1) [["", "Everyone"]].concat(owners.map(function (o) { return [o, o]; })).concat(bare ? [["-", "No owner"]] : []).forEach(function (f) {
+      var b = el("button", null, f[1]), n = todos.filter(function (t) { return !t.done && (f[0] === "" || (f[0] === "-" ? !t.owner : t.owner.toLowerCase() === f[0].toLowerCase())); }).length;
+      b.type = "button"; b.id = "who-" + (f[0] || "all").toLowerCase().replace(/[^a-z0-9]+/g, "-"); b.appendChild(document.createTextNode(" " + n)); b.setAttribute("aria-pressed", String(pick.toLowerCase() === f[0].toLowerCase()));
+      b.addEventListener("click", function () { who = f[0]; try { window.localStorage.setItem(WHO, who); } catch (e) { /* the choice lasts for this visit only */ } drawTodos(); });
+      wb.appendChild(b);
+    });
+    lst.forEach(function (t) {
+      var li = el("li", t.done ? "done" : ""), cb = el("input"), lab = el("label", null, t.text), meta = el("span", "tm"), a = link(t.url, t.key || "Open");
+      cb.type = "checkbox"; cb.id = "todo-" + t.id; cb.checked = t.done; lab.htmlFor = cb.id; cb.disabled = !theDb;
+      cb.addEventListener("change", function () {
+        var want = cb.checked, saving = cb.getAttribute("data-saving") === "1"; $("todoMsg").textContent = "";
+        if (!theDb || saving) { cb.checked = !want; return; }
+        cb.setAttribute("data-saving", "1");
+        theDb.doc("todos/" + t.id).update({ done: want, doneAt: want ? new Date().toISOString() : "" }).then(function () { cb.removeAttribute("data-saving"); }, function () { cb.removeAttribute("data-saving"); var nowCb = $(cb.id); if (nowCb) nowCb.checked = !want; $("todoMsg").textContent = "This tick was not saved. Only the board's owner and contributors can tick a task."; });
+      });
+      if (t.owner) meta.appendChild(el("span", "chip", t.owner));
+      if (a) { a.className = "open"; a.appendChild(extIcon()); a.setAttribute("aria-label", "Open " + (t.key || t.text) + " in a new tab"); meta.appendChild(a); } else if (t.key) meta.appendChild(el("span", null, t.key));
+      if (t.detail) meta.appendChild(el("span", null, t.detail));
+      li.appendChild(cb); li.appendChild(lab);
+      if (t.priority) { var k = /^highest$/i.test(t.priority) ? "risk" : /^high$/i.test(t.priority) ? "miss" : "idle", pb = small(badge(k, t.priority)), wr = el("span", "tp"); pb.insertBefore(el("span", "vh", "Priority: "), pb.lastChild); wr.appendChild(pb); li.appendChild(wr); }
+      if (meta.childNodes.length) li.appendChild(meta);
+      ul.appendChild(li);
+    });
+    $("todoNone").hidden = lst.length > 0; $("todoNone").textContent = lst.length ? "" : "No to-dos here.";
+    if (keep && $(keep) && $(keep) !== document.activeElement) $(keep).focus();
+  }
+
+  function show(v) {
+    view = v;
+    [["tasks", "pane-tasks"], ["stages", "pane-stages"], ["dels", "pane-dels"], ["items", "pane-items"], ["pub", "pane-pub"], ["roles", "pane-roles"]].forEach(function (p) { $("tab-" + p[0]).setAttribute("aria-selected", String(p[0] === v)); $(p[1]).hidden = p[0] !== v; });
+  }
+  ["tasks", "stages", "dels", "items", "pub", "roles"].forEach(function (v) { $("tab-" + v).addEventListener("click", function () { show(v); }); });
+
+  function live(kind, text) { $("dot").className = "dot" + (kind ? " " + kind : ""); $("liveTxt").textContent = text; }
+  function stamp() {
+    var u = str(state && state.updated, 40);
+    if (mode === "db") live("on", u ? "Live · updated by ChatGPT " + ago(u) : "Live");
+    else if (mode === "file") live("file", u ? "From your chat · updated " + ago(u) : "From your chat");
+  }
+  function note(html) { var n = $("source"); n.textContent = ""; if (!html) { n.hidden = true; return; } html.forEach(function (part) { if (typeof part === "string") n.appendChild(document.createTextNode(part)); else n.appendChild(el(part[0], null, part[1])); }); n.hidden = false; }
+
+  // The guide.
+  (function () {
+    var lg = $("legend"), how = $("how"), gb = $("guideBtn");
+    [["idle", "Not started", "In the plan, and not begun yet."], ["live", "In progress", "Being worked on: your answers first, then the draft."], ["you", "Questions for you", "Part of In progress: an agent is waiting for your answers in the chat."], ["you", "In review", "Read it, then approve it or ask for a change."], ["gate", "Governance Check", "Part of In review: claims and approval gates are checked before you approve."], ["ok", "Approved", "You approved it. It is ready to publish."], ["pub", "Published", "Published where you chose, with its link."], ["pause", "Deferred", "Waiting on missing information. It is an open item with an owner and a stage to revisit by."], ["skip", "Skipped", "Left out of this initiative."], ["ok", "Complete", "A stage with every deliverable approved, published or skipped."], ["miss", "Complete with open items", "A stage that is done, with deferred items or open items still to settle."], ["miss", "2 TBD", "Named facts still missing from a deliverable. Each is an open item with an owner."]]
+      .forEach(function (r) { var li = el("li"), w = el("span"); w.appendChild(badge(r[0], r[1])); li.appendChild(w); li.appendChild(el("span", null, r[2])); lg.appendChild(li); });
+    function guide(open) { how.hidden = !open; gb.setAttribute("aria-expanded", String(open)); }
+    gb.addEventListener("click", function () { guide(how.hidden); });
+    $("howClose").addEventListener("click", function () { guide(false); gb.focus(); });
+    guide(false);
+  })();
+
+  // Colours: follow the device, or the reader's own choice, kept in this browser only.
+  var KEY = "pmm-os-board-theme", themeButtons = document.querySelectorAll("[data-theme-set]");
+  function theme(t, keep) {
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); else { t = "auto"; document.documentElement.removeAttribute("data-theme"); }
+    Array.prototype.forEach.call(themeButtons, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-set") === t)); });
+    if (keep) { try { window.localStorage.setItem(KEY, t); } catch (e) { /* the choice lasts for this visit only */ } }
+  }
+  Array.prototype.forEach.call(themeButtons, function (b) { b.addEventListener("click", function () { theme(b.getAttribute("data-theme-set"), true); }); });
+  try { theme(window.localStorage.getItem(KEY) || "auto", false); } catch (e) { theme("auto", false); }
+  setInterval(function () { stamp(); if (!$("wsBox").contains(document.activeElement)) drawStreams(); }, 60000);
+
+  // ---- Loading ----
+  function fromBlock() {
+    var b = {}; try { b = JSON.parse($("board-state").textContent) || {}; } catch (e) { b = {}; }
+    var keys = function (o) { return obj(o) ? Object.keys(o) : []; };
+    state = obj(b.initiative); links = obj(b.links);
+    dataDels = {}; keys(b.deliverables).forEach(function (id) { dataDels[id] = normDel(id, b.deliverables[id]); });
+    items = keys(b.open_items).map(function (id) { return normItem(id, b.open_items[id]); }).filter(function (x) { return x.text; }).sort(byOrder);
+    streams = keys(b.workstreams).map(function (id) { return normStream(id, b.workstreams[id]); }).filter(function (x) { return x.name && /^[a-z0-9][a-z0-9-]{0,60}$/.test(x.id); }).sort(byOrder);
+    hands = {}; keys(b.handover).forEach(function (id) { hands[id] = obj(b.handover[id]) || {}; });
+    todos = keys(b.todos).map(function (id) { return normTodo(id, b.todos[id]); }).filter(function (x) { return x.text; }).sort(byOrder);
+    questions = keys(b.questions).map(function (id) { return normQ(id, b.questions[id]); }).filter(function (x) { return x.text; });
+    return !!(state || keys(b.deliverables).length || questions.length);
+  }
+  function offline(why) {
+    theDb = null; settled = true;
+    if (fromBlock()) { mode = "file"; note([["b", "Your PMM OS Board. "], "ChatGPT writes it from your chat and gives you a fresh copy when something changes. Say board in the chat for the newest one."]); }
+    else { mode = "none"; live("", "Empty board"); note([["b", why ? why + " " : "New board. "], "This is Task 0, Start. ChatGPT asks these questions in your ChatGPT chat, and this board follows along."]); }
+    stamp(); draw();
+  }
+  function start(db) {
+    var dead = function (e) { clearTimeout(timer); if (e && (e.code === "revoked" || e.code === "not_granted" || e.code === "capability_disabled")) offline("This board cannot read its data here. Ask ChatGPT in the chat for a fresh copy."); else live("", "The data cannot be reached right now"); };
+    mode = "db"; theDb = db; note(null); live("", "Connecting…");
+    timer = setTimeout(function () { if (!gotState) live("", "Still connecting. The data cannot be reached yet."); }, 10000);
+    function seen(snap) { if (!snap.metadata || !snap.metadata.fromCache) clearTimeout(timer); }
+    db.doc("initiative/state").onSnapshot(function (snap) { gotState = true; state = snap.exists ? snap.data() : null; seen(snap); stamp(); draw(); }, dead);
+    db.doc("initiative/links").onSnapshot(function (snap) { links = snap.exists ? snap.data() : null; draw(); }, function () { /* the button stays hidden */ });
+    db.collection("deliverables").limit(100).onSnapshot(function (snap) { seen(snap); dataDels = {}; snap.docs.forEach(function (d) { dataDels[d.id] = normDel(d.id, d.data()); }); draw(); }, dead);
+    db.collection("open_items").limit(300).onSnapshot(function (snap) { items = snap.docs.map(function (d) { return normItem(d.id, d.data()); }).filter(function (x) { return x.text; }).sort(byOrder); draw(); }, function () { /* the list stays as it was */ });
+    db.collection("workstreams").limit(50).onSnapshot(function (snap) { streams = snap.docs.map(function (d) { return normStream(d.id, d.data()); }).filter(function (x) { return x.name && /^[a-z0-9][a-z0-9-]{0,60}$/.test(x.id); }).sort(byOrder); drawStreams(); }, function () { /* the card stays hidden */ });
+    db.collection("handover").limit(50).onSnapshot(function (snap) { hands = {}; snap.docs.forEach(function (d) { hands[d.id] = d.data() || {}; }); drawStreams(); }, function () { /* rows show without a handover */ });
+    db.collection("questions").limit(300).onSnapshot(function (snap) { questions = snap.docs.map(function (d) { return normQ(d.id, d.data()); }).filter(function (x) { return x.text; }); draw(); }, function () { /* the card shows Start */ });
+    db.collection("todos").limit(100).onSnapshot(function (snap) { todos = snap.docs.map(function (d) { return normTodo(d.id, d.data()); }).filter(function (x) { return x.text; }).sort(byOrder); drawTodos(); }, function () { /* the card stays hidden */ });
+  }
+
+  draw();
+  if (window.claude && typeof window.claude.use === "function") {
+    try { window.claude.use("downloads").then(function (d) { saver = d && typeof d.save === "function" ? d : null; drawStreams(); }, function () { saver = null; }); } catch (e) { saver = null; }
+    try { window.claude.use("db").then(function (db) { if (db) start(db); else offline("This board cannot read its data here."); }, function () { offline("This board cannot read its data here."); }); } catch (e) { offline(""); }
+  } else offline("");
+})();
+</script>
+</body>
+</html>

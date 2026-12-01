@@ -141,3 +141,4 @@ Next: keep going with the initiative.
 
 - **Publisher** (`pmm-publisher`): uses the connected destination
 - **Board Keeper** (`board-keeper`): shows the connectors on the board
+- **Video Campaign Agent** (`video-campaign-agent`): asks to check or connect a video tool (for example Adobe Express or Firefly, Canva, YouTube, Vimeo); only one actually available in the session counts as connected

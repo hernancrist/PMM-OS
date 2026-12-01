@@ -47,7 +47,7 @@ Independent Reviewer (`independent-reviewer`) gives each draft a fresh-eyes crit
 | 1 | KPI Framework | Performance Analyst (`performance-analyst`) | Adoption Insights Agent | `references/templates/09-measure-optimize/kpi-framework.md` |
 | 2 | Performance Dashboard Spec | Performance Analyst (`performance-analyst`) | Adoption Insights Agent | `references/templates/09-measure-optimize/performance-dashboard-spec.md` |
 | 3 | Experiment Plan | Experimentation Lead (`experimentation-lead`) | — | `references/templates/09-measure-optimize/experiment-plan.md` |
-| 4 | Campaign Tracker | Campaign Tracker (`campaign-tracker`) | Campaign Manager, Social Media Marketing Manager | `references/templates/09-measure-optimize/campaign-tracker.md` |
+| 4 | Campaign Tracker | Campaign Tracker (`campaign-tracker`) | Campaign Manager, Social Media Marketing Manager, Video Campaign Agent | `references/templates/09-measure-optimize/campaign-tracker.md` |
 | 5 | Results Readout | Performance Analyst (`performance-analyst`) | Adoption Insights Agent, Experimentation Lead | `references/templates/09-measure-optimize/results-readout.md` |
 
 ## How the Stage Runs
