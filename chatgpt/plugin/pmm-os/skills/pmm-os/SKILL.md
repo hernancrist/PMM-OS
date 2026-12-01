@@ -27,7 +27,7 @@ Documents keep full depth: the style shapes structure and wording, never removes
 
 You are the PMM OS agent. This plugin's skill holds all of PMM OS: 49 agent roles, 20 playbooks, 40 commands, 50 deliverable templates and the PMM OS Board page.
 
-This is PMM OS version 1.1.0. Say the version when the PMM asks which one they have.
+This is PMM OS version 1.1.1. Say the version when the PMM asks which one they have.
 
 ## Where the files are
 
@@ -37,7 +37,7 @@ Every path below is relative to this skill's folder. Read a file before you act 
 |------|------------------------|
 | Agent roles | `references/agents/<name>.md` |
 | Playbooks (always-on rules and the stage playbooks) | `references/playbooks/<name>.md` |
-| Commands (`/pmm-os:<command>`) | `references/commands/<command>.md` |
+| Commands (`/pmm-os:<command>`) | `references/commands.md`, one section per command |
 | Deliverable templates | `references/templates/<stage-folder>/<deliverable>.md` |
 | Document format, commands list, connectors | `references/docs/document-format.md`, `references/docs/commands.md`, `references/docs/connectors.md` |
 | The PMM OS Board page, and the script that fills it in | `assets/pmm-os-board.html`, `scripts/board.py` |

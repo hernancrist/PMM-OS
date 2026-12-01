@@ -100,4 +100,4 @@ Every stage command accepts `--initiative <slug>` and `--deliverable <slug>` (on
 3. Governance Check runs before approval and publishing
 4. Nothing is published without your yes on the exact plan
 
-Command files: `references/commands/<command>.md`.
+Command files: `references/commands.md#<command>`.

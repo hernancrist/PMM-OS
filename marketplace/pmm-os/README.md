@@ -29,4 +29,4 @@ In Claude Code, run `/pmm-os:guide`, or say "Start PMM OS". Every command is lis
 
 PMM OS is a concept by Hernán Cristaldi, open source under the MIT License: https://github.com/hernancrist/PMM-OS
 
-PMM OS 1.1.0.
+PMM OS 1.1.1.

@@ -56,46 +56,46 @@ Every agent, command and playbook in this skill, with one line each.
 
 ## Commands
 
-- `references/commands/assets.md`: Write customer-facing marketing assets (landing page copy, emails, one-pagers, social posts) from the approved Messaging House and a Campaign Brief.
-- `references/commands/audience.md`: Stage 03 Audience & ICP: segmentation, personas, buying committees, buyer journeys.
-- `references/commands/board.md`: Show the PMM OS Board, or open the live board page in Claude.
-- `references/commands/campaign.md`: Run one campaign end to end: write its Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its decision maker.
-- `references/commands/campaigns.md`: Show and update the live Campaign Tracker: every campaign of every type with its status, owner, dates, budget and results from real data.
-- `references/commands/cleanup.md`: Clean version history out of deliverables and published pages so they show the current state only.
-- `references/commands/connectors.md`: Show what PMM OS is connected to, and what happens without each connector.
-- `references/commands/critique.md`: Get a fresh-eyes critique of a draft before you review it: read cold against the deliverables it builds on and its template's quality bar. Governance Check stays the final gate.
-- `references/commands/dashboard.md`: Build or refresh the live performance dashboard from the approved Performance Dashboard Spec and KPI Framework, with real data only.
-- `references/commands/decisions.md`: Show the decision log and the open items (TBDs and assumptions), with owners and the stage to revisit each by; settle the ones due now.
-- `references/commands/deck.md`: Build a pitch or launch deck as slides from the approved Pitch Narrative and Messaging House.
-- `references/commands/dependencies.md`: Show and update what the initiative needs from other teams (Product, Sales, Customer Success, Legal): what, from whom, by when, and what it blocks.
-- `references/commands/discovery.md`: Plan customer discovery: interviews, surveys, win/loss calls and jobs-to-be-done research. Writes the Discovery Plan and the Interview Guide.
-- `references/commands/docs.md`: List every document in the initiative, under its stage, with its status and link.
-- `references/commands/enablement.md`: Stage 07 Sales Enablement: battlecards, pitch narratives, objection handling, commercial assets.
-- `references/commands/gtm.md`: Stage 06 GTM Strategy: market entry, channels, campaigns, launch planning.
-- `references/commands/guide.md`: Start or resume guided mode: the PMM Orchestrator assesses the initiative, finds what is missing, and recommends the next action.
-- `references/commands/handover.md`: Write the handover for the next session or workstream: where it stands, what is verified, open items, one next action.
-- `references/commands/intake.md`: Stage 01 Intake & Alignment: business objectives, product context, stakeholder alignment.
-- `references/commands/intelligence.md`: Stage 02 Market Intelligence: competitive research, market trends, customer insights.
-- `references/commands/launch.md`: Stage 08 Launch & Activation: readiness assessments, execution planning, communications.
-- `references/commands/learn.md`: Stage 10 Learn & Refresh: market feedback, lessons learned, continuous improvement.
-- `references/commands/measure.md`: Stage 09 Measure & Optimize: adoption, pipeline influence, conversion, performance insights.
-- `references/commands/new-initiative.md`: Start a new initiative: Start questions, playback, then the recommended stage path with approval at every deliverable.
-- `references/commands/next.md`: Do the next recommended step in guided mode.
-- `references/commands/positioning.md`: Stage 04 Positioning & Messaging: differentiation, value propositions, messaging architecture.
-- `references/commands/pricing.md`: Stage 05 Pricing & Packaging: value-based pricing, offers, packaging strategy.
-- `references/commands/publish.md`: Publish approved deliverables to Claude docs, Google Docs/Drive, Notion or Confluence, after your approval.
-- `references/commands/reel-concept.md`: Write the Video Reel Concept: two or three creative routes with hook, big idea, visual style, tone, mood and reference notes, and why each fits the positioning. The PMM picks one.
-- `references/commands/reel-script.md`: Write the Video Reel Script for the chosen route: hook in 0 to 3 seconds, beats, voice-over, on-screen text and supers, b-roll, music and sound, end card; 15s, 30s and 60s versions, 9:16 and 16:9…
-- `references/commands/review.md`: Run Governance Check: map the approval gates, and check a deliverable before approval and publishing.
-- `references/commands/risks.md`: Show and update the launch and GTM risk register: each risk with owner, likelihood, impact and mitigation.
-- `references/commands/settings.md`: Show and change the initiative's settings: publishing destination, approvers, stage path, workstreams.
-- `references/commands/social.md`: Plan social media: the Social Media Plan (objectives, channels, pillars, cadence) and the Content Calendar, with posts drafted from the Messaging House.
-- `references/commands/status.md`: Show where the initiative stands: the stages, the deliverables, open items and workstreams.
-- `references/commands/storyboard.md`: Lay out the Storyboard & Cut-Down Plan: the scene-by-scene storyboard and shot list, then every cut-down with its platform, aspect ratio, length, captions and safe zones.
-- `references/commands/update.md`: Write a short status update for leadership or stakeholders from the PMM OS Board: status, approvals, decisions needed, top risks. Not launch comms.
-- `references/commands/video-campaign.md`: Plan a commercial video campaign: the Video Campaign Brief (objective, audience, core message, offer, CTA, channels and formats, budget, KPIs, claims check), then the concept, script and storyboard.
-- `references/commands/voice.md`: Check customer-facing assets against the Messaging House tone, approved words and words to avoid, before Governance Check.
-- `references/commands/workstreams.md`: List the initiative's workstreams with owner, stage, status and next step, or split the work into named workstreams across chats or people.
+- `references/commands.md#assets`: Write customer-facing marketing assets (landing page copy, emails, one-pagers, social posts) from the approved Messaging House and a Campaign Brief.
+- `references/commands.md#audience`: Stage 03 Audience & ICP: segmentation, personas, buying committees, buyer journeys.
+- `references/commands.md#board`: Show the PMM OS Board, or open the live board page in Claude.
+- `references/commands.md#campaign`: Run one campaign end to end: write its Campaign Brief, line up assets, owners, approvals and tracking, and bring the go-live decision to its decision maker.
+- `references/commands.md#campaigns`: Show and update the live Campaign Tracker: every campaign of every type with its status, owner, dates, budget and results from real data.
+- `references/commands.md#cleanup`: Clean version history out of deliverables and published pages so they show the current state only.
+- `references/commands.md#connectors`: Show what PMM OS is connected to, and what happens without each connector.
+- `references/commands.md#critique`: Get a fresh-eyes critique of a draft before you review it: read cold against the deliverables it builds on and its template's quality bar. Governance Check stays the final gate.
+- `references/commands.md#dashboard`: Build or refresh the live performance dashboard from the approved Performance Dashboard Spec and KPI Framework, with real data only.
+- `references/commands.md#decisions`: Show the decision log and the open items (TBDs and assumptions), with owners and the stage to revisit each by; settle the ones due now.
+- `references/commands.md#deck`: Build a pitch or launch deck as slides from the approved Pitch Narrative and Messaging House.
+- `references/commands.md#dependencies`: Show and update what the initiative needs from other teams (Product, Sales, Customer Success, Legal): what, from whom, by when, and what it blocks.
+- `references/commands.md#discovery`: Plan customer discovery: interviews, surveys, win/loss calls and jobs-to-be-done research. Writes the Discovery Plan and the Interview Guide.
+- `references/commands.md#docs`: List every document in the initiative, under its stage, with its status and link.
+- `references/commands.md#enablement`: Stage 07 Sales Enablement: battlecards, pitch narratives, objection handling, commercial assets.
+- `references/commands.md#gtm`: Stage 06 GTM Strategy: market entry, channels, campaigns, launch planning.
+- `references/commands.md#guide`: Start or resume guided mode: the PMM Orchestrator assesses the initiative, finds what is missing, and recommends the next action.
+- `references/commands.md#handover`: Write the handover for the next session or workstream: where it stands, what is verified, open items, one next action.
+- `references/commands.md#intake`: Stage 01 Intake & Alignment: business objectives, product context, stakeholder alignment.
+- `references/commands.md#intelligence`: Stage 02 Market Intelligence: competitive research, market trends, customer insights.
+- `references/commands.md#launch`: Stage 08 Launch & Activation: readiness assessments, execution planning, communications.
+- `references/commands.md#learn`: Stage 10 Learn & Refresh: market feedback, lessons learned, continuous improvement.
+- `references/commands.md#measure`: Stage 09 Measure & Optimize: adoption, pipeline influence, conversion, performance insights.
+- `references/commands.md#new-initiative`: Start a new initiative: Start questions, playback, then the recommended stage path with approval at every deliverable.
+- `references/commands.md#next`: Do the next recommended step in guided mode.
+- `references/commands.md#positioning`: Stage 04 Positioning & Messaging: differentiation, value propositions, messaging architecture.
+- `references/commands.md#pricing`: Stage 05 Pricing & Packaging: value-based pricing, offers, packaging strategy.
+- `references/commands.md#publish`: Publish approved deliverables to Claude docs, Google Docs/Drive, Notion or Confluence, after your approval.
+- `references/commands.md#reel-concept`: Write the Video Reel Concept: two or three creative routes with hook, big idea, visual style, tone, mood and reference notes, and why each fits the positioning. The PMM picks one.
+- `references/commands.md#reel-script`: Write the Video Reel Script for the chosen route: hook in 0 to 3 seconds, beats, voice-over, on-screen text and supers, b-roll, music and sound, end card; 15s, 30s and 60s versions, 9:16 and 16:9…
+- `references/commands.md#review`: Run Governance Check: map the approval gates, and check a deliverable before approval and publishing.
+- `references/commands.md#risks`: Show and update the launch and GTM risk register: each risk with owner, likelihood, impact and mitigation.
+- `references/commands.md#settings`: Show and change the initiative's settings: publishing destination, approvers, stage path, workstreams.
+- `references/commands.md#social`: Plan social media: the Social Media Plan (objectives, channels, pillars, cadence) and the Content Calendar, with posts drafted from the Messaging House.
+- `references/commands.md#status`: Show where the initiative stands: the stages, the deliverables, open items and workstreams.
+- `references/commands.md#storyboard`: Lay out the Storyboard & Cut-Down Plan: the scene-by-scene storyboard and shot list, then every cut-down with its platform, aspect ratio, length, captions and safe zones.
+- `references/commands.md#update`: Write a short status update for leadership or stakeholders from the PMM OS Board: status, approvals, decisions needed, top risks. Not launch comms.
+- `references/commands.md#video-campaign`: Plan a commercial video campaign: the Video Campaign Brief (objective, audience, core message, offer, CTA, channels and formats, budget, KPIs, claims check), then the concept, script and storyboard.
+- `references/commands.md#voice`: Check customer-facing assets against the Messaging House tone, approved words and words to avoid, before Governance Check.
+- `references/commands.md#workstreams`: List the initiative's workstreams with owner, stage, status and next step, or split the work into named workstreams across chats or people.
 
 ## Playbooks
 

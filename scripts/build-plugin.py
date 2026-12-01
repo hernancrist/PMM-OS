@@ -12,6 +12,8 @@ installs it. The layout mirrors Product OS:
       .claude-plugin/plugin.json, icon.png
       agents/<name>.md            the 49 agents, installed as subagents
       commands/<name>.md          the 40 commands, run as /pmm-os:<name>
+                                  (in the skill they are one file, references/commands.md: Claude syncs
+                                  at most 256 files per plugin)
       skills/pmm-os/SKILL.md      one skill that carries all of PMM OS
       skills/pmm-os/references/   agents, playbooks, commands, templates, docs, index.md
       skills/pmm-os/assets/       the PMM OS Board page, carried as pmm-os-board.txt (plugin
@@ -55,7 +57,7 @@ MARKETPLACE = os.path.join(ROOT, ".claude-plugin", "marketplace.json")
 ICON = os.path.join(ROOT, ".claude-plugin", "icon.png")
 REPO = "https://github.com/hernancrist/PMM-OS"
 BLOB = REPO + "/blob/main/"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 NAME = "pmm-os"
 TITLE = "PMM OS"
 AUTHOR = {"name": "Hernán Cristaldi", "url": "https://github.com/hernancrist"}
@@ -68,12 +70,15 @@ EXPECTED = {"agents": 49, "commands": 40, "templates": 50, "stages": 10}
 MAP = [
     (".claude/agents/", "references/agents/"),
     (".claude/skills/", "references/playbooks/"),
-    (".claude/commands/", "references/commands/"),
     ("templates/", "references/templates/"),
     ("docs/reference/", "references/docs/"),
     ("docs/setup/connectors.md", "references/docs/connectors.md"),
     ("artifact/pmm-os-board.html", "assets/pmm-os-board.txt"),
 ]
+# Claude syncs a plugin from GitHub only while it holds no more than 256 files (the last copy that fit stays
+# installed), so the commands travel in the skill as one file, a section each, not one file per command.
+COMMANDS = "references/commands.md"
+MAX_FILES = 256
 # Repo paths that are not in the plugin: links go to their GitHub page.
 REPO_ROOTS = (".claude/", ".cursor/", "templates/", "docs/", "artifact/", "claude-ai/", "chatgpt/",
               "scripts/", "marketplace/", ".claude-plugin/")
@@ -130,7 +135,7 @@ Every path below is relative to this skill's folder. Read a file before you act 
 |------|------------------------|
 | Agent roles | `references/agents/<name>.md` |
 | Playbooks (always-on rules and the stage playbooks) | `references/playbooks/<name>.md` |
-| Commands (`/pmm-os:<command>`) | `references/commands/<command>.md` |
+| Commands (`/pmm-os:<command>`) | `references/commands.md`, one section per command |
 | Deliverable templates | `references/templates/<stage-folder>/<deliverable>.md` |
 | Document format, commands list, connectors | `references/docs/document-format.md`, `references/docs/commands.md`, `references/docs/connectors.md` |
 | The PMM OS Board page (its HTML, kept as text) | `assets/pmm-os-board.txt` |
@@ -196,6 +201,8 @@ def is_repo_path(p):
 
 def map_path(p):
     """Repo path -> path inside the skill, or None."""
+    if p.startswith(".claude/commands"):
+        return COMMANDS  # every command is one section of a single file
     for src, dst in MAP:
         if src.endswith("/") and p.startswith(src):
             return dst + p[len(src):]
@@ -218,6 +225,8 @@ def rewrite(text, src, dst, style):
         path, _, anchor = target.partition("#")
         repo = posixpath.normpath(posixpath.join(posixpath.dirname(src), path))
         inside = map_path(repo)
+        if inside == COMMANDS and repo.endswith(".md") and not anchor:
+            anchor = posixpath.basename(repo)[:-3]
         if inside is not None:
             new = posixpath.relpath(SKILL + inside, posixpath.dirname(dst))
         elif os.path.exists(os.path.join(ROOT, repo)):
@@ -234,6 +243,8 @@ def rewrite(text, src, dst, style):
         if inside is None:
             return "[%s](%s%s)" % (p, BLOB, p.rstrip("*").rstrip("/"))
         prefix = {"root": PLUGIN_ROOT + SKILL, "plain": SKILL, "skill": ""}[style]
+        if inside == COMMANDS and p.endswith(".md"):
+            inside += "#" + posixpath.basename(p)[:-3]
         return "`%s`" % (prefix + inside)
 
     return CODE.sub(code, LINK.sub(link, text))
@@ -281,10 +292,23 @@ def build():
     """Return {path inside marketplace/pmm-os: text or bytes}."""
     files = {}
     # The skill: references and the board.
-    for src_dir in (".claude/agents", ".claude/skills", ".claude/commands", "templates", "docs/reference"):
+    for src_dir in (".claude/agents", ".claude/skills", "templates", "docs/reference"):
         for src in md_files(src_dir):
             dst = SKILL + map_path(src)
             files[dst] = rewrite(read(src), src, dst, "skill")
+    commands = ["# PMM OS commands", "", "Every command, one section each. In Claude Code each one is `/pmm-os:<command>`; "
+                "everywhere else the PMM says the same thing in plain words.", ""]
+    command_lines = []
+    for src in sorted(md_files(".claude/commands")):
+        name = posixpath.basename(src)[:-3]
+        text = read(src)
+        command_lines.append("- `%s#%s`: %s" % (COMMANDS, name, clip(frontmatter_description(text) or first_line(text))))
+        body = text[text.index("\n---\n", 4) + 5:] if text.startswith("---\n") else text
+        body = re.sub(r"^#", "##", body.strip(), flags=re.M)
+        if not body.startswith("## /pmm-os:"):
+            body = "## /pmm-os:%s\n\n%s" % (name, body)
+        commands += ['<a id="%s"></a>' % name, "", body, ""]
+    files[SKILL + COMMANDS] = rewrite("\n".join(commands), ".claude/commands/README.md", SKILL + COMMANDS, "skill")
     src = "docs/setup/connectors.md"
     dst = SKILL + map_path(src)
     files[dst] = rewrite(read(src), src, dst, "skill")
@@ -292,9 +316,12 @@ def build():
 
     index = ["# PMM OS index", "", "Every agent, command and playbook in this skill, with one line each.", ""]
     for title, folder, describe in (("Agents", "references/agents", frontmatter_description),
-                                    ("Commands", "references/commands", frontmatter_description),
+                                    ("Commands", None, None),
                                     ("Playbooks", "references/playbooks", first_line)):
         index += ["## %s" % title, ""]
+        if folder is None:
+            index += command_lines + [""]
+            continue
         for path in sorted(p for p in files if p.startswith(SKILL + folder + "/")):
             text = files[path]
             index.append("- `%s`: %s" % (path[len(SKILL):], clip(describe(text) or first_line(text))))
@@ -361,6 +388,7 @@ def verify(files):
                 problems.append("%s: repo path left: %s" % (rel, p))
             elif p.startswith((PLUGIN_ROOT, SKILL)) or (rel.startswith(SKILL) and p.startswith(("references/", "assets/"))):
                 inner = p[len(PLUGIN_ROOT):] if p.startswith(PLUGIN_ROOT) else p if p.startswith(SKILL) else SKILL + p
+                inner = inner.split("#")[0]  # a section of references/commands.md
                 if "<" in inner or "*" in inner:
                     inner = inner.split("<")[0].split("*")[0]
                     if not any(f.startswith(inner) for f in files):
@@ -403,6 +431,8 @@ def same(path, content):
 def main():
     check = "--check" in sys.argv
     files = build()
+    if len(files) > MAX_FILES:
+        raise SystemExit("build-plugin: %d files; Claude stops syncing a plugin over %d files" % (len(files), MAX_FILES))
     if check:
         stale = sorted(rel for rel, c in files.items() if not same(os.path.join(OUT, rel), c))
         extra = sorted(on_disk(OUT) - set(files)) if os.path.isdir(OUT) else []
