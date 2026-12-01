@@ -28,6 +28,12 @@
 </p>
 
 <p align="center">
+  <a href="https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF"><img src="https://img.shields.io/badge/%F0%9F%94%8D%20Visual%20guide-open%20in%20Claude-4f6ff0?style=for-the-badge" alt="Open the PMM OS Visual Guide in Claude"></a>
+</p>
+
+<p align="center"><b>New here?</b> Open the <a href="https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF"><b>PMM OS Visual Guide</b></a>: setup in 8 pictured steps, the workflow diagrams and the board, each image zoomable. It is a public page in Claude; anyone with the link can view it.</p>
+
+<p align="center">
   <a href="#start-here"><b>Start Here</b></a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="#how-you-work-with-it">Your workflow</a> ·
@@ -77,7 +83,7 @@ PMM OS is **48 AI agents that write the deliverables of product marketing**: bri
 ---
 
 
-> 🔍 **Tip:** for a zoomable step-by-step view, open the **[PMM OS Visual Guide](https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF)** (click any image to enlarge, scroll or pinch to zoom, arrow keys for next). Here on GitHub, clicking an image opens it full size.
+> 🔍 **Tip:** for a zoomable step-by-step view, open the **[PMM OS Visual Guide](https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF)** (a public page in Claude: click any image to enlarge, scroll or pinch to zoom, arrow keys for next). Here on GitHub, clicking an image opens it full size.
 
 ## Start Here
 
@@ -1414,7 +1420,7 @@ The full concept, section by section: [docs/guides/concept.md](docs/guides/conce
 
 ## Contributing
 
-PMM OS is free and public: clone it, fork it, and adapt it for your team. The repo itself accepts changes only from its maintainers, who review and merge them. Generated files (`marketplace/pmm-os/`, `chatgpt/pack/`, the board catalog and the SVGs) are rebuilt by the scripts in `scripts/`, and `bash scripts/validate.sh` checks everything before a change lands.
+PMM OS is free and public: clone it, fork it, and adapt it for your team. Only the two maintainers can change the repo itself: **Hernán Cristaldi** (owner) and **John De La Torre-Ugarte**. No one else has write access; to suggest a change, fork the repo or open an issue. Generated files (`marketplace/pmm-os/`, `chatgpt/pack/`, the board catalog and the SVGs) are rebuilt by the scripts in `scripts/`, and `bash scripts/validate.sh` checks everything before a change lands.
 
 ## Credits
 
