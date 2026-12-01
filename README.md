@@ -343,6 +343,10 @@ You should see: PMM OS in your plugins. Only a **Skills** tab? Choose **Add → 
 
 <a href="docs/images/setup/gpt-5-start-pmm-os.png" title="Open full size"><img src="docs/images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with @PMM OS Start PMM OS typed and the send button ringed and numbered 5" width="720"></a>
 
+**Or start from the plugin page:** in **Plugins**, open **PMM OS** and choose **Try in chat**. It opens a new chat with *@PMM OS Start PMM OS* ready to send.
+
+<a href="docs/images/setup/gpt-5b-try-in-chat.png" title="Open full size"><img src="docs/images/setup/gpt-5b-try-in-chat.png" alt="Screenshot: the PMM OS page in ChatGPT's Plugins, with Try in chat ringed and numbered 5, and the starting prompt PMM OS Start PMM OS below it" width="720"></a>
+
 #### Step 6. Open the board file
 
 **ChatGPT asks Question 1 of 6 and gives you `pmm-os-board.html`. Open it in a new browser tab.**

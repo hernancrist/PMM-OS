@@ -186,3 +186,8 @@ body { font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica
 .gh .fb span { color: #59636e; font-size: 13.5px; }
 .gpt .cm .note { display: inline-block; }
 .at { color: var(--electric); font-weight: 700; }
+/* A real screenshot inside the frame (gpt-5b): the PMM OS page in ChatGPT's Plugins, with hot spots for the callouts */
+.realshot { flex: 1; background: #0d0d0d; display: flex; align-items: center; justify-content: center; padding: 12px; min-height: 0; overflow: hidden; }
+.realshot .rs { position: relative; height: 600px; aspect-ratio: 875 / 717; flex: none; }
+.realshot img { width: 100%; height: 100%; display: block; border-radius: 8px; }
+.realshot .hot { position: absolute; border-radius: 999px; }

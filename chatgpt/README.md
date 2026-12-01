@@ -18,7 +18,9 @@
 2. **Open Plugins:** in ChatGPT, choose **Plugins** in the left sidebar. Not there? Open **Settings**, then **Plugins**
 3. **Upload it:** choose **Add**, then **Upload plugin archive**, and pick `pmm-os-chatgpt-plugin.zip`
 4. **Install it:** choose **Add plugin**, then **Install plugin**
-5. **Start:** open a new chat, type **@**, pick **PMM OS**, then type **Start PMM OS**. Without @PMM OS, ChatGPT answers on its own and does not use the plugin
+5. **Start:** open a new chat, type **@**, pick **PMM OS**, then type **Start PMM OS**. Without @PMM OS, ChatGPT answers on its own and does not use the plugin. Or open **PMM OS** in **Plugins** and choose **Try in chat**: it opens a chat with the start ready to send
+
+![The PMM OS page in ChatGPT Plugins, with Try in chat](../docs/images/setup/gpt-5b-try-in-chat.png)
 
 You should see: Start question 1 of 6, "What are you working on?", with numbered choices, and the board file to open.
 

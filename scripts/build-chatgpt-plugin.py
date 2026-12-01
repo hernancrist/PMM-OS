@@ -239,7 +239,7 @@ def build():
         "name": "pmm-os",
         "version": claude_manifest["version"],
         "description": "PMM OS, the AI-powered operating system for product marketing: guided questions, 10 stages, "
-                       "%s agents, %s deliverable templates and a PMM OS Board. Say \"Start PMM OS\"." % (agents, templates),
+                       "%s agents, %s deliverable templates and a PMM OS Board. Type \"@PMM OS Start PMM OS\", or choose Try in chat." % (agents, templates),
         "author": {"name": "Hernán Cristaldi"},
         "homepage": REPO,
         "repository": REPO,

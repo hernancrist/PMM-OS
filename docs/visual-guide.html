@@ -32,6 +32,8 @@ section { display: flex; flex-direction: column; gap: 20px; }
 .sec-h p:not(.eyebrow) { margin: 0; color: var(--muted); max-width: 62ch; }
 .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
 .step { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 6px 18px; }
+.step > :not(.num) { grid-column: 2; }
+.step .num { grid-row: 1 / span 2; }
 .num { grid-row: span 3; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; font: 600 1.125rem/1 var(--mono); color: #fff; background: linear-gradient(135deg, var(--electric), var(--violet)); }
 .step h3 { margin: 0; font: 600 1.1875rem/1.35 var(--sans); }
 .step .see { margin: 0; color: var(--muted); font-size: .9375rem; }
@@ -141,7 +143,9 @@ figcaption b { color: var(--fg); font-weight: 500; }
       <li class="step"><span class="num">4</span><h3>Click Add plugin, then Install plugin</h3><p class="see"><b>You should see:</b> PMM OS in your plugins. <b>Only a Skills tab?</b> Click Add, Upload from your computer, and pick <a href="https://github.com/johnedelatorre/pmm-os/blob/main/chatgpt/pmm-os-chatgpt-skill.zip" target="_blank" rel="noopener">pmm-os-chatgpt-skill.zip</a> instead.</p>
         <button class="shot" type="button" data-cap="ChatGPT step 4 · Add plugin, then Install plugin"><img src="images/setup/gpt-4-install.png" alt="Illustration: the upload window with Add plugin marked 4" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
       <li class="step"><span class="num">5</span><h3>Open a new chat and type “@PMM OS Start PMM OS”</h3><p class="see">Type <b>@</b>, pick <b>PMM OS</b>, then type Start PMM OS. Without @PMM OS, ChatGPT answers on its own and does not use the plugin.</p>
-        <button class="shot" type="button" data-cap="ChatGPT step 5 · Type @PMM OS Start PMM OS in a new chat"><img src="images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with Start PMM OS typed, marked 5" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+        <button class="shot" type="button" data-cap="ChatGPT step 5 · Type @PMM OS Start PMM OS in a new chat"><img src="images/setup/gpt-5-start-pmm-os.png" alt="Illustration: a new ChatGPT chat with @PMM OS Start PMM OS typed, marked 5" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button>
+        <p class="see"><b>Or</b> open PMM OS in Plugins and choose <b>Try in chat</b>. It opens a chat with the start ready to send.</p>
+        <button class="shot" type="button" data-cap="Or: Plugins → PMM OS → Try in chat (screenshot)"><img src="images/setup/gpt-5b-try-in-chat.png" alt="Screenshot: the PMM OS page in ChatGPT Plugins with Try in chat marked 5" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
       <li class="step"><span class="num">6</span><h3>Open the board file ChatGPT gives you</h3><p class="see"><b>You should see:</b> <code>pmm-os-board.html</code> and Task 0 · Start · Question 1 of 6, “What are you working on?”, with numbered choices. Open the file in a new browser tab.</p>
         <button class="shot" type="button" data-cap="ChatGPT step 6 · Question 1 of 6 and the board file"><img src="images/setup/gpt-6-question-and-board.png" alt="Illustration: the board file marked 6 above question 1 with numbered choices" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
       <li class="step"><span class="num">7</span><h3>Put the board beside the chat and reply with a number</h3><p class="see"><b>You should see:</b> Question 2 of 6. Say <b>board</b> any time for a fresh copy of the board.</p>

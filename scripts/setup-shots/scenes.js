@@ -200,6 +200,15 @@ var SCENES = {
     html: gptWindow('New chat', '<div class="hello"><h2>What can I help with?</h2>' + gptComposer('<b class="at" data-t="at">@PMM OS</b> Start PMM OS', 'send') + '</div>'),
     call: { t: 'send', n: 5, at: 'r', tip: 'Type @ and pick PMM OS first', tipFor: 'at', tipAt: 'below' }
   },
+  'gpt-5b-try-in-chat': {
+    no: 'Or', cap: 'Open <b>PMM OS</b> in Plugins and choose <b>Try in chat</b>',
+    html: '<div class="window gpt"><div class="bar"><i></i><i></i><i></i><span class="url">chatgpt.com · Plugins · PMM OS</span></div>' +
+      '<div class="realshot"><div class="rs"><img src="chatgpt-plugin-page.png" alt="">' +
+      '<span class="hot" data-t="try" style="left:81.1%;top:7.3%;width:13.3%;height:5.6%"></span>' +
+      '<span class="hot" data-t="prompt" style="left:39.4%;top:21.6%;width:27.4%;height:6.6%"></span></div></div></div>',
+    tag: 'Screenshot',
+    call: { t: 'try', n: 5, at: 'r', tip: 'Opens a chat with @PMM OS Start PMM OS ready to send', tipFor: 'prompt', tipAt: 'below' }
+  },
   'gpt-6-question-and-board': {
     no: 'Step 6', cap: 'ChatGPT asks Question 1 of 6 and gives you the <b>board file</b>',
     html: gptWindow('', '<div class="chat"><div class="title">Start PMM OS</div><div class="msgs">' +
@@ -320,6 +329,7 @@ function render() {
   var sc = SCENES[name];
   document.getElementById('stepno').textContent = sc.no;
   document.getElementById('cap').innerHTML = sc.cap;
+  document.querySelector('.tag').textContent = sc.tag || 'Illustration';
   stage.innerHTML = sc.html;
   var imgs = Array.prototype.slice.call(document.images);
   Promise.all(imgs.map(function (i) { return i.complete ? 0 : new Promise(function (ok) { i.onload = i.onerror = ok; }); }))
