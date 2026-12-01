@@ -1,0 +1,220 @@
+<title>PMM OS Visual Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of numbered setup steps, then image grids; every image opens in a zoomable overlay. */
+:root {
+  --bg: oklch(97.5% .004 250); --surface: oklch(100% 0 0); --fg: oklch(18% .022 265); --muted: oklch(45% .02 260);
+  --line: oklch(18% .022 265 / .1); --electric: oklch(53% .21 264); --violet: oklch(53% .19 295); --soft: oklch(53% .21 264 / .08);
+  --scrim: oklch(12% .02 265 / .94); --on-scrim: oklch(98% .003 250);
+  --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: oklch(16.5% .022 265); --surface: oklch(20.5% .026 265); --fg: oklch(98.5% .003 250); --muted: oklch(72% .02 260);
+  --line: oklch(100% 0 0 / .09); --electric: oklch(66% .19 264); --violet: oklch(70% .16 295); --soft: oklch(62% .2 264 / .14); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: oklch(16.5% .022 265); --surface: oklch(20.5% .026 265); --fg: oklch(98.5% .003 250); --muted: oklch(72% .02 260);
+  --line: oklch(100% 0 0 / .09); --electric: oklch(66% .19 264); --violet: oklch(70% .16 295); --soft: oklch(62% .2 264 / .14); color-scheme: dark }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 56px; }
+header { display: flex; flex-direction: column; gap: 12px; }
+.mark { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, var(--electric), var(--violet)); display: grid; place-items: center; }
+.mark::after { content: ""; width: 11px; height: 11px; border-radius: 50%; background: #fff; }
+.eyebrow { margin: 0; font: 500 .75rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--electric); }
+h1 { margin: 0; font: 650 clamp(2rem, 1.4rem + 2.6vw, 3.25rem)/1.05 var(--sans); letter-spacing: -.03em; text-wrap: balance; }
+h2 { margin: 0; font: 600 1.625rem/1.2 var(--sans); letter-spacing: -.02em; text-wrap: balance; }
+.lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 1.125rem; }
+.tip { margin: 0; display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; border-radius: 999px; background: var(--soft); font-size: .9375rem; width: fit-content; max-width: 100%; }
+section { display: flex; flex-direction: column; gap: 20px; }
+.sec-h { display: flex; flex-direction: column; gap: 6px; }
+.sec-h p:not(.eyebrow) { margin: 0; color: var(--muted); max-width: 62ch; }
+.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
+.step { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 6px 18px; }
+.num { grid-row: span 3; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; font: 600 1.125rem/1 var(--mono); color: #fff; background: linear-gradient(135deg, var(--electric), var(--violet)); }
+.step h3 { margin: 0; font: 600 1.1875rem/1.35 var(--sans); }
+.step .see { margin: 0; color: var(--muted); font-size: .9375rem; }
+.step .see b { color: var(--fg); font-weight: 500; }
+code { font: 500 .9em var(--mono); padding: 1px 6px; border-radius: 6px; background: var(--soft); }
+.shot { display: block; padding: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface); cursor: zoom-in; width: 100%; max-width: 100%; position: relative; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot:hover { border-color: var(--electric); }
+.shot:focus-visible { outline: 2px solid var(--electric); outline-offset: 3px; }
+.shot .zoom { position: absolute; right: 10px; bottom: 10px; font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: oklch(15% .02 265 / .72); color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+figcaption { font-size: .9375rem; color: var(--muted); }
+figcaption b { color: var(--fg); font-weight: 500; }
+.wide { grid-column: 1 / -1; }
+.foot { color: var(--muted); font-size: .875rem; font-family: var(--mono); }
+.foot a { color: var(--electric); }
+
+/* Overlay */
+.lb { position: fixed; inset: 0; z-index: 50; background: var(--scrim); color: var(--on-scrim); display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(10px + env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) 10px max(14px, env(safe-area-inset-left, 0px)); }
+.lb-count { font: 500 .8125rem/1 var(--mono); letter-spacing: .08em; opacity: .8; }
+.lb-tools { display: flex; gap: 6px; flex-wrap: wrap; }
+.lb button { font: 500 .9375rem/1 var(--sans); color: var(--on-scrim); background: oklch(100% 0 0 / .1); border: 1px solid oklch(100% 0 0 / .18); border-radius: 999px; min-width: 44px; min-height: 40px; padding: 0 14px; cursor: pointer; }
+.lb button:hover { background: oklch(100% 0 0 / .18); }
+.lb button:focus-visible { outline: 2px solid oklch(72% .17 264); outline-offset: 2px; }
+.lb-stage { position: relative; overflow: hidden; touch-action: none; cursor: grab; }
+.lb-stage.drag { cursor: grabbing; }
+.lb-stage img { position: absolute; left: 50%; top: 50%; max-width: none; transform-origin: 0 0; user-select: none; -webkit-user-drag: none; }
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); }
+.lb-prev { left: max(10px, env(safe-area-inset-left, 0px)); } .lb-next { right: max(10px, env(safe-area-inset-right, 0px)); }
+.lb-cap { margin: 0; padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); text-align: center; font-size: .9375rem; opacity: .9; }
+@media (max-width: 560px) { .step { grid-template-columns: 2.4rem minmax(0, 1fr); } .num { width: 2.4rem; height: 2.4rem; font-size: 1rem; } .lb-nav { display: none; } }
+@media (prefers-reduced-motion: no-preference) { .lb-stage img.anim { transition: transform .18s ease-out; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true"></span>
+    <p class="eyebrow">PMM OS · Visual guide</p>
+    <h1>Set up PMM OS in Claude, step by step</h1>
+    <p class="lede">Eight steps, about three minutes, once. Then you type “Start PMM OS” in any new chat and the PMM OS Board opens beside it.</p>
+    <p class="tip">🔍 Click any image to open it large. Scroll or pinch to zoom, drag to move, arrow keys for next.</p>
+  </header>
+
+  <section aria-labelledby="claude">
+    <div class="sec-h"><p class="eyebrow">Claude · web, desktop or phone app</p><h2 id="claude">Add PMM OS to Claude</h2></div>
+    <button class="shot" type="button" data-cap="All eight steps at a glance"><img src="images/setup/setup-overview.png" alt="The eight setup steps as thumbnails with arrows" loading="lazy" width="2880" height="1180"><span class="zoom">Zoom</span></button>
+    <ol class="steps">
+      <li class="step"><span class="num">1</span><h3>Open Plugins in Claude</h3><p class="see">It is in the left sidebar. <b>Not there?</b> Look under Settings or Customize.</p>
+        <button class="shot" type="button" data-cap="Step 1 · Open Plugins"><img src="images/setup/step-1-open-plugins.png" alt="Illustration: the Claude sidebar with Plugins marked 1" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">2</span><h3>Click Add, then Add marketplace</h3><p class="see"><b>You should see:</b> a menu with ways to add a marketplace.</p>
+        <button class="shot" type="button" data-cap="Step 2 · Add, then Add marketplace"><img src="images/setup/step-2-add-marketplace.png" alt="Illustration: the Add menu with Add marketplace marked 2" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">3</span><h3>Choose Add from a repository</h3><p class="see"><b>You should see:</b> a box asking for a repository.</p>
+        <button class="shot" type="button" data-cap="Step 3 · Add from a repository"><img src="images/setup/step-3-add-from-repo.png" alt="Illustration: Add from a repository marked 3" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">4</span><h3>Paste <code>hernancrist/PMM-OS</code> and click Sync</h3><p class="see"><b>You should see:</b> PMM OS appear in the list.</p>
+        <button class="shot" type="button" data-cap="Step 4 · Paste hernancrist/PMM-OS, then Sync"><img src="images/setup/step-4-paste-repo-sync.png" alt="Illustration: the repository box with hernancrist/PMM-OS and the Sync button marked 4" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">5</span><h3>Click Add on PMM OS</h3><p class="see"><b>You should see:</b> PMM OS marked as added.</p>
+        <button class="shot" type="button" data-cap="Step 5 · Add PMM OS"><img src="images/setup/step-5-add-pmm-os.png" alt="Illustration: the PMM OS row with its Add button marked 5" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">6</span><h3>Open a new chat and type “Start PMM OS”</h3><p class="see">Say <b>PMM OS</b>, so Claude does not pick a different plugin.</p>
+        <button class="shot" type="button" data-cap="Step 6 · Type Start PMM OS in a new chat"><img src="images/setup/step-6-start-pmm-os.png" alt="Illustration: a new chat with Start PMM OS typed, marked 6" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">7</span><h3>The PMM OS Board opens beside the chat</h3><p class="see"><b>You should see:</b> Task 0 · Start · Question 1 of 6, “What are you working on?”</p>
+        <button class="shot" type="button" data-cap="Step 7 · The board opens beside the chat"><img src="images/setup/step-7-board-beside-chat.png" alt="Illustration: the chat with question 1 and the PMM OS Board beside it" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+      <li class="step"><span class="num">8</span><h3>Answer in the chat: tap a choice or type its number</h3><p class="see"><b>You should see:</b> the board move to Question 2 of 6 by itself.</p>
+        <button class="shot" type="button" data-cap="Step 8 · Answer, and the board moves to question 2"><img src="images/setup/step-8-answer.png" alt="Illustration: the reply 1 and the board on question 2 of 6" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="cc">
+    <div class="sec-h"><p class="eyebrow">Claude Code · terminal</p><h2 id="cc">Three commands</h2><p>Run them in Claude Code, one at a time.</p></div>
+    <div class="grid">
+      <figure><button class="shot" type="button" data-cap="Claude Code 1 · /plugin marketplace add hernancrist/PMM-OS"><img src="images/setup/cc-1-marketplace-add.png" alt="Terminal card: plugin marketplace add" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button><figcaption><b>1.</b> <code>/plugin marketplace add hernancrist/PMM-OS</code></figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="Claude Code 2 · /plugin install pmm-os@pmm-os"><img src="images/setup/cc-2-install.png" alt="Terminal card: plugin install" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button><figcaption><b>2.</b> <code>/plugin install pmm-os@pmm-os</code></figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="Claude Code 3 · /pmm-os:guide asks Start question 1 of 6"><img src="images/setup/cc-3-guide.png" alt="Terminal card: pmm-os guide with question 1 of 6" loading="lazy" width="2400" height="1480"><span class="zoom">Zoom</span></button><figcaption><b>3.</b> <code>/pmm-os:guide</code></figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="flow">
+    <div class="sec-h"><p class="eyebrow">How it works</p><h2 id="flow">The workflow, from Start to published</h2><p>You answer in the chat. Each deliverable is a numbered task with the same five steps, and nothing is published without your yes.</p></div>
+    <div class="grid">
+      <figure class="wide"><button class="shot" type="button" data-cap="User workflow: Start PMM OS → questions → tasks → reviews → publish → next task"><img src="images/user-workflow.svg" alt="User workflow diagram" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>User workflow.</b> From “Start PMM OS” to each published deliverable.</figcaption></figure>
+      <figure class="wide"><button class="shot" type="button" data-cap="Every task's steps: Your answers → Draft → Your review → Governance Check → Approved → Published"><img src="images/task-steps.svg" alt="Task steps diagram" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>Every task's steps.</b> What happens at each one.</figcaption></figure>
+      <figure class="wide"><button class="shot" type="button" data-cap="Three ways to run it: Claude Code, a Claude chat, and the board"><img src="images/pmm-os-paths.png" alt="Three ways to run PMM OS" loading="lazy" width="2700" height="1620"><span class="zoom">Zoom</span></button><figcaption><b>Three ways to run it.</b> Claude Code, a Claude chat, and the board.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The 10 connected stages"><img src="images/lifecycle.svg" alt="The 10 stages" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>The 10 stages,</b> in four layers.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="How it works in three steps"><img src="images/how-it-works.svg" alt="How it works" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>How it works:</b> context, agents, review.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The four layers"><img src="images/layers.svg" alt="The four layers" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>The four layers:</b> intelligence, strategy, activation, optimization.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The learning loop"><img src="images/loop.svg" alt="The learning loop" loading="lazy"><span class="zoom">Zoom</span></button><figcaption><b>The loop:</b> learning feeds the next cycle.</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="board">
+    <div class="sec-h"><p class="eyebrow">The PMM OS Board</p><h2 id="board">What the board shows</h2><p>Screenshots of a new board. It fills in as you work in the chat.</p></div>
+    <div class="grid">
+      <figure class="wide"><button class="shot" type="button" data-cap="The board on a desktop and a phone"><img src="images/pmm-os-hero.png" alt="The board on desktop and phone" loading="lazy" width="2400" height="1500"><span class="zoom">Zoom</span></button><figcaption><b>Desktop and phone.</b></figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The board: the question Claude is waiting on, then your task list"><img src="images/pmm-os-board.png" alt="The board, dark" loading="lazy" width="2160" height="1500"><span class="zoom">Zoom</span></button><figcaption><b>The question</b> Claude is waiting on, then your task list.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="Tasks view: Start, then each stage and its deliverable tasks"><img src="images/pmm-os-board-tasks.png" alt="Tasks view" loading="lazy" width="1886" height="1724"><span class="zoom">Zoom</span></button><figcaption><b>Tasks,</b> by stage.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="A stage: objective, agents, deliverables, output and what it informs"><img src="images/pmm-os-board-stage.png" alt="Stage view" loading="lazy" width="1886" height="1452"><span class="zoom">Zoom</span></button><figcaption><b>A stage</b> and its agents and deliverables.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="Agents: all 48, and what to say to call each"><img src="images/pmm-os-board-agents.png" alt="Agents view" loading="lazy" width="1886" height="1950"><span class="zoom">Zoom</span></button><figcaption><b>All 48 agents,</b> and what to say.</figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The board in light mode"><img src="images/pmm-os-board-light.png" alt="The board, light" loading="lazy" width="2160" height="1500"><span class="zoom">Zoom</span></button><figcaption><b>Light mode.</b></figcaption></figure>
+      <figure><button class="shot" type="button" data-cap="The board on a phone"><img src="images/pmm-os-board-phone.png" alt="The board on a phone" loading="lazy" width="780" height="4800"><span class="zoom">Zoom</span></button><figcaption><b>On a phone.</b></figcaption></figure>
+    </div>
+  </section>
+
+  <p class="foot">PMM OS · concept by Hernán Cristaldi · MIT · github.com/hernancrist/PMM-OS · Setup images are illustrations.</p>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <div class="lb-bar">
+    <span class="lb-count" id="lbCount"></span>
+    <div class="lb-tools">
+      <button type="button" id="lbOut" aria-label="Zoom out">−</button>
+      <button type="button" id="lbFit" aria-label="Fit to screen">Fit</button>
+      <button type="button" id="lbIn" aria-label="Zoom in">+</button>
+      <button type="button" id="lbClose" aria-label="Close">Close</button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="">
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next image">›</button>
+  </div>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script>
+(function () {
+  var shots = Array.prototype.slice.call(document.querySelectorAll(".shot"));
+  var lb = document.getElementById("lb"), stage = document.getElementById("lbStage"), img = document.getElementById("lbImg");
+  var cap = document.getElementById("lbCap"), count = document.getElementById("lbCount");
+  var i = 0, s = 1, fit = 1, x = 0, y = 0, last = null;
+  var pts = new Map(), pinch0 = 0, s0 = 1;
+
+  function apply(anim) { img.classList.toggle("anim", !!anim); img.style.transform = "translate(" + x + "px," + y + "px) scale(" + s + ")"; }
+  function size() { return { w: img.naturalWidth || 1600, h: img.naturalHeight || 1000 }; }
+  function doFit(anim) {
+    var r = stage.getBoundingClientRect(), n = size();
+    fit = Math.min((r.width - 24) / n.w, (r.height - 24) / n.h, 1.5); if (!(fit > 0)) fit = 1;
+    s = fit; x = -n.w * s / 2; y = -n.h * s / 2; apply(anim);
+  }
+  function zoomAt(f, cx, cy, anim) {
+    var r = stage.getBoundingClientRect(), px = (cx == null ? r.width / 2 : cx - r.left) - r.width / 2, py = (cy == null ? r.height / 2 : cy - r.top) - r.height / 2;
+    var ns = Math.max(fit * 0.5, Math.min(s * f, 8)); f = ns / s;
+    x = px - (px - x) * f; y = py - (py - y) * f; s = ns; apply(anim);
+  }
+  function show(k) {
+    i = (k + shots.length) % shots.length;
+    var src = shots[i].querySelector("img");
+    img.onload = function () { doFit(false); };
+    img.src = src.currentSrc || src.src; img.alt = src.alt;
+    cap.textContent = shots[i].getAttribute("data-cap") || src.alt;
+    count.textContent = (i + 1) + " / " + shots.length;
+    if (img.complete) doFit(false);
+  }
+  function open(k) { last = document.activeElement; lb.hidden = false; document.body.style.overflow = "hidden"; show(k); document.getElementById("lbClose").focus(); }
+  function close() { lb.hidden = true; document.body.style.overflow = ""; img.removeAttribute("src"); if (last) last.focus(); }
+
+  shots.forEach(function (b, k) { b.addEventListener("click", function () { open(k); }); });
+  document.getElementById("lbClose").onclick = close;
+  document.getElementById("lbIn").onclick = function () { zoomAt(1.4, null, null, true); };
+  document.getElementById("lbOut").onclick = function () { zoomAt(1 / 1.4, null, null, true); };
+  document.getElementById("lbFit").onclick = function () { doFit(true); };
+  document.getElementById("lbPrev").onclick = function () { show(i - 1); };
+  document.getElementById("lbNext").onclick = function () { show(i + 1); };
+  document.addEventListener("keydown", function (e) {
+    if (lb.hidden) return;
+    if (e.key === "Escape") close(); else if (e.key === "ArrowRight") show(i + 1); else if (e.key === "ArrowLeft") show(i - 1);
+    else if (e.key === "+" || e.key === "=") zoomAt(1.4, null, null, true); else if (e.key === "-") zoomAt(1 / 1.4, null, null, true); else if (e.key === "0") doFit(true);
+  });
+  stage.addEventListener("wheel", function (e) { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * 0.0022), e.clientX, e.clientY, false); }, { passive: false });
+  stage.addEventListener("dblclick", function (e) { if (s > fit * 1.05) doFit(true); else zoomAt(2.5, e.clientX, e.clientY, true); });
+  stage.addEventListener("pointerdown", function (e) {
+    if (e.target.closest("button")) return;
+    stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); stage.classList.add("drag");
+    if (pts.size === 2) { var a = Array.from(pts.values()); pinch0 = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); s0 = s; }
+  });
+  stage.addEventListener("pointermove", function (e) {
+    if (!pts.has(e.pointerId)) return;
+    var p = pts.get(e.pointerId), dx = e.clientX - p.x, dy = e.clientY - p.y; pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pts.size === 2) { var a = Array.from(pts.values()), d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); if (pinch0) zoomAt((s0 * d / pinch0) / s, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2, false); }
+    else { x += dx; y += dy; apply(false); }
+  });
+  function up(e) { pts.delete(e.pointerId); if (pts.size < 2) pinch0 = 0; if (!pts.size) stage.classList.remove("drag"); }
+  stage.addEventListener("pointerup", up); stage.addEventListener("pointercancel", up);
+  window.addEventListener("resize", function () { if (!lb.hidden) doFit(false); });
+})();
+</script>

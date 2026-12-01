@@ -77,7 +77,7 @@ PMM OS is **48 AI agents that write the deliverables of product marketing**: bri
 ---
 
 
-> 🔍 **Tip:** click any image or diagram to open it full size, then zoom in (pinch, or Cmd/Ctrl +). Diagrams stay sharp at any zoom.
+> 🔍 **Tip:** for a zoomable step-by-step view, open the **[PMM OS Visual Guide](https://claude.ai/artifact/K3ELstuZc8oMgVZpoT14hF)** (click any image to enlarge, scroll or pinch to zoom, arrow keys for next). Here on GitHub, clicking an image opens it full size.
 
 ## Start Here
 
